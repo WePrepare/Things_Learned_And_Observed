@@ -441,3 +441,25 @@ Notes from this source:
 Notes from this source:
 - [Ask the colleges that say no](product_and_growth/user_research/ask_the_colleges_that_say_no.md) (new; the first note in user_research/)
 - Added to: [Positioning sprint](product_and_growth/positioning_and_messaging/positioning_sprint_from_interviews_to_a_tested_one_liner.md) (interview more than the colleges that said yes) and [AI search ROI](website/discoverability_seo_and_aeo/ai_search_roi_from_citations_to_revenue.md) (what the enquiry log holds).
+
+S020 was pasted a second time on 2026-12-06; nothing new was filed from the re-paste.
+
+---
+
+<a id="s021"></a>
+### S021 · From Search Query to Sales-Qualified Signal: Close the Feedback Loop in B2B Google Ads
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the pasted copy links to Rothenhall's other guides, like S001–S018 |
+| Published | 15 October 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor**, but close to neutral: it cites Google's own documentation and a journal study, and is careful about what the data can't show. No statistics. |
+| Topic | Connecting Google Ads to qualified enquiries; hidden searches; conversion lag; credit vs cause |
+
+**To verify before any ads work:** its report that Google moved offline-conversion uploads to the Data Manager API from 15 June 2026.
+
+Notes from this source:
+- [Paid search: optimise for qualified enquiries](product_and_growth/go_to_market_and_distribution/paid_search_optimise_for_qualified_enquiries.md) (new)
+- Added to: [Ask the colleges that say no](product_and_growth/user_research/ask_the_colleges_that_say_no.md): the enquiry log records the date of each stage.

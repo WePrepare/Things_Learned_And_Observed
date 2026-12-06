@@ -35,13 +35,14 @@
 | Column | Example of what goes in |
 |---|---|
 | Outcome | went ahead / chose another option / no decision / deferred until (date) |
+| Date of each stage | enquiry, qualified, demo, pilot, decision (see [paid_search_optimise_for_qualified_enquiries](../go_to_market_and_distribution/paid_search_optimise_for_qualified_enquiries.md)) |
 | Our guess at the reason | labelled as a guess |
 | The buyer's words | a quote or close paraphrase, with the date and who asked |
 | Our interpretation | kept separate from the quote |
 
 ## At launch
 
-- [ ] The enquiry log has these four columns from the first enquiry.
+- [ ] The enquiry log has these columns from the first enquiry.
 - [ ] Every college that reaches a decision, yes or no, is invited to a short interview by the co-founder who didn't pitch to them.
 
 ## Keep doing after launch

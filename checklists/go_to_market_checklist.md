@@ -54,3 +54,9 @@ Actions the notes call for in reaching colleges and growing. Each item links to 
 - [ ] Ask each vendor what number they are accountable for and how it connects to ours. If we ever run several vendors, an internal owner exists first; consolidate at renewal time. → [one_owner_one_number_not_split_vendors](../product_and_growth/go_to_market_and_distribution/one_owner_one_number_not_split_vendors.md)
 - [ ] Write three examples of the work the hire would own and what should improve, plus a measure of progress; the examples show whether it is rules, building or direction. → [diagnose_where_a_workflow_first_breaks](../product_and_growth/go_to_market_and_distribution/diagnose_where_a_workflow_first_breaks.md)
 - [ ] Offer a two-to-three-month trial with a named month-one deliverable; check the five red flags. → [holding_growth_help_to_a_90_day_deliverable](../product_and_growth/go_to_market_and_distribution/holding_growth_help_to_a_90_day_deliverable.md)
+
+## Before running any ads
+
+- [ ] "Qualified enquiry" has a written rule, and each stage is its own conversion. → [paid_search_optimise_for_qualified_enquiries](../product_and_growth/go_to_market_and_distribution/paid_search_optimise_for_qualified_enquiries.md)
+- [ ] Search themes and their rules are written down, including a "not visible" group. → [paid_search_optimise_for_qualified_enquiries](../product_and_growth/go_to_market_and_distribution/paid_search_optimise_for_qualified_enquiries.md)
+- [ ] Google's current way to upload sales outcomes is confirmed; only business enquiries are ever sent, never student data. → [paid_search_optimise_for_qualified_enquiries](../product_and_growth/go_to_market_and_distribution/paid_search_optimise_for_qualified_enquiries.md)
