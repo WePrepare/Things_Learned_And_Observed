@@ -17,7 +17,7 @@ S010 is about marketing vendors, but its failure pattern is general. (S010)
 - **A real browser found UI bugs.** Looking at the UI headless found three bugs that passing suites had missed.
 
 **We already have the one-number test.**
-- Deployment_Analysis has a cross-module journey test: `e2e/tests/70-workflows.spec.ts`. It takes one new student across eleven modules, asserted by data at each hand-off.
+- Deployment_Analysis has a cross-module journey test: `e2e/tests/70-workflows.spec.ts`. It takes one new student through consent, resume, JD, interview, scoring, coverage, mastery, reports, counsellor and companion feed: M04, M01, M02, M06, M13, M24, M16 and M21, then the student's own screens. Each hand-off is checked by its data (header of the test, checked 2026-12-06).
 - Its per-repo clearance (CLEARED / BLOCKED) is the module-by-module view. A repo being CLEARED does not mean the journey works.
 
 ## Build in from day one
