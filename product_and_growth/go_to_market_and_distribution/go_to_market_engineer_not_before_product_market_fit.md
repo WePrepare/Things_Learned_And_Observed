@@ -1,6 +1,6 @@
 # The go-to-market engineer: a builder of growth systems, not before product-market fit
 
-> **Category:** product_and_growth › go_to_market_and_distribution · **Matters at:** reference, at launch · **Sources:** [S014](../../SOURCES.md#s014) · **Updated:** 2026-12-06
+> **Category:** product_and_growth › go_to_market_and_distribution · **Matters at:** reference, at launch · **Sources:** [S014](../../SOURCES.md#s014), [S017](../../SOURCES.md#s017) · **Updated:** 2026-12-06
 
 ## What to learn
 
@@ -22,6 +22,7 @@
   4. Several tools don't talk to each other, and nobody has time to fix it.
   
   "If none of those are true yet, the role is premature."
+- **Only build what the rules already settle.** The role is useful "when there is a defined job to build — not when the company is still deciding what the job should be". Settle the rules first, then automate the stable parts. To tell which kind of gap you have, trace a workflow to its first break (see [diagnose_where_a_workflow_first_breaks](diagnose_where_a_workflow_first_breaks.md)). (S017)
 - **It needs one priority owner.** Without one, it becomes "an unofficial fourth function" taking requests from everyone. Priorities come from whoever owns the go-to-market strategy. (S014)
 - **What to hire for:** (S014)
   - hands-on work with CRM and automation APIs;

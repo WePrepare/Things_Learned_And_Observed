@@ -367,3 +367,23 @@ Notes from this source:
   - [Freshness](website/discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md): Overview timing.
   - [Measuring](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md): Overview shown, and our URL cited.
   - [Forwarded pages](website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md): the brief is not gated.
+
+S016 was pasted a second time on 2026-12-06; nothing new was filed from the re-paste.
+
+---
+
+<a id="s017"></a>
+### S017 · RevOps or GTM Engineer? Diagnose the Bottleneck Before You Hire
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy, Rothenhall Partners (company journal); same author and firm as S001–S016 |
+| Published | 7 October 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor**, but close to neutral: a diagnostic method with no statistics and almost no pitch. |
+| Topic | Tracing a revenue workflow to its first break; rules vs building vs direction; sequencing; letting the work define the role |
+
+Notes from this source:
+- [Diagnose where a workflow first breaks](product_and_growth/go_to_market_and_distribution/diagnose_where_a_workflow_first_breaks.md) (new)
+- Added to: [The go-to-market engineer](product_and_growth/go_to_market_and_distribution/go_to_market_engineer_not_before_product_market_fit.md): only build what the rules already settle.
