@@ -11,6 +11,7 @@ Actions the notes call for in reaching colleges and growing. Each item links to 
 
 ## At launch
 
+- [ ] Name one owner for growth and one number they are accountable for (candidate: pilot colleges whose students practise every week). → [one_owner_one_number_not_split_vendors](../product_and_growth/go_to_market_and_distribution/one_owner_one_number_not_split_vendors.md)
 - [ ] Run the positioning sprint with the pilot colleges: interviews with their exact words recorded, category, hierarchy, teardown, then a two-week hero test. → [positioning_sprint_from_interviews_to_a_tested_one_liner](../product_and_growth/positioning_and_messaging/positioning_sprint_from_interviews_to_a_tested_one_liner.md)
 - [ ] After the pilots, replace the ideal-customer hypothesis with what the pilot colleges showed. → [ideal_customer_profile_narrow_and_specific](../product_and_growth/positioning_and_messaging/ideal_customer_profile_narrow_and_specific.md)
 
@@ -33,4 +34,5 @@ Actions the notes call for in reaching colleges and growing. Each item links to 
 - [ ] Name the one number the help will be accountable for. → [which_growth_help_to_hire_and_what_each_skips](../product_and_growth/go_to_market_and_distribution/which_growth_help_to_hire_and_what_each_skips.md)
 - [ ] For any AEO or SEO vendor, ask for their query set and how many times they run each prompt. → [which_growth_help_to_hire_and_what_each_skips](../product_and_growth/go_to_market_and_distribution/which_growth_help_to_hire_and_what_each_skips.md)
 - [ ] Name the gap the help leaves, and who fills it; compare total cost, not the fee. → [which_growth_help_to_hire_and_what_each_skips](../product_and_growth/go_to_market_and_distribution/which_growth_help_to_hire_and_what_each_skips.md)
+- [ ] Ask each vendor what number they are accountable for and how it connects to ours. If we ever run several vendors, an internal owner exists first; consolidate at renewal time. → [one_owner_one_number_not_split_vendors](../product_and_growth/go_to_market_and_distribution/one_owner_one_number_not_split_vendors.md)
 - [ ] Offer a two-to-three-month trial with a named month-one deliverable; check the five red flags. → [holding_growth_help_to_a_90_day_deliverable](../product_and_growth/go_to_market_and_distribution/holding_growth_help_to_a_90_day_deliverable.md)

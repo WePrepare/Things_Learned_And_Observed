@@ -15,4 +15,8 @@ How we know a release works before users find out it doesn't.
 
 ## Notes
 
-None yet.
+### release_gates/
+
+| Note | In one line | Matters at |
+|---|---|---|
+| [green_module_suites_are_not_a_working_journey](release_gates/green_module_suites_are_not_a_working_journey.md) | Per-module green is not a working platform; the cross-module student journey is the release gate, with one owner | before deployment |

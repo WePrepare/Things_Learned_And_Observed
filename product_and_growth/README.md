@@ -34,6 +34,7 @@ What students and colleges need, how they start using WePrepare and keep using i
 | Note | In one line | Matters at |
 |---|---|---|
 | [which_growth_help_to_hire_and_what_each_skips](go_to_market_and_distribution/which_growth_help_to_hire_and_what_each_skips.md) | CMO (fractional and full-time), CRO, consultant, agencies, operating partner: what each owns and skips; the cost of the gap; three failure patterns; five questions to pick | reference |
+| [one_owner_one_number_not_split_vendors](go_to_market_and_distribution/one_owner_one_number_not_split_vendors.md) | Split ownership means green dashboards and a flat number; name one owner and one growth number; consolidate at renewal | reference, at launch |
 | [holding_growth_help_to_a_90_day_deliverable](go_to_market_and_distribution/holding_growth_help_to_a_90_day_deliverable.md) | Month 1 direction, month 2 set-up, month 3 spend-to-pipeline; five red flags; a trial, not a 12-month contract | reference |
 | [founding_cohort_free_for_honest_feedback](go_to_market_and_distribution/founding_cohort_free_for_honest_feedback.md) | Open with a few pilot colleges whose peers follow them; agree before starting what is measured | at launch |
 | [agentic_marketing_one_use_case_at_a_time](go_to_market_and_distribution/agentic_marketing_one_use_case_at_a_time.md) | Agents run the motion, humans own the number; one use case, baseline first; for us only "content built to be cited" applies yet | reference |

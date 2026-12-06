@@ -211,3 +211,21 @@ Notes from this source:
 Notes from this source:
 - [Holding growth help to a 90-day deliverable](product_and_growth/go_to_market_and_distribution/holding_growth_help_to_a_90_day_deliverable.md) (new)
 - Added to: [Which growth help to hire](product_and_growth/go_to_market_and_distribution/which_growth_help_to_hire_and_what_each_skips.md): the full-time CMO row, the cost of the gap, three failure patterns, total cost.
+
+---
+
+<a id="s010"></a>
+### S010 · The Real Cost of Splitting GTM Across Multiple Agencies
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy, Rothenhall Partners (company journal); same author and firm as S001–S009 |
+| Published | 18 September 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor.** The firm sells the consolidated alternative. By its own footnote, its cost math and overlap figures come from its client audits, not research; all of them are left out of our notes. |
+| Topic | The hidden costs of splitting growth across vendors; one owner, one number; consolidation |
+
+Notes from this source:
+- [One owner, one number](product_and_growth/go_to_market_and_distribution/one_owner_one_number_not_split_vendors.md) (new)
+- [Green module suites are not a working journey](testing_and_quality/release_gates/green_module_suites_are_not_a_working_journey.md) (new). The article's failure pattern applied to our engineering: the first note in testing_and_quality/.

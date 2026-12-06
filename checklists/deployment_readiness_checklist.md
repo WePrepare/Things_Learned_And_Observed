@@ -8,6 +8,10 @@ This list holds only what we learned from reading. The blockers our own tests fo
 
 - [ ] The public website is served as static files, separate from the app's servers. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 
+## Release gate
+
+- [ ] A deploy needs the cross-module student journey (Deployment_Analysis `e2e/tests/70-workflows.spec.ts`) passing on the release build, not only every repo cleared on its own. The journey has one named owner. → [green_module_suites_are_not_a_working_journey](../testing_and_quality/release_gates/green_module_suites_are_not_a_working_journey.md)
+
 ## AI safety
 
 - [ ] One shared untrusted-input helper in Platform_Core (from M01/M02's `safety.py`). Every module that sends student text to a model uses it. → [indirect_prompt_injection_from_student_documents](../ai_and_llm/safety_and_guardrails/indirect_prompt_injection_from_student_documents.md)
