@@ -1,9 +1,11 @@
 # Page structure that AI engines quote: answer first, tables, sourced claims
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S011](../../SOURCES.md#s011) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S011](../../SOURCES.md#s011), [S015](../../SOURCES.md#s015) · **Updated:** 2026-12-06
 
 ## What to learn
 
+- **Write for people first. Never make a separate version for AI.** Per S015, Google says helpful, people-first content wins, and chopping pages into AI-bait fragments, or shipping an AI-only version, risks spam action. Everything below is clear writing for people that also happens to be easy to quote. (S015)
+- **Citations, statistics and expert quotes raise visibility; keyword stuffing lowers it.** S015 reports this from research on Perplexity. (S015)
 - **Write in chunks, not pages.** Engines quote a section, not a whole page, so every section must make sense on its own. (S002)
 - **Open every section with the answer.** (S001)
   - Right after each heading, put a short block that answers the question on its own, with no warm-up. S001 suggests 40–60 words; treat that as a starting point.

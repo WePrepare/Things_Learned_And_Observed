@@ -1,6 +1,6 @@
 # AEO builds on SEO fundamentals: do those first, then three additions
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S013](../../SOURCES.md#s013) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S013](../../SOURCES.md#s013), [S015](../../SOURCES.md#s015) · **Updated:** 2026-12-06
 
 Start here: this note is the map of the folder.
 
@@ -30,12 +30,16 @@ Start here: this note is the map of the folder.
 
   Older SEO writing also uses "GEO" for geographic (local) targeting. That is unrelated.
 
+  **S015 splits the terms differently:** SEO gets us ranked; AEO gets us cited as the answer, through on-page structure; GEO gets us recommended as the brand, through off-site evidence (reviews, Reddit, LinkedIn, press, YouTube). The work is the same as in S003's framing. S015 just files the off-site part under GEO. (S015)
+- **Where to put effort first.** S015 suggests about 60% on SEO fixes and structure, 30% on answer blocks and 10% on outside evidence, shifting toward outside evidence as citations grow. Treat it as a starting point. (S015)
+- **Google's own line, per S015:** no special markup or separate AI content is needed, and pages should not be chopped into AI-bait fragments. See [technical_seo_basics_the_build_checks](technical_seo_basics_the_build_checks.md). (S015)
+
 ## How it applies to WePrepare
 
 | Layer | Where it is covered |
 |---|---|
 | 0. Being classified in the right category | [make_our_category_unmistakable_to_every_engine](make_our_category_unmistakable_to_every_engine.md) |
-| SEO fundamentals: crawlable, server-rendered, clean | [serve_html_not_javascript_to_ai_crawlers](serve_html_not_javascript_to_ai_crawlers.md), [allow_ai_search_crawlers_decide_training_separately](allow_ai_search_crawlers_decide_training_separately.md), [structured_data_faqpage_and_article_schema](structured_data_faqpage_and_article_schema.md) |
+| SEO fundamentals: crawlable, server-rendered, clean | [serve_html_not_javascript_to_ai_crawlers](serve_html_not_javascript_to_ai_crawlers.md), [allow_ai_search_crawlers_decide_training_separately](allow_ai_search_crawlers_decide_training_separately.md), [technical_seo_basics_the_build_checks](technical_seo_basics_the_build_checks.md), [structured_data_faqpage_and_article_schema](structured_data_faqpage_and_article_schema.md), [llms_txt_and_machine_readable_files](llms_txt_and_machine_readable_files.md) |
 | 1. Chunk-by-chunk structure | [page_structure_that_ai_engines_quote](page_structure_that_ai_engines_quote.md) |
 | 2. One entity across the web | [one_canonical_description_everywhere](one_canonical_description_everywhere.md) |
 | 3. Measuring against a prompt set | [measuring_ai_search_citations](measuring_ai_search_citations.md) |

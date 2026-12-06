@@ -311,3 +311,32 @@ No new note: it mostly confirms earlier sources. Added to:
 Notes from this source:
 - [The go-to-market engineer, not before product-market fit](product_and_growth/go_to_market_and_distribution/go_to_market_engineer_not_before_product_market_fit.md) (new)
 - Linked from: [Which growth help to hire](product_and_growth/go_to_market_and_distribution/which_growth_help_to_hire_and_what_each_skips.md) and [Agentic marketing](product_and_growth/go_to_market_and_distribution/agentic_marketing_one_use_case_at_a_time.md).
+
+---
+
+<a id="s015"></a>
+### S015 · AEO vs GEO vs SEO: What's the Difference in 2026?
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy, Rothenhall Partners (company journal); same author and firm as S001–S014 |
+| Published | 30 September 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor.** It repeats much of S001–S011. It is useful for its standard technical-SEO checklist and for its report of Google's guidance (no AI-only content). Its statistics are left out. |
+| Topic | SEO vs AEO vs GEO; technical SEO basics; machine-readable files; query fan-out; a 90-day plan |
+
+Where it disagrees with earlier sources:
+- **Crawlers.** Its list includes GPTBot as a crawler to allow for citations; S011, citing OpenAI, calls GPTBot the training crawler.
+- **Terms.** It defines AEO and GEO as on-page and off-site, unlike S003.
+- **Pricing.** It pushes public pricing (`/pricing.md`), which conflicts with our no-prices rule.
+
+Notes from this source:
+- [Technical SEO basics, checked by the build](website/discoverability_seo_and_aeo/technical_seo_basics_the_build_checks.md) (new)
+- [llms.txt and machine-readable files](website/discoverability_seo_and_aeo/llms_txt_and_machine_readable_files.md) (new)
+- Added to:
+  - [The AEO map](website/discoverability_seo_and_aeo/aeo_builds_on_seo_fundamentals.md): S015's terms, a starting effort split, Google's line.
+  - [Page structure](website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md): people first, never an AI-only version; citations, statistics and quotes help; stuffing hurts.
+  - [Crawlers](website/discoverability_seo_and_aeo/allow_ai_search_crawlers_decide_training_separately.md): the crawler-list disagreement.
+  - [Deep pages](website/discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md): hub-and-spoke clusters.
+  - [Be described elsewhere](website/discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md): YouTube transcripts and our demo videos; Quora; LinkedIn Articles.

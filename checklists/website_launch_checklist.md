@@ -15,6 +15,10 @@ What the website must have from its first version, so none of it has to be added
 - [ ] Public pages are static HTML. No text or number appears only after JavaScript runs. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 - [ ] A build check fetches every public page without JavaScript and fails if the answer text is missing. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 - [ ] The build generates `robots.txt` and `sitemap.xml` from the list of public pages. App routes stay out of the index; AI search crawlers are allowed on public pages. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
+- [ ] The build checks every public page: one H1 and ordered headings, title and meta description within length, a self-referencing canonical, in the sitemap, no orphan pages, within three clicks of home. → [technical_seo_basics_the_build_checks](../website/discoverability_seo_and_aeo/technical_seo_basics_the_build_checks.md)
+- [ ] A Core Web Vitals budget for public pages (LCP < 2.5 s, INP < 200 ms, CLS < 0.1), measured on every build. → [technical_seo_basics_the_build_checks](../website/discoverability_seo_and_aeo/technical_seo_basics_the_build_checks.md)
+- [ ] One version of each page, written for people; no AI-only variants. → [technical_seo_basics_the_build_checks](../website/discoverability_seo_and_aeo/technical_seo_basics_the_build_checks.md)
+- [ ] The build generates `/llms.txt` from the canonical description and the page list. No `/pricing.md` while the no-prices rule stands. → [llms_txt_and_machine_readable_files](../website/discoverability_seo_and_aeo/llms_txt_and_machine_readable_files.md)
 - [ ] robots.txt allows OAI-SearchBot and the other companies' search crawlers (from their current published lists). The decision on training crawlers (GPTBot and others) is written down with its reason. → [allow_ai_search_crawlers_decide_training_separately](../website/discoverability_seo_and_aeo/allow_ai_search_crawlers_decide_training_separately.md)
 
 **Category**
@@ -25,6 +29,7 @@ What the website must have from its first version, so none of it has to be added
 
 **Site shape**
 - [ ] The site launches with deep pages, one per real question, not only a landing page. → [deep_pages_get_cited_not_the_homepage](../website/discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md)
+- [ ] Deep pages are planned as clusters: a hub per buyer question, with spokes for comparisons, alternatives, best fit, measuring results, rollout, and the cost question without a price. → [deep_pages_get_cited_not_the_homepage](../website/discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md)
 - [ ] One content file per page; sitemap, schema and links are generated from it, so adding a page is cheap. → [deep_pages_get_cited_not_the_homepage](../website/discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md)
 
 **Page structure**
@@ -68,6 +73,7 @@ What the website must have from its first version, so none of it has to be added
 - [ ] Baseline logged: the fixed prompt set in all three engines, each prompt run several times.
 - [ ] Baselines recorded for the other two layers: branded impressions, and AI referral volume per platform. → [ai_search_roi_from_citations_to_revenue](../website/discoverability_seo_and_aeo/ai_search_roi_from_citations_to_revenue.md)
 - [ ] Category audit: a buyer question that doesn't name us, plus "what is WePrepare?", asked in six engines (ChatGPT Search, Claude, Google AI, Copilot, Perplexity, Grok). The category each engine assumes is recorded. → [make_our_category_unmistakable_to_every_engine](../website/discoverability_seo_and_aeo/make_our_category_unmistakable_to_every_engine.md) → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
+- [ ] Demo videos published on YouTube carry an accurate full transcript, chapters, a description opening with the canonical description, and an AI label on generated faces and voices. → [be_described_on_the_sites_ai_engines_read](../website/discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md)
 - [ ] The first citable asset is picked, with an owner, on data that is ours to publish. → [one_citable_asset_per_quarter](../website/discoverability_seo_and_aeo/one_citable_asset_per_quarter.md)
 - [ ] The refresh has an owner, a schedule and a written runbook. → [content_freshness_and_refresh_cadence](../website/discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md)
 
