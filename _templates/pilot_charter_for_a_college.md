@@ -39,6 +39,7 @@ This pilot does not measure placement results. It is too short to show them.
 The pilot cannot be called a success unless all of these are true:
 - [ ] No serious security or privacy incident.
 - [ ] Students can sign in and finish a session on the college's network and devices.
+- [ ] Faculty review the questions and check a sample of scores against their own judgement before students see any number.
 - [ ] [Any other requirement the college cannot compromise on]
 
 **Not enough evidence:** if fewer than [number] students complete [number] sessions, the result is inconclusive. It is neither a pass nor a failure.
@@ -57,6 +58,8 @@ The pilot cannot be called a success unless all of these are true:
 ## 7. Limits
 
 - **Student data used:** [e.g. name, email, resume, interview recordings or transcripts].
+- **Where it is stored:** [servers and their location].
+- **Where it is processed:** student answers are sent to [model providers, e.g. Groq, NVIDIA] to run the interview and score it. [Their data terms.]
 - **Who can see it:** [roles].
 - **Consent:** each student is told what is collected and why, and agrees before starting.
 - **The interviewers are AI,** with generated voices and faces. Students are told this.

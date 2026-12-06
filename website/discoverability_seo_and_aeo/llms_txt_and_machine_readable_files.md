@@ -12,7 +12,7 @@
 
 ## How it applies to WePrepare
 
-- **`/pricing.md` conflicts with an existing decision.** The rule since 2026-12-02 is no prices on any public page; commercial questions go to Business enquiries. We ship no `/pricing.md`, and pricing stays internal, unless the team changes the rule. This is the third source to push for public pricing (S001's "how much" question, S002's free founding cohort, and now S015). Record that pressure, but don't act on it alone.
+- **`/pricing.md` conflicts with an existing decision.** The rule since 2026-12-02 is no prices on any public page; commercial questions go to Business enquiries. We ship no `/pricing.md`, and pricing stays internal, unless the team changes the rule. This is the third source to push for public pricing (S001's "how much" question, S002's free founding cohort, and now S015); S023 makes it four, listing pricing among the details comparing buyers come for. Record that pressure, but don't act on it alone.
 - **`llms.txt` is a proposal, not a standard every engine reads.** Our caution: whether any major engine actually uses it is unclear. It costs almost nothing if the build generates it from the canonical description and the page list. Then it can never drift from the site.
 - **Contact details belong in the consistent entity too.** That means the same business-enquiry address everywhere (GitHub profile, website, LinkedIn).
 

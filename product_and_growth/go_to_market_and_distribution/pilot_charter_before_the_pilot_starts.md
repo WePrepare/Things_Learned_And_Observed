@@ -35,6 +35,8 @@ The copyable charter is [_templates/pilot_charter_for_a_college.md](../../_templ
 | A batch of N students practises every week | **Depends on the model plan.** One free Groq account covers about 3–4 fifteen-minute interviews a day, shared with group discussions and vivas (`deployment_&_expected_cost.md`). That is roughly 25 a week |
 | The placement officer sees results early | **Needs a change.** M24's default schedule can leave a new college waiting up to three weeks (see [setup_completion_is_not_first_value](../onboarding_and_first_use/setup_completion_is_not_first_value.md)) |
 
+- **Our public profile already promises how the pilot runs.** "A six-week pilot … Faculty review the questions and check the scores against human raters before students see a single number." The charter must include that step, or the profile must change.
+- **The charter must say where student answers are processed,** not only where they are stored. The interviewer and the scorer send answers to hosted model APIs (Groq and NVIDIA; see [lead_with_the_buyers_situation_then_the_mechanism](../positioning_and_messaging/lead_with_the_buyers_situation_then_the_mechanism.md)).
 - **Never write a student number into a charter before the model plan is settled.** On the free plan, 25 students with one short interview a week would use all of it.
 - **Don't promise placement results.** A pilot of a few weeks can't show them. Measure practice, first value, and the placement officer's own judgement.
 - **The person who runs the pilot may not be the one who decides.** The placement officer gives the evidence; management may approve. Name both.

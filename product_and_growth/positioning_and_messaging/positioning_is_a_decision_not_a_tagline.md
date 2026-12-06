@@ -18,7 +18,7 @@ Start here: this note is the map of the positioning folder.
   | Competitive framing | What old way are we replacing? | [competitive_framing_name_the_old_way](competitive_framing_name_the_old_way.md) |
   | Messaging hierarchy | How do we say it, at each depth? | [messaging_hierarchy_one_liner_pillars_proof](messaging_hierarchy_one_liner_pillars_proof.md) |
 
-  How to do it in two weeks: [positioning_sprint_from_interviews_to_a_tested_one_liner](positioning_sprint_from_interviews_to_a_tested_one_liner.md). (S005)
+  How to word it, claim by claim: [lead_with_the_buyers_situation_then_the_mechanism](lead_with_the_buyers_situation_then_the_mechanism.md). How to do it in two weeks: [positioning_sprint_from_interviews_to_a_tested_one_liner](positioning_sprint_from_interviews_to_a_tested_one_liner.md). (S005)
 - **The pattern behind strong positioning:** a narrow ideal customer, a named old way, and one value proposition with proof. "Copy the structure, not the words." (S005)
 - **Three traps.** (S005)
   1. **"Uber for X."** It borrows understanding but destroys difference. Say what you do without the crutch.

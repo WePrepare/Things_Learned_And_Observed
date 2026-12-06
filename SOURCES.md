@@ -481,3 +481,24 @@ Notes from this source:
 Notes from this source:
 - [Agree a one-page pilot charter before the pilot starts](product_and_growth/go_to_market_and_distribution/pilot_charter_before_the_pilot_starts.md) (new), with a copyable [pilot charter for a college](_templates/pilot_charter_for_a_college.md).
 - Checking our code for this article also corrected [Indirect prompt injection from student documents](ai_and_llm/safety_and_guardrails/indirect_prompt_injection_from_student_documents.md). It had said M13, M06 and M20 had no defence; they do.
+
+---
+
+<a id="s023"></a>
+### S023 · Market the Problem, Sell the Solution
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the pasted copy links to Rothenhall's other guides, like S001–S018 |
+| Published | 19 October 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor**, but close to neutral: a messaging method grounded in Christensen's jobs-to-be-done and Bain's B2B value research, careful about what each supports. It links to one outside vendor's guide (Flowjam). No statistics. |
+| Topic | Problem-led messaging: situation, consequence, mechanism, evidence, limit; five checks before publishing |
+
+Notes from this source:
+- [Lead with the buyer's situation, then the mechanism](product_and_growth/positioning_and_messaging/lead_with_the_buyers_situation_then_the_mechanism.md) (new). Checked against our public GitHub profile: it mostly passes, but "your data stays with you" and two outcome claims need narrowing.
+- Added to:
+  - [Pilot charter](product_and_growth/go_to_market_and_distribution/pilot_charter_before_the_pilot_starts.md) and its template: where answers are processed, and the faculty score check the profile already promises.
+  - [Positioning sprint](product_and_growth/positioning_and_messaging/positioning_sprint_from_interviews_to_a_tested_one_liner.md): ask about the last time.
+  - [llms.txt](website/discoverability_seo_and_aeo/llms_txt_and_machine_readable_files.md): a fourth source pushing public pricing.

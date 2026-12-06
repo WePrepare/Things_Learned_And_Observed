@@ -11,6 +11,8 @@ Actions the notes call for in reaching colleges and growing. Each item links to 
 
 ## Before the first pilot
 
+- [ ] "Your data stays with you" is narrowed on the GitHub profile to what is true (storage on college servers, processing by named model providers), and the two outcome claims wait for pilot evidence. → [lead_with_the_buyers_situation_then_the_mechanism](../product_and_growth/positioning_and_messaging/lead_with_the_buyers_situation_then_the_mechanism.md)
+- [ ] The charter includes the faculty score check the public profile promises, and where student answers are processed. → [pilot_charter_before_the_pilot_starts](../product_and_growth/go_to_market_and_distribution/pilot_charter_before_the_pilot_starts.md)
 - [ ] Deployment_Analysis B1 and B2 are closed, so real students can sign in safely. → [pilot_charter_before_the_pilot_starts](../product_and_growth/go_to_market_and_distribution/pilot_charter_before_the_pilot_starts.md)
 - [ ] A student's data can be deleted from every module, and it has been tested. → [pilot_charter_before_the_pilot_starts](../product_and_growth/go_to_market_and_distribution/pilot_charter_before_the_pilot_starts.md)
 - [ ] The model plan supports the agreed number of students and interviews a week, with room to spare. → [pilot_charter_before_the_pilot_starts](../product_and_growth/go_to_market_and_distribution/pilot_charter_before_the_pilot_starts.md)
