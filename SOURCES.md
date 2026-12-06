@@ -74,3 +74,25 @@ It mostly confirms S001 and S002. Notes from this source:
   - [Page structure](website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md): plain sentences, answers in text, numbered lists for processes, questions from real sources.
   - [Measuring citations](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md): share of answer, Direct-visit caveat, crawler check, no opaque scores.
   - Freshness, structured data, one canonical description, serve HTML, how the engines choose, and which growth help to hire.
+
+---
+
+<a id="s004"></a>
+### S004 · We Asked 6 AI Engines the Same Buyer Question. We Got 6 Different Markets.
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy, Rothenhall Partners (company journal); same author and firm as S001–S003 |
+| Published | 3 September 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor**, written as a small field study. The question was about the firm's own category, and each engine was asked once. The author calls it "a snapshot, not a longitudinal study". |
+| Topic | Category legibility: engines must classify a company correctly before they can cite it |
+
+Notes from this source:
+- [Make our category unmistakable to every engine](website/discoverability_seo_and_aeo/make_our_category_unmistakable_to_every_engine.md) (new)
+- Added to:
+  - [AEO builds on SEO fundamentals](website/discoverability_seo_and_aeo/aeo_builds_on_seo_fundamentals.md): layer 0, and what lasts if the hype fades.
+  - [Measuring citations](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md): check the category, across several engines.
+  - [Be described on the sites AI engines read](website/discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md): the provider's own pages are not independent evidence.
+  - [One canonical description](website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md): it must name the category unmistakably.

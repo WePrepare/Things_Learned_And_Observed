@@ -1,10 +1,10 @@
 # Measuring AI search citations: prompts, referrals, decay
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004) · **Updated:** 2026-12-06
 
 ## What to learn
 
-There is no Search Console for Perplexity, so measure in four layers. (S001, S003)
+There is no Search Console for Perplexity, so measure in five layers. (S001, S003, S004)
 
 1. **Ask the engines.** Run a fixed set of the questions buyers ask in ChatGPT with search, Perplexity and Google AI Overviews.
    - **The sources differ on scale.** S001 runs 10 prompts monthly; S003 runs 20–50 priority prompts weekly. Start with what we can sustain, and keep the prompts the same every time.
@@ -19,12 +19,18 @@ There is no Search Console for Perplexity, so measure in four layers. (S001, S00
    - For Google, watch AI Overview impressions in Search Console.
 3. **Watch for decay.** A drop a couple of months after launch usually means the pages have gone stale. See [content_freshness_and_refresh_cadence.md](content_freshness_and_refresh_cadence.md).
 4. **Check that the crawlers came.** If an engine's crawler never fetched a page, the engine cannot cite it. See [access_logs_that_show_ai_crawlers](../../deployment/observability_logs_and_metrics/access_logs_that_show_ai_crawlers.md). (S003)
+5. **Check the category, not only the citation.** (S004)
+   - Read each answer for what market the engine thinks the question is about, and where it puts us.
+   - A well-cited answer can still put us in the wrong market. A citation shows where a claim came from; it does not show the claim is true, or that the source is independent.
+   - Check across several engines, not one. S004 used six: ChatGPT Search, Claude, Google AI, Copilot, Perplexity, Grok.
+   - See [make_our_category_unmistakable_to_every_engine](make_our_category_unmistakable_to_every_engine.md).
+   - S004 ran each prompt once and calls its result "a snapshot". For tracking, S002's advice still holds: run each prompt several times.
 
 Report each engine as its own line, never one blended score (see [how_perplexity_and_chatgpt_choose_what_to_cite.md](how_perplexity_and_chatgpt_choose_what_to_cite.md)).
 
 **Don't judge by referrals alone.** Much of the value is never attributed: people see us named, then come later by searching our name. Judged on sessions alone, a good answer page looks like a failure. (S003)
 
-**Don't trust opaque "AI visibility" scores.** Most are vendor composites. Track prompt-level citations we can check ourselves. (S003)
+**Don't trust opaque "AI visibility" scores.** Most are vendor composites. Track prompt-level citations we can check ourselves. (S003) A score from one platform ("we rank in ChatGPT") measures the wrong layer if engines disagree on what we are. (S004)
 
 ## How it applies to WePrepare
 
@@ -37,7 +43,7 @@ Report each engine as its own line, never one blended score (see [how_perplexity
 ## Build in from day one
 
 - [ ] **Public-page analytics that record the referring site of each visit,** so perplexity.ai, ChatGPT and Google each show up as their own line. Choose the tool with student-data rules in mind.
-- [ ] **A prompt log ready to fill.** Columns: date, engine, prompt, run number, sites cited, competitors cited, our position, inline or footnote.
+- [ ] **A prompt log ready to fill.** Columns: date, engine, prompt, run number, category the engine assumed, sites cited, competitors cited, our position, inline or footnote.
 
 ## At launch
 

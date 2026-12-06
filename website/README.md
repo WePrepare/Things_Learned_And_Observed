@@ -21,6 +21,7 @@ How people find WePrepare and what they see: the public pages, the app's UX, and
 | Note | In one line | Matters at |
 |---|---|---|
 | [aeo_builds_on_seo_fundamentals](discoverability_seo_and_aeo/aeo_builds_on_seo_fundamentals.md) | **Start here.** AI-search work is mostly good SEO plus three additions; the map of this folder | website build |
+| [make_our_category_unmistakable_to_every_engine](discoverability_seo_and_aeo/make_our_category_unmistakable_to_every_engine.md) | Engines must classify us before they cite us; "AI interview" also means employer screening, so name our category plainly and say what we are not | website build, after launch |
 | [how_perplexity_and_chatgpt_choose_what_to_cite](discoverability_seo_and_aeo/how_perplexity_and_chatgpt_choose_what_to_cite.md) | ChatGPT rewards authority and depth, Perplexity rewards fresh, short, sourced answers; measure them apart | website build, after launch |
 | [page_structure_that_ai_engines_quote](discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md) | A short answer after each heading, tables for comparisons, one figures file with a source and date for every figure | website build |
 | [serve_html_not_javascript_to_ai_crawlers](discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md) | AI crawlers don't run JS; our shell is client-rendered, so public pages must be static HTML | website build, before deployment |

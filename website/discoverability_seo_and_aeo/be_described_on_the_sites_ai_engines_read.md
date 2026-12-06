@@ -1,6 +1,6 @@
 # Be described on the sites AI engines read, not only on our own
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** at launch, after launch · **Sources:** [S003](../../SOURCES.md#s003) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** at launch, after launch · **Sources:** [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004) · **Updated:** 2026-12-06
 
 ## What to learn
 
@@ -14,6 +14,8 @@
   
   S003 calls this "description-from-memory", as opposed to quoting a page it just fetched. (S003)
 - **The brands named most are the ones described clearly and favourably** on the sites models read by default. (S003)
+- **Engines often lean on weak evidence.** In S004's test, several answers cited the providers' own marketing pages or thin directory listings. Those are not independent. What lasts is the independent web describing us accurately. (S004)
+- **Outside descriptions decide our category too.** If other sites describe us loosely, engines can file us in the wrong market. See [make_our_category_unmistakable_to_every_engine](make_our_category_unmistakable_to_every_engine.md). (S004)
 - **Cite outside sources on our own pages too.** It gives the engine a way to check our claims against others. (S003; see [page_structure_that_ai_engines_quote](page_structure_that_ai_engines_quote.md))
 
 ## How it applies to WePrepare

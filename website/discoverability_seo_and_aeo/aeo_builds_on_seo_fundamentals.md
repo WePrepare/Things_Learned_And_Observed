@@ -1,6 +1,6 @@
 # AEO builds on SEO fundamentals: do those first, then three additions
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004) · **Updated:** 2026-12-06
 
 Start here: this note is the map of the folder.
 
@@ -13,6 +13,8 @@ Start here: this note is the map of the folder.
   3. **Measure citations against a defined set of prompts** in the AI engines. Run each prompt several times, because the answers change every couple of days.
 - **Vendors blur the two.** Many SEO agencies have added "AEO" to their homepage. To learn which work a vendor really does, ask what their query set looks like and how many times they run each prompt. (S002)
 - **AEO is SEO's newest payoff, not its replacement.** Pages that rank in classic search dominate what AI engines cite. "Ignore the basics and no AEO tactic rescues you." (S003)
+- **Before any of this, engines must put us in the right category.** Citation work is wasted inside the wrong market. (S004)
+- **What lasts if the AI-search hype fades:** crawlers can reach our pages; the independent web describes us accurately; the description holds up across several engines. (S004)
 - **AEO and GEO are one practice.** The content work is the same. Splitting them into two projects only doubles the briefs. (S003)
 - **The terms**, so the rest of this folder reads clearly. (S003)
 
@@ -30,6 +32,7 @@ Start here: this note is the map of the folder.
 
 | Layer | Where it is covered |
 |---|---|
+| 0. Being classified in the right category | [make_our_category_unmistakable_to_every_engine](make_our_category_unmistakable_to_every_engine.md) |
 | SEO fundamentals: crawlable, server-rendered, clean | [serve_html_not_javascript_to_ai_crawlers](serve_html_not_javascript_to_ai_crawlers.md), [structured_data_faqpage_and_article_schema](structured_data_faqpage_and_article_schema.md) |
 | 1. Chunk-by-chunk structure | [page_structure_that_ai_engines_quote](page_structure_that_ai_engines_quote.md) |
 | 2. One entity across the web | [one_canonical_description_everywhere](one_canonical_description_everywhere.md) |

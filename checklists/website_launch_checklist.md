@@ -9,6 +9,11 @@ What the website must have from its first version, so none of it has to be added
 - [ ] A build check fetches every public page without JavaScript and fails if the answer text is missing. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 - [ ] The build generates `robots.txt` and `sitemap.xml` from the list of public pages. App routes stay out of the index; AI search crawlers are allowed on public pages. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 
+**Category**
+- [ ] Every page's opening names our category in a buyer's words ("interview practice for students preparing for campus placements"). → [make_our_category_unmistakable_to_every_engine](../website/discoverability_seo_and_aeo/make_our_category_unmistakable_to_every_engine.md)
+- [ ] The homepage and About page say plainly what WePrepare is not (not an employer screening tool, not an exam-prep test series). → [make_our_category_unmistakable_to_every_engine](../website/discoverability_seo_and_aeo/make_our_category_unmistakable_to_every_engine.md)
+- [ ] One category leads; every feature page presents its feature as part of interview practice. → [make_our_category_unmistakable_to_every_engine](../website/discoverability_seo_and_aeo/make_our_category_unmistakable_to_every_engine.md)
+
 **Site shape**
 - [ ] The site launches with deep pages, one per real question, not only a landing page. → [deep_pages_get_cited_not_the_homepage](../website/discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md)
 - [ ] One content file per page; sitemap, schema and links are generated from it, so adding a page is cheap. → [deep_pages_get_cited_not_the_homepage](../website/discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md)
@@ -35,18 +40,20 @@ What the website must have from its first version, so none of it has to be added
 
 **Measurement**
 - [ ] Public-page analytics record the referring site of each visit (chosen with student-data rules in mind). → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
-- [ ] A prompt log is ready to fill: date, engine, prompt, run number, sites cited, competitors cited, our position, inline or footnote. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
+- [ ] A prompt log is ready to fill: date, engine, prompt, run number, category the engine assumed, sites cited, competitors cited, our position, inline or footnote. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
 
 ## At launch
 
 - [ ] The site is registered in Bing Webmaster Tools and Google Search Console, with the sitemap submitted. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 - [ ] The website URL is set on the WePrepare GitHub org. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 - [ ] The canonical description is used on the GitHub org, LinkedIn and the pitch deck. → [one_canonical_description_everywhere](../website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md)
-- [ ] Baseline logged: the fixed prompt set in all three engines, each prompt run several times. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
+- [ ] Baseline logged: the fixed prompt set in all three engines, each prompt run several times.
+- [ ] Category audit: a buyer question that doesn't name us, plus "what is WePrepare?", asked in six engines (ChatGPT Search, Claude, Google AI, Copilot, Perplexity, Grok). The category each engine assumes is recorded. → [make_our_category_unmistakable_to_every_engine](../website/discoverability_seo_and_aeo/make_our_category_unmistakable_to_every_engine.md) → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
 - [ ] The refresh has an owner, a schedule and a written runbook. → [content_freshness_and_refresh_cadence](../website/discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md)
 
 ## Keep doing after launch
 
 - [ ] Monthly: the same prompts in each engine, each run several times, one line per engine; referrals and searches for our name watched. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
+- [ ] On each refresh: the category audit repeated; a wrong category is fixed in our description everywhere, not only on our pages. → [make_our_category_unmistakable_to_every_engine](../website/discoverability_seo_and_aeo/make_our_category_unmistakable_to_every_engine.md)
 - [ ] On each refresh: every figure re-measured, tables updated, one new external source added. → [content_freshness_and_refresh_cadence](../website/discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md)
 - [ ] After each new or changed page: the crawler report shows the AI crawlers fetched it and got a 200. → [access_logs_that_show_ai_crawlers](../deployment/observability_logs_and_metrics/access_logs_that_show_ai_crawlers.md)
