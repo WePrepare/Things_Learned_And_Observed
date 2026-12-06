@@ -63,7 +63,7 @@
 
 - [ ] **An AI-assistant channel in the analytics:** chatgpt.com, perplexity.ai, claude.ai, gemini.google.com and copilot.microsoft.com grouped together, reported per platform.
 - [ ] **A saved branded-query view in Search Console** from launch: the brand's spellings, and the founders' names with our category.
-- [ ] **An enquiry log** (even a simple one) that records first-contact date, the self-reported source and the outcome, so cohorts and Layer 3 are possible later.
+- [ ] **An enquiry log** (even a simple one) that records first-contact date, the self-reported source and the outcome, so cohorts and Layer 3 are possible later. The outcome columns are set out in [ask_the_colleges_that_say_no](../../product_and_growth/user_research/ask_the_colleges_that_say_no.md).
 
 ## At launch
 

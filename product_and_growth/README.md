@@ -24,6 +24,12 @@ What students and colleges need, how they start using WePrepare and keep using i
 |---|---|---|
 | [setup_completion_is_not_first_value](onboarding_and_first_use/setup_completion_is_not_first_value.md) | Separate setup from first value; a defined clock for students and for colleges; median, slow tail and the not-yet; a college's first report within week one | at launch |
 
+### user_research/
+
+| Note | In one line | Matters at |
+|---|---|---|
+| [ask_the_colleges_that_say_no](user_research/ask_the_colleges_that_say_no.md) | A lost-deal reason is a guess until the buyer confirms it; interview every college that decides; keep their words apart from ours; one finding, one test | at launch, after launch |
+
 ### positioning_and_messaging/
 
 | Note | In one line | Matters at |

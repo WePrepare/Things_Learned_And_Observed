@@ -423,3 +423,21 @@ Notes from this source:
 Notes from this source:
 - [Turn a demo or webinar into question-led chapters](website/landing_and_marketing_pages/turn_a_demo_or_webinar_into_question_led_chapters.md) (new)
 - Added to: [One canonical description](website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md): a fourth version of ourselves, found in the demo video while checking this article.
+
+---
+
+<a id="s020"></a>
+### S020 · Closed-Lost Is a Buyer Research Program, Not a CRM Field
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the pasted copy links to Rothenhall's other guides, like S001–S018 |
+| Published | 13 October 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor**, but close to neutral: a method citing Klue, Speero and Hanover Research, with clear limits on what a few interviews prove. No statistics. |
+| Topic | Learning from lost deals: buyer interviews, evidence vs interpretation, one finding into one test |
+
+Notes from this source:
+- [Ask the colleges that say no](product_and_growth/user_research/ask_the_colleges_that_say_no.md) (new; the first note in user_research/)
+- Added to: [Positioning sprint](product_and_growth/positioning_and_messaging/positioning_sprint_from_interviews_to_a_tested_one_liner.md) (interview more than the colleges that said yes) and [AI search ROI](website/discoverability_seo_and_aeo/ai_search_roi_from_citations_to_revenue.md) (what the enquiry log holds).
