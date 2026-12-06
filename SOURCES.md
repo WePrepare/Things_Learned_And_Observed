@@ -520,3 +520,21 @@ Notes from this source:
 Notes from this source:
 - [A release gate for pages made at scale](website/discoverability_seo_and_aeo/release_gate_for_pages_made_at_scale.md) (new). Run on our own page families: rounds publish; role pages possible; question pages on hold; company and city pages dropped.
 - Linked from: [technical SEO basics](website/discoverability_seo_and_aeo/technical_seo_basics_the_build_checks.md), [one citable asset](website/discoverability_seo_and_aeo/one_citable_asset_per_quarter.md) and [the AEO map](website/discoverability_seo_and_aeo/aeo_builds_on_seo_fundamentals.md).
+
+---
+
+<a id="s025"></a>
+### S025 · Your First-Party Data Is Stale Before It Reaches a Campaign
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the pasted copy links to Rothenhall's other guides, like S001–S018 |
+| Published | 26 October 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor**, but close to neutral: a data checklist built on the UK regulator's (ICO) accuracy and purpose guidance, which it says is not legal advice. Its one survey figure (Adverity) is left out. Our law is India's DPDP Act, not the UK's. |
+| Topic | Five checks before using first-party data: origin, freshness, permission and purpose, validation, correction and expiry |
+
+Notes from this source:
+- [Five checks before data is used for a new purpose](security_and_privacy/student_data_protection_and_compliance/five_checks_before_data_is_used_for_a_new_purpose.md) (new). M04's consent purposes and M24's sharing rule already cover the product's core; the gaps are the direct student's college field, marketing email, and stale contacts.
+- Added to: [Decision: students directly and through colleges](product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md). The college field is a new purpose, with conditions.

@@ -70,6 +70,11 @@ Actions the notes call for in reaching colleges and growing. Each item links to 
 - [ ] Write three examples of the work the hire would own and what should improve, plus a measure of progress; the examples show whether it is rules, building or direction. → [diagnose_where_a_workflow_first_breaks](../product_and_growth/go_to_market_and_distribution/diagnose_where_a_workflow_first_breaks.md)
 - [ ] Offer a two-to-three-month trial with a named month-one deliverable; check the five red flags. → [holding_growth_help_to_a_90_day_deliverable](../product_and_growth/go_to_market_and_distribution/holding_growth_help_to_a_90_day_deliverable.md)
 
+## Before any outreach
+
+- [ ] The five checks (origin, freshness, permission, validation, expiry) are run on the list; if origin, freshness or permission can't be shown, it waits. → [five_checks_before_data_is_used_for_a_new_purpose](../security_and_privacy/student_data_protection_and_compliance/five_checks_before_data_is_used_for_a_new_purpose.md)
+- [ ] Placement officers' contact details are re-verified before each outreach season. → [five_checks_before_data_is_used_for_a_new_purpose](../security_and_privacy/student_data_protection_and_compliance/five_checks_before_data_is_used_for_a_new_purpose.md)
+
 ## Before running any ads
 
 - [ ] "Qualified enquiry" has a written rule, and each stage is its own conversion. → [paid_search_optimise_for_qualified_enquiries](../product_and_growth/go_to_market_and_distribution/paid_search_optimise_for_qualified_enquiries.md)

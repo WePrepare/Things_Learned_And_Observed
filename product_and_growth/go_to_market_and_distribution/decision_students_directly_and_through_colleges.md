@@ -47,12 +47,12 @@ Checked 2026-12-06:
 ## What else changes
 
 - **Direct students compare us with free AI mock tools they already use.** Our competitor review rates that group a high threat. The student page must show what those tools don't: a panel that follows up and interrupts, feedback that quotes the student's own words, and one memory across every round.
-- **The two channels can feed each other.** Our idea, to test: several direct sign-ups from one college are a reason to talk to its placement officer. For that, sign-up can ask, optionally, for the student's college and graduation year.
+- **The two channels can feed each other.** Our idea, to test: several direct sign-ups from one college are a reason to talk to its placement officer. For that, sign-up can ask, optionally, for the student's college and graduation year. That is a new purpose: say so at sign-up, never tell a college which students signed up, and keep direct students out of college reports unless they opt in (see [five_checks_before_data_is_used_for_a_new_purpose](../../security_and_privacy/student_data_protection_and_compliance/five_checks_before_data_is_used_for_a_new_purpose.md)).
 
 ## Build in from day one
 
 - [ ] **Separate entry pages for students and for colleges,** each opening with its own audience's situation.
-- [ ] **Sign-up asks, optionally and with the reason given, for the student's college and graduation year.**
+- [ ] **Sign-up asks, optionally and with the reason given, for the student's college and graduation year.** It is used only as stated; colleges never see which students signed up.
 
 ## Before open sign-up
 
