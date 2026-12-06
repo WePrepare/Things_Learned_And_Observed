@@ -273,3 +273,23 @@ Notes from this source:
 
 Notes from this source:
 - [Go-to-market is six decisions, not a launch deck](product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md) (new). It is the map of the go-to-market folder.
+
+---
+
+<a id="s013"></a>
+### S013 · GTM in the AI Era: Why Your Go-to-Market Motion Has to Change
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy, Rothenhall Partners (company journal); same author and firm as S001–S012 |
+| Published | 28 September 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor.** It synthesises S001–S012 for go-to-market, and ends with a pitch for the firm's tracker. No statistics. |
+| Topic | What AI answers change in a go-to-market plan: reach, the three inputs, each motion, measurement, myths |
+
+No new note: it mostly confirms earlier sources. Added to:
+- [Go-to-market is six decisions](product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md): AI visibility as a line item; the effect on each motion; pilot colleges as third-party evidence; the monthly review includes five prompts.
+- [Measuring citations](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md): its own funnel stage; start with five prompts.
+- [AEO builds on SEO](website/discoverability_seo_and_aeo/aeo_builds_on_seo_fundamentals.md): ranking helps but doesn't map one-to-one.
+- [Be described elsewhere](website/discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md): partner listings, community discussion, a pilot college's own site.

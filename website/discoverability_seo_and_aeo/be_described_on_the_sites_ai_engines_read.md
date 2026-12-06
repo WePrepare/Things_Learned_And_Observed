@@ -1,6 +1,6 @@
 # Be described on the sites AI engines read, not only on our own
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** at launch, after launch · **Sources:** [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S011](../../SOURCES.md#s011) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** at launch, after launch · **Sources:** [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S011](../../SOURCES.md#s011), [S013](../../SOURCES.md#s013) · **Updated:** 2026-12-06
 
 ## What to learn
 
@@ -19,6 +19,7 @@
 - **Being cited is not being recommended.** A citation means the engine found a page useful. Getting onto a shortlist depends on the whole web agreeing (reviews, forums, analysts, press), and we can influence that but not control it. "Build corroboration, not just pages." (S006)
 - **Without outside mentions, a site reads as low consensus,** however good its own pages are. (S006)
 - **One trusted outside mention outweighs many posts on our own site.** Industry publications, comparison roundups, review-site profiles and independent analysts count for more than our blog. Mentions in major press reach the model's slow, permanent memory. (S011)
+- **Partner listings and community discussion count as third-party evidence.** A listing in a partner's marketplace, or a discussion in a forum, is independent of our site. Owned content is "inherently self-interested". (S013)
 - **Encyclopaedia entries carry great weight, but we can't write our own.** S011 points to Wikipedia as a major source for ChatGPT. Our caution: Wikipedia requires independent coverage first and discourages people writing about their own company. Earn the coverage, and let others write the entry.
 - **Cite outside sources on our own pages too.** It gives the engine a way to check our claims against others. (S003; see [page_structure_that_ai_engines_quote](page_structure_that_ai_engines_quote.md))
 
@@ -28,6 +29,7 @@
 - **Where our buyers and users read**, our draft list to check at launch:
   - **Students:** Reddit and other student forums about placements, YouTube interview-prep channels, LinkedIn.
   - **Placement officers:** edtech comparison articles, education press, LinkedIn.
+- **A pilot college's own site is independent evidence.** A mention on its placement page or in its news, given with consent, is exactly what engines weigh (see [go_to_market_is_six_decisions_not_a_launch_deck](../../product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md)).
 - **Every outside description should use the same name and the canonical description** (see [one_canonical_description_everywhere](one_canonical_description_everywhere.md)).
 - **No paid or fake reviews.** A description someone else wrote honestly is the whole point.
 

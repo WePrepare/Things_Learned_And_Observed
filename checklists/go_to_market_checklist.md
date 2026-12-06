@@ -14,6 +14,8 @@ Actions the notes call for in reaching colleges and growing. Each item links to 
 - [ ] Write the six go-to-market decisions on one page, each with its status, owner, and a closing date for any that are open. → [go_to_market_is_six_decisions_not_a_launch_deck](../product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md)
 - [ ] Choose the starting motion from how colleges actually buy; give each channel one written job. → [go_to_market_is_six_decisions_not_a_launch_deck](../product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md)
 - [ ] Define the early-warning signals with trigger levels, and what counts as a qualified enquiry (recorded in the enquiry log). → [go_to_market_is_six_decisions_not_a_launch_deck](../product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md)
+- [ ] Give AI visibility its own line in the go-to-market plan, with an owner. → [go_to_market_is_six_decisions_not_a_launch_deck](../product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md)
+- [ ] Ask each pilot college, with consent, whether they would mention WePrepare on their own placement page or in their news. → [go_to_market_is_six_decisions_not_a_launch_deck](../product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md)
 - [ ] Name one owner for growth and one number they are accountable for (candidate: pilot colleges whose students practise every week). → [one_owner_one_number_not_split_vendors](../product_and_growth/go_to_market_and_distribution/one_owner_one_number_not_split_vendors.md)
 - [ ] Run the positioning sprint with the pilot colleges: interviews with their exact words recorded, category, hierarchy, teardown, then a two-week hero test. → [positioning_sprint_from_interviews_to_a_tested_one_liner](../product_and_growth/positioning_and_messaging/positioning_sprint_from_interviews_to_a_tested_one_liner.md)
 - [ ] After the pilots, replace the ideal-customer hypothesis with what the pilot colleges showed. → [ideal_customer_profile_narrow_and_specific](../product_and_growth/positioning_and_messaging/ideal_customer_profile_narrow_and_specific.md)
@@ -25,7 +27,7 @@ Actions the notes call for in reaching colleges and growing. Each item links to 
 
 ## Keep doing after launch
 
-- [ ] Monthly: a go-to-market review among the co-founders against the early-warning signals; change the plan when a signal says so. → [go_to_market_is_six_decisions_not_a_launch_deck](../product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md)
+- [ ] Monthly: a go-to-market review among the co-founders against the early-warning signals, including an AI-visibility check (start with five buyer prompts); change the plan when a signal says so. → [go_to_market_is_six_decisions_not_a_launch_deck](../product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md)
 
 - [ ] Quarterly: report the three measurement layers separately (citations, branded demand, attributed pipeline). Call it ROI only with a credible counterfactual; report by first-contact month. → [ai_search_roi_from_citations_to_revenue](../website/discoverability_seo_and_aeo/ai_search_roi_from_citations_to_revenue.md)
 

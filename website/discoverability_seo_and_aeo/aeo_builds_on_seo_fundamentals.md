@@ -1,6 +1,6 @@
 # AEO builds on SEO fundamentals: do those first, then three additions
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S013](../../SOURCES.md#s013) · **Updated:** 2026-12-06
 
 Start here: this note is the map of the folder.
 
@@ -16,6 +16,7 @@ Start here: this note is the map of the folder.
 - **Before any of this, engines must put us in the right category.** Citation work is wasted inside the wrong market. (S004)
 - **What lasts if the AI-search hype fades:** crawlers can reach our pages; the independent web describes us accurately; the description holds up across several engines. (S004)
 - **AI took over the "who should we even consider" step, not every step.** Checking prices and booking a demo still go through classic search. The site needs answers for discovery, and a clear enquiry path for the visit that follows. (S006)
+- **Ranking helps, but it doesn't map one-to-one.** A page-one Google result may never be named by an AI, and a page with no meaningful ranking can still be cited if the engine's live retrieval surfaces it. The sources agree that SEO feeds AI answers (S003). S013 adds that ranking alone doesn't guarantee being named, so measure AI visibility directly. (S013)
 - **AEO and GEO are one practice.** The content work is the same. Splitting them into two projects only doubles the briefs. (S003)
 - **The terms**, so the rest of this folder reads clearly. (S003)
 

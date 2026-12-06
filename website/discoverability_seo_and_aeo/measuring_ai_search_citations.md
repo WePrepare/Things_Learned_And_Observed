@@ -1,13 +1,14 @@
 # Measuring AI search citations: prompts, referrals, decay
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S007](../../SOURCES.md#s007), [S008](../../SOURCES.md#s008), [S011](../../SOURCES.md#s011) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S007](../../SOURCES.md#s007), [S008](../../SOURCES.md#s008), [S011](../../SOURCES.md#s011), [S013](../../SOURCES.md#s013) · **Updated:** 2026-12-06
 
 ## What to learn
 
 There is no Search Console for Perplexity, so measure in five layers. (S001, S003, S004)
 
 1. **Ask the engines.** Run a fixed set of the questions buyers ask in ChatGPT with search, Perplexity and Google AI Overviews.
-   - **The sources differ on scale.** S001 runs 10 prompts monthly; S003 runs 20–50 priority prompts weekly; S006 says both in different places; S007 runs 20–30 monthly; S011 runs 15–25 monthly, each 3–5 times. Start with what we can sustain.
+   - **The sources differ on scale.** S001 runs 10 prompts monthly; S003 runs 20–50 priority prompts weekly; S006 says both in different places; S007 runs 20–30 monthly; S011 runs 15–25 monthly, each 3–5 times; S013 says five prompts are enough to start. Start with what we can sustain.
+   - **Make it its own funnel stage,** reviewed in the same monthly meeting as pipeline. (S013; see [go_to_market_is_six_decisions_not_a_launch_deck](../../product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md))
    - **Log mentions, citations and recommendations separately.** Most AI visibility is a mention without a link, which analytics never see. For a recommendation, record the qualifier the engine used ("best for…"): it shows what the engine thinks we are for. (S011)
    - **Tools exist to automate this** (S011 names Peec.ai, Otterly AI and Nightwatch). The manual baseline is free and takes an afternoon. (S011)
    - **Freeze the prompt panel, at least for a quarter.** A panel that changes makes every trend meaningless. (S007)

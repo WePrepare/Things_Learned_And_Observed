@@ -1,6 +1,6 @@
 # Go-to-market is six decisions, not a launch deck
 
-> **Category:** product_and_growth › go_to_market_and_distribution · **Matters at:** at launch · **Sources:** [S012](../../SOURCES.md#s012) · **Updated:** 2026-12-06
+> **Category:** product_and_growth › go_to_market_and_distribution · **Matters at:** at launch · **Sources:** [S012](../../SOURCES.md#s012), [S013](../../SOURCES.md#s013) · **Updated:** 2026-12-06
 
 Start here: this note is the map of the go-to-market folder.
 
@@ -34,6 +34,20 @@ Start here: this note is the map of the go-to-market folder.
   4. **No early-warning metric,** so a wrong plan runs for months before anyone notices. Examples: activation rate, sales-cycle length, cost per qualified meeting.
 - **Hold a go-to-market review.** A working session where everyone responsible aligns on positioning, timing, channel ownership and metrics. "It's the meeting where the plan gets stress-tested before it ships." (S012)
 - **"GTM" also means Google Tag Manager,** the analytics tool. (S012)
+- **AI changed one input: how we reach buyers.** The six decisions stand. But a page of ten results has become an answer that names about three, and a brand outside the three "was never in the running". Reach now also means: does an AI answering this exact buyer question know who we are, and trust it enough to name us? The plan needs a deliberate line item for that. (S013)
+- **Three inputs move into the go-to-market plan.** Entity clarity, content that works as a standalone quotable answer, and third-party evidence. Each was once treated as a technical SEO task. (S013)
+- **The effect on each motion.** (S013)
+
+  | Motion | What changes |
+  |---|---|
+  | Sales-led | Reps hear "I asked ChatGPT and it mentioned you", or don't. Entity and citation work now feeds the top of the funnel |
+  | Product-led | Sign-ups start with a comparison question to an AI; left out of the answer means no trial |
+  | Marketing-led | The same page must be built both to rank and to be quoted, from the start |
+  | Channel or partner-led | Partner and marketplace listings are third-party evidence an AI can cite |
+  | Community-led | Forum and community discussion is exactly the independent evidence AI weighs; already suited to the AI era |
+
+- **It is a layer on top, not a replacement.** Sales, content and partnerships stay. Cutting SEO to fund AI-visibility work shrinks the evidence that work depends on. (S013)
+- **B2B buyers researching an unfamiliar category lean on AI the most,** because the stakes and the learning curve are both high. (S013)
 
 ## How it applies to WePrepare
 
@@ -58,6 +72,9 @@ Start here: this note is the map of the go-to-market folder.
   - the share of pilot students who finish a first mock interview in their first week;
   - the number of students practising every week;
   - the time from first contact to pilot start.
+- **Placement officers evaluating "AI interview practice" are evaluating an unfamiliar category,** exactly the buyers S013 says lean on AI answers most. The AI-visibility line item matters to us more than to a familiar category.
+- **Our likely motions (sales-led, plus a community element) both have an AI-era side.** Discovery calls should ask whether an AI mentioned us. And what placement officers say about us in their own networks and forums is the independent evidence engines weigh.
+- **Pilot colleges can become third-party evidence.** Our idea, to ask each pilot college with consent: would they mention WePrepare on their own placement page or in their news? A college's own site is independent of ours (see [be_described_on_the_sites_ai_engines_read](../../website/discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md)).
 - **Write "go-to-market" in full** in our documents, so it is never confused with Google Tag Manager when we discuss analytics.
 
 ## At launch
@@ -67,10 +84,12 @@ Start here: this note is the map of the go-to-market folder.
 - [ ] Give each channel one job, written down.
 - [ ] Define the early-warning signals, and the level at which each one triggers a change.
 - [ ] Agree what counts as a qualified enquiry, and record it in the enquiry log.
+- [ ] Give AI visibility its own line in the plan, with an owner. It is a funnel stage above pipeline, not an assumption.
+- [ ] Ask each pilot college, with consent, whether they would mention WePrepare on their own placement page or in their news.
 
 ## Keep doing after launch
 
-- [ ] Hold a monthly go-to-market review among the co-founders, against the early-warning signals, and change the plan when a signal says so.
+- [ ] Hold a monthly go-to-market review among the co-founders, against the early-warning signals, and change the plan when a signal says so. Include an AI-visibility check: start with five buyer prompts, logged as in [measuring_ai_search_citations](../../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md). (S013)
 
 ## Open questions
 
