@@ -60,7 +60,6 @@ What the website must have from its first version, so none of it has to be added
 - [ ] A public "How we measure" page; every figure on the site links to its method. → [show_first_hand_experience_and_named_expertise](../website/discoverability_seo_and_aeo/show_first_hand_experience_and_named_expertise.md)
 - [ ] Screenshots are real captures, captioned "sample student" where demo data appears; nothing on the public site sits behind a form or sign-in. → [show_first_hand_experience_and_named_expertise](../website/discoverability_seo_and_aeo/show_first_hand_experience_and_named_expertise.md)
 - [ ] BreadcrumbList schema is generated from the site structure; the build validates every page's JSON-LD (parses, known types, matches the visible content); spot-checked in the Rich Results Test before launch. → [structured_data_faqpage_and_article_schema](../website/discoverability_seo_and_aeo/structured_data_faqpage_and_article_schema.md)
-- [ ] Every content page names its author (a co-founder, one-line credential) as Person schema. → [structured_data_faqpage_and_article_schema](../website/discoverability_seo_and_aeo/structured_data_faqpage_and_article_schema.md)
 
 **Measurement**
 - [ ] Public-page analytics record the referring site of each visit (chosen with student-data rules in mind). → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
