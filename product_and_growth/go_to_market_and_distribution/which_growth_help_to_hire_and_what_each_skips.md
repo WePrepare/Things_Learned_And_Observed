@@ -35,7 +35,7 @@ These are S002's own working definitions, written by a firm that sells the last 
   2. **Strategy without execution.** The plan is written, nobody builds it, and by the time someone does it is stale. S009 calls this "the most common and most expensive failure mode".
   3. **Execution without strategy.** Work ships at volume, nobody checked the channel or the message, and vanity metrics hide a rising cost per customer.
 - **Count the total cost, not the retainer.** That includes the production spend the help directs (often several times their fee), the tooling, and our own hours spent briefing and reviewing. (S009)
-- **Holding hired help to account:** see [holding_growth_help_to_a_90_day_deliverable](holding_growth_help_to_a_90_day_deliverable.md). The cost of running several vendors at once is in [one_owner_one_number_not_split_vendors](one_owner_one_number_not_split_vendors.md).
+- **Holding hired help to account:** see [holding_growth_help_to_a_90_day_deliverable](holding_growth_help_to_a_90_day_deliverable.md). The cost of running several vendors at once is in [one_owner_one_number_not_split_vendors](one_owner_one_number_not_split_vendors.md). The builder role (go-to-market engineer), and why it waits until after product-market fit, is in [go_to_market_engineer_not_before_product_market_fit](go_to_market_engineer_not_before_product_market_fit.md).
 
 - **Two common mistakes.** (S002)
   - **Consultant vs agency.** A consultant hands you a plan; an agency runs a plan you already have.

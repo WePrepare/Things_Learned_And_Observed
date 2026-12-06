@@ -293,3 +293,21 @@ No new note: it mostly confirms earlier sources. Added to:
 - [Measuring citations](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md): its own funnel stage; start with five prompts.
 - [AEO builds on SEO](website/discoverability_seo_and_aeo/aeo_builds_on_seo_fundamentals.md): ranking helps but doesn't map one-to-one.
 - [Be described elsewhere](website/discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md): partner listings, community discussion, a pilot college's own site.
+
+---
+
+<a id="s014"></a>
+### S014 · What Is a GTM Engineer? The New AI-Era Go-to-Market Role
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy, Rothenhall Partners (company journal); same author and firm as S001–S013 |
+| Published | 28 September 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor.** A role explainer with a light pitch for the firm's fractional support. No statistics. |
+| Topic | The go-to-market engineer role: what it builds; how it differs from RevOps and sales engineering; when a team needs one |
+
+Notes from this source:
+- [The go-to-market engineer, not before product-market fit](product_and_growth/go_to_market_and_distribution/go_to_market_engineer_not_before_product_market_fit.md) (new)
+- Linked from: [Which growth help to hire](product_and_growth/go_to_market_and_distribution/which_growth_help_to_hire_and_what_each_skips.md) and [Agentic marketing](product_and_growth/go_to_market_and_distribution/agentic_marketing_one_use_case_at_a_time.md).

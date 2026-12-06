@@ -21,7 +21,7 @@
 
 ## How it applies to WePrepare
 
-- **Too early for most of this.** We have no paid campaigns and no inbound volume.
+- **Too early for most of this.** We have no paid campaigns and no inbound volume. Before product-market fit, learning comes from manual conversations, not automation (see [go_to_market_engineer_not_before_product_market_fit](go_to_market_engineer_not_before_product_market_fit.md)).
 - **The one use case that applies now is #5, content built to be cited.** The website folder already covers it ([website/discoverability_seo_and_aeo](../../website/README.md)).
 - **Inbound follow-up becomes relevant** once enquiries arrive regularly. Any agent that writes to a college then needs a human approving each send (see [agent_guardrails_from_day_one](../../ai_and_llm/safety_and_guardrails/agent_guardrails_from_day_one.md)).
 
