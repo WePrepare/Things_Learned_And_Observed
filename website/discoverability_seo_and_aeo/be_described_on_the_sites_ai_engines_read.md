@@ -31,7 +31,7 @@
   - **Students:** Reddit and other student forums about placements, YouTube interview-prep channels, LinkedIn.
   - **Placement officers:** edtech comparison articles, education press, LinkedIn.
 - **Our demo videos are a surface models read, through their text.** When one goes on YouTube, it needs:
-  - an accurate full transcript;
+  - an accurate full transcript (how to generate it: [turn_a_demo_or_webinar_into_question_led_chapters](../landing_and_marketing_pages/turn_a_demo_or_webinar_into_question_led_chapters.md));
   - chapters;
   - a description that opens with the canonical description;
   - a label on generated faces and voices (see [agent_guardrails_from_day_one](../../ai_and_llm/safety_and_guardrails/agent_guardrails_from_day_one.md)).

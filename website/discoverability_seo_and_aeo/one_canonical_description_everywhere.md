@@ -17,10 +17,11 @@
 ## How it applies to WePrepare
 
 - **A candidate line already exists.** The WePrepare GitHub org's description, checked 2026-12-06, reads: "Meet the panel before the panel. AI interview practice for campus placements."
-- **We already have three versions (checked 2026-12-06):**
+- **We already have four versions (checked 2026-12-06):**
   - the GitHub org line above;
   - Platform_Shell's page title, "AI Interviewer";
-  - its meta description: "Placement prep: mock interviews that adapt to your resume, your courses and the company you are applying to."
+  - its meta description: "Placement prep: mock interviews that adapt to your resume, your courses and the company you are applying to.";
+  - the opening line of demo video draft 6: "Placement prep that pushes back."
   
   Settle one before the website ships.
 - The website, the GitHub org, LinkedIn, the pitch deck and any directory listing should all use the same sentence, word for word.

@@ -43,5 +43,6 @@ How people find WePrepare and what they see: the public pages, the app's UX, and
 | Note | In one line | Matters at |
 |---|---|---|
 | [honest_comparison_that_says_where_we_dont_fit](landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md) | A comparison table with a "what it skips" column, WePrepare as one row, a "not for" section, and questions that pick for the reader | website build |
+| [turn_a_demo_or_webinar_into_question_led_chapters](landing_and_marketing_pages/turn_a_demo_or_webinar_into_question_led_chapters.md) | A demo page in question-led chapters with written answers; our demo speaks only to students, so placement officers need written sections | website build |
 | [pages_made_to_be_forwarded_and_asked_how_they_heard](landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md) | Link previews and a one-page brief a placement officer can forward on WhatsApp; the form asks how they heard | website build |
 | [one_canonical_description_everywhere](discoverability_seo_and_aeo/one_canonical_description_everywhere.md) | One description of WePrepare, word for word on every public surface | website build |

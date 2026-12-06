@@ -405,3 +405,21 @@ Notes from this source:
 Notes from this source:
 - [Setup completion is not first value](product_and_growth/onboarding_and_first_use/setup_completion_is_not_first_value.md) (new; the first note in onboarding_and_first_use/)
 - Added to: [Go-to-market is six decisions](product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md): the early-warning signal now uses the first-value event.
+
+---
+
+<a id="s019"></a>
+### S019 · Turn One B2B Webinar Into a Self-Guided Buyer-Learning Path
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the pasted copy names only the author, whose S001–S018 are from the Rothenhall Partners journal |
+| Published | 13 October 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor**, but close to neutral: a method, with careful caveats about its own evidence. Its survey figures (McKinsey, 6sense) are left out. |
+| Topic | Turning a recording into question-led chapters with evidence, limits and an optional next step |
+
+Notes from this source:
+- [Turn a demo or webinar into question-led chapters](website/landing_and_marketing_pages/turn_a_demo_or_webinar_into_question_led_chapters.md) (new)
+- Added to: [One canonical description](website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md): a fourth version of ourselves, found in the demo video while checking this article.

@@ -44,6 +44,9 @@ What the website must have from its first version, so none of it has to be added
 - [ ] A short ordered set of questions that helps a placement officer choose, ending at another option where that is the honest answer. → [honest_comparison_that_says_where_we_dont_fit](../website/landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md)
 - [ ] Every public page has link-preview tags (Open Graph title, description, image) generated from its content and the canonical description. → [pages_made_to_be_forwarded_and_asked_how_they_heard](../website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md)
 - [ ] Generated faces and voices (our interviewers, the demo candidate) are labelled as AI in demos, videos and screenshots used outward. → [agent_guardrails_from_day_one](../ai_and_llm/safety_and_guardrails/agent_guardrails_from_day_one.md)
+- [ ] The demo page is built as question-led chapters, each with a written answer, the clip, evidence, limits and a next step; a way to reach a person is on the page. → [turn_a_demo_or_webinar_into_question_led_chapters](../website/landing_and_marketing_pages/turn_a_demo_or_webinar_into_question_led_chapters.md)
+- [ ] Written sections answer what the video doesn't: what a college needs, what a placement officer can see, what WePrepare doesn't do. → [turn_a_demo_or_webinar_into_question_led_chapters](../website/landing_and_marketing_pages/turn_a_demo_or_webinar_into_question_led_chapters.md)
+- [ ] Captions, transcript and chapter times are generated from the narration timings, plus a transcript of the speech in the footage. → [turn_a_demo_or_webinar_into_question_led_chapters](../website/landing_and_marketing_pages/turn_a_demo_or_webinar_into_question_led_chapters.md)
 - [ ] A one-page brief for management, as a web page and a PDF from one source, that a placement officer can forward. → [pages_made_to_be_forwarded_and_asked_how_they_heard](../website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md)
 - [ ] The enquiry form asks "How did you first hear about us?" as a dropdown (shuffled order) plus free text, with an explicit AI-assistant option (AI assistant, search, another college, WhatsApp, other), saved to the enquiry log. → [pages_made_to_be_forwarded_and_asked_how_they_heard](../website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md)
 
@@ -54,7 +57,7 @@ What the website must have from its first version, so none of it has to be added
 
 **Generated metadata**
 - [ ] The build generates Article + FAQPage JSON-LD from the page's own content, with the same dates as the page. → [structured_data_faqpage_and_article_schema](../website/discoverability_seo_and_aeo/structured_data_faqpage_and_article_schema.md)
-- [ ] The canonical description lives in one config value. The meta description, link-preview tags, Organization schema, footer and About section all read it from there. It replaces today's three versions (org line, "AI Interviewer" title, shell meta description). → [one_canonical_description_everywhere](../website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md)
+- [ ] The canonical description lives in one config value. The meta description, link-preview tags, Organization schema, footer and About section all read it from there. It replaces today's four versions (org line, "AI Interviewer" title, shell meta description, demo video opening line). → [one_canonical_description_everywhere](../website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md)
 - [ ] Organization schema lists our official profiles via `sameAs` (GitHub org, LinkedIn, …), generated from the same config. → [structured_data_faqpage_and_article_schema](../website/discoverability_seo_and_aeo/structured_data_faqpage_and_article_schema.md)
 - [ ] Every content page has an author block (name, title, short bio, from one config entry per co-founder) that also produces the Person schema. → [show_first_hand_experience_and_named_expertise](../website/discoverability_seo_and_aeo/show_first_hand_experience_and_named_expertise.md)
 - [ ] A public "How we measure" page; every figure on the site links to its method. → [show_first_hand_experience_and_named_expertise](../website/discoverability_seo_and_aeo/show_first_hand_experience_and_named_expertise.md)
@@ -82,6 +85,7 @@ What the website must have from its first version, so none of it has to be added
 
 ## Keep doing after launch
 
+- [ ] When a screen or feature shown in the demo changes: its chapter rechecked, and the text or clip updated. → [turn_a_demo_or_webinar_into_question_led_chapters](../website/landing_and_marketing_pages/turn_a_demo_or_webinar_into_question_led_chapters.md)
 - [ ] Monthly: the branded view recorded (impressions, clicks, position, number of different branded queries) next to the citation log; judged on the two-to-three-month trend. → [ai_search_roi_from_citations_to_revenue](../website/discoverability_seo_and_aeo/ai_search_roi_from_citations_to_revenue.md)
 
 - [ ] Quarterly: one specific, dated, quotable asset published. → [one_citable_asset_per_quarter](../website/discoverability_seo_and_aeo/one_citable_asset_per_quarter.md)
