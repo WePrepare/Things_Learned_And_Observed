@@ -1,13 +1,14 @@
 # Measuring AI search citations: prompts, referrals, decay
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006) · **Updated:** 2026-12-06
 
 ## What to learn
 
 There is no Search Console for Perplexity, so measure in five layers. (S001, S003, S004)
 
 1. **Ask the engines.** Run a fixed set of the questions buyers ask in ChatGPT with search, Perplexity and Google AI Overviews.
-   - **The sources differ on scale.** S001 runs 10 prompts monthly; S003 runs 20–50 priority prompts weekly. Start with what we can sustain, and keep the prompts the same every time.
+   - **The sources differ on scale.** S001 runs 10 prompts monthly; S003 runs 20–50 priority prompts weekly; S006 says both in different places. Start with what we can sustain, and keep the prompts the same every time.
+   - **Log how accurately the answer describes us,** not only whether it names us. (S006)
    - Log which sites are cited and where we appear in the list.
    - Log whether we are cited inline or only as a footnote.
    - **Run each prompt several times.** AI answers change every couple of days, so one run is a sample, not a result. (S002)
@@ -15,6 +16,8 @@ There is no Search Console for Perplexity, so measure in five layers. (S001, S00
 2. **Track referrals.**
    - Perplexity sends visits you can see in analytics; ChatGPT mostly does not.
    - Visits from a link copied out of an AI answer show up as Direct, not as a referral. (S003)
+   - **Ask people how they heard about us,** on the enquiry form and on calls. AI assistants show up in those answers months before they show up in dashboards. (S006; see [pages_made_to_be_forwarded_and_asked_how_they_heard](../landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md))
+   - **Expect the effect on pipeline a quarter later.** Cited buyers arrive later, through searches for our name, direct visits and WhatsApp. Track citation share weekly and revenue quarterly. (S006)
    - Watch growth in searches for our name: people who see a brand cited by an AI often search for it later.
    - For Google, watch AI Overview impressions in Search Console.
 3. **Watch for decay.** A drop a couple of months after launch usually means the pages have gone stale. See [content_freshness_and_refresh_cadence.md](content_freshness_and_refresh_cadence.md).
@@ -43,7 +46,7 @@ Report each engine as its own line, never one blended score (see [how_perplexity
 ## Build in from day one
 
 - [ ] **Public-page analytics that record the referring site of each visit,** so perplexity.ai, ChatGPT and Google each show up as their own line. Choose the tool with student-data rules in mind.
-- [ ] **A prompt log ready to fill.** Columns: date, engine, prompt, run number, category the engine assumed, sites cited, competitors cited, our position, inline or footnote.
+- [ ] **A prompt log ready to fill.** Columns: date, engine, prompt, run number, category the engine assumed, description accurate (and what was wrong), sites cited, competitors cited, our position, inline or footnote.
 
 ## At launch
 

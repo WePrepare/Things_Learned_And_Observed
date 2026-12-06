@@ -1,6 +1,6 @@
 # AEO builds on SEO fundamentals: do those first, then three additions
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006) · **Updated:** 2026-12-06
 
 Start here: this note is the map of the folder.
 
@@ -15,6 +15,7 @@ Start here: this note is the map of the folder.
 - **AEO is SEO's newest payoff, not its replacement.** Pages that rank in classic search dominate what AI engines cite. "Ignore the basics and no AEO tactic rescues you." (S003)
 - **Before any of this, engines must put us in the right category.** Citation work is wasted inside the wrong market. (S004)
 - **What lasts if the AI-search hype fades:** crawlers can reach our pages; the independent web describes us accurately; the description holds up across several engines. (S004)
+- **AI took over the "who should we even consider" step, not every step.** Checking prices and booking a demo still go through classic search. The site needs answers for discovery, and a clear enquiry path for the visit that follows. (S006)
 - **AEO and GEO are one practice.** The content work is the same. Splitting them into two projects only doubles the briefs. (S003)
 - **The terms**, so the rest of this folder reads clearly. (S003)
 
@@ -41,6 +42,9 @@ Start here: this note is the map of the folder.
 | How the engines differ | [how_perplexity_and_chatgpt_choose_what_to_cite](how_perplexity_and_chatgpt_choose_what_to_cite.md) |
 | Deep pages, one per question | [deep_pages_get_cited_not_the_homepage](deep_pages_get_cited_not_the_homepage.md) |
 | Being described on other sites | [be_described_on_the_sites_ai_engines_read](be_described_on_the_sites_ai_engines_read.md) |
+| Indian placement context in the pages | [use_indian_placement_context_not_an_india_suffix](use_indian_placement_context_not_an_india_suffix.md) |
+| One citable asset per quarter | [one_citable_asset_per_quarter](one_citable_asset_per_quarter.md) |
+| Forwarding on WhatsApp; asking how people heard | [pages_made_to_be_forwarded_and_asked_how_they_heard](../landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md) |
 | Seeing the crawlers in our logs | [access_logs_that_show_ai_crawlers](../../deployment/observability_logs_and_metrics/access_logs_that_show_ai_crawlers.md) |
 
 - **The fundamentals block everything else, and they are where we stand today.** The shell is client-rendered (see the serve-HTML note), so that is the first thing to settle for the website.

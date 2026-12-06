@@ -20,6 +20,7 @@ What the website must have from its first version, so none of it has to be added
 - [ ] Every page's opening names our category in a buyer's words ("interview practice for students preparing for campus placements"). → [make_our_category_unmistakable_to_every_engine](../website/discoverability_seo_and_aeo/make_our_category_unmistakable_to_every_engine.md)
 - [ ] The homepage and About page say plainly what WePrepare is not (not an employer screening tool, not an exam-prep test series). → [make_our_category_unmistakable_to_every_engine](../website/discoverability_seo_and_aeo/make_our_category_unmistakable_to_every_engine.md)
 - [ ] One category leads; every feature page presents its feature as part of interview practice. → [make_our_category_unmistakable_to_every_engine](../website/discoverability_seo_and_aeo/make_our_category_unmistakable_to_every_engine.md)
+- [ ] Pages use the placement vocabulary placement officers and students actually use (confirmed with them), and deep pages answer specific situations (type of college, batch size, kind of drive). → [use_indian_placement_context_not_an_india_suffix](../website/discoverability_seo_and_aeo/use_indian_placement_context_not_an_india_suffix.md)
 
 **Site shape**
 - [ ] The site launches with deep pages, one per real question, not only a landing page. → [deep_pages_get_cited_not_the_homepage](../website/discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md)
@@ -35,6 +36,9 @@ What the website must have from its first version, so none of it has to be added
 - [ ] A comparison page: options as rows (WePrepare included); columns for best for, what it does, what it skips. No prices. → [honest_comparison_that_says_where_we_dont_fit](../website/landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md)
 - [ ] A plain "who WePrepare is not for" section. → [honest_comparison_that_says_where_we_dont_fit](../website/landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md)
 - [ ] A short ordered set of questions that helps a placement officer choose, ending at another option where that is the honest answer. → [honest_comparison_that_says_where_we_dont_fit](../website/landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md)
+- [ ] Every public page has link-preview tags (Open Graph title, description, image) generated from its content and the canonical description. → [pages_made_to_be_forwarded_and_asked_how_they_heard](../website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md)
+- [ ] A one-page brief for management, as a web page and a PDF from one source, that a placement officer can forward. → [pages_made_to_be_forwarded_and_asked_how_they_heard](../website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md)
+- [ ] The enquiry form asks "How did you first hear about us?" (AI assistant, search, another college, WhatsApp, other). → [pages_made_to_be_forwarded_and_asked_how_they_heard](../website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md)
 
 **Figures and dates**
 - [ ] One figures file: every figure has a value, a source link and a date. Pages read from it and show the source and date. The build fails on a figure without a source or date. → [page_structure_that_ai_engines_quote](../website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md)
@@ -43,7 +47,8 @@ What the website must have from its first version, so none of it has to be added
 
 **Generated metadata**
 - [ ] The build generates Article + FAQPage JSON-LD from the page's own content, with the same dates as the page. → [structured_data_faqpage_and_article_schema](../website/discoverability_seo_and_aeo/structured_data_faqpage_and_article_schema.md)
-- [ ] The canonical description lives in one config value. The meta description, Organization schema, footer and About section all read it from there. → [one_canonical_description_everywhere](../website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md)
+- [ ] The canonical description lives in one config value. The meta description, link-preview tags, Organization schema, footer and About section all read it from there. It replaces today's three versions (org line, "AI Interviewer" title, shell meta description). → [one_canonical_description_everywhere](../website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md)
+- [ ] Every content page names its author (a co-founder, one-line credential) as Person schema. → [structured_data_faqpage_and_article_schema](../website/discoverability_seo_and_aeo/structured_data_faqpage_and_article_schema.md)
 
 **Measurement**
 - [ ] Public-page analytics record the referring site of each visit (chosen with student-data rules in mind). → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
@@ -53,12 +58,16 @@ What the website must have from its first version, so none of it has to be added
 
 - [ ] The site is registered in Bing Webmaster Tools and Google Search Console, with the sitemap submitted. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 - [ ] The website URL is set on the WePrepare GitHub org. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
-- [ ] The canonical description is used on the GitHub org, LinkedIn and the pitch deck. → [one_canonical_description_everywhere](../website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md)
+- [ ] The canonical description is used on the GitHub org, LinkedIn, Crunchbase, directory listings and the pitch deck. → [one_canonical_description_everywhere](../website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md)
 - [ ] Baseline logged: the fixed prompt set in all three engines, each prompt run several times.
 - [ ] Category audit: a buyer question that doesn't name us, plus "what is WePrepare?", asked in six engines (ChatGPT Search, Claude, Google AI, Copilot, Perplexity, Grok). The category each engine assumes is recorded. → [make_our_category_unmistakable_to_every_engine](../website/discoverability_seo_and_aeo/make_our_category_unmistakable_to_every_engine.md) → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
+- [ ] The first citable asset is picked, with an owner, on data that is ours to publish. → [one_citable_asset_per_quarter](../website/discoverability_seo_and_aeo/one_citable_asset_per_quarter.md)
 - [ ] The refresh has an owner, a schedule and a written runbook. → [content_freshness_and_refresh_cadence](../website/discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md)
 
 ## Keep doing after launch
+
+- [ ] Quarterly: one specific, dated, quotable asset published. → [one_citable_asset_per_quarter](../website/discoverability_seo_and_aeo/one_citable_asset_per_quarter.md)
+- [ ] On every discovery call: ask "How did you first hear about us?" and log it next to the form answers. → [pages_made_to_be_forwarded_and_asked_how_they_heard](../website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md)
 
 - [ ] Monthly: the same prompts in each engine, each run several times, one line per engine; referrals and searches for our name watched. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
 - [ ] On each refresh: the category audit repeated; a wrong category is fixed in our description everywhere, not only on our pages. → [make_our_category_unmistakable_to_every_engine](../website/discoverability_seo_and_aeo/make_our_category_unmistakable_to_every_engine.md)

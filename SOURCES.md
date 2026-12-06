@@ -120,3 +120,30 @@ Notes from this source:
   - [Messaging hierarchy](product_and_growth/positioning_and_messaging/messaging_hierarchy_one_liner_pillars_proof.md)
   - [Positioning sprint](product_and_growth/positioning_and_messaging/positioning_sprint_from_interviews_to_a_tested_one_liner.md)
 - Added to: [Honest comparison](website/landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md): make the comparison obvious without naming rivals rudely; include manual work.
+
+---
+
+<a id="s006"></a>
+### S006 · How AI Is Changing B2B Discovery in India: From Google Search to AI Shortlists
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy, Rothenhall Partners (company journal); same author and firm as S001–S005 |
+| Published | 9 September 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor.** About two thirds repeats S001–S003; the rest is specific to India. It ends with a pitch for the firm's diagnostic. |
+| Topic | How Indian B2B buyers now shortlist inside AI answers; India context; WhatsApp-led evaluation; six fixes |
+
+Notes from this source:
+- New:
+  - [Use Indian placement context, not an "India" suffix](website/discoverability_seo_and_aeo/use_indian_placement_context_not_an_india_suffix.md)
+  - [One citable asset per quarter](website/discoverability_seo_and_aeo/one_citable_asset_per_quarter.md)
+  - [Pages made to be forwarded, and asked how they heard](website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md)
+- Added to:
+  - [One canonical description](website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md): "five versions → cites none"; Crunchbase and directories; Organization and Person schema. We found three versions of ourselves.
+  - [Structured data](website/discoverability_seo_and_aeo/structured_data_faqpage_and_article_schema.md): named authors, Person and Organization schema. This closes S001's open question.
+  - [Measuring citations](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md): description accuracy, asking how people heard, pipeline a quarter later.
+  - [Be described on other sites](website/discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md): being cited is not being recommended.
+  - [Founding cohort](product_and_growth/go_to_market_and_distribution/founding_cohort_free_for_honest_feedback.md): one college can set its peers' shortlist.
+  - Also: [deep pages](website/discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md), [honest comparison](website/landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md) and [the AEO map](website/discoverability_seo_and_aeo/aeo_builds_on_seo_fundamentals.md).

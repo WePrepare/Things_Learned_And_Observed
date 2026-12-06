@@ -29,11 +29,14 @@ How people find WePrepare and what they see: the public pages, the app's UX, and
 | [content_freshness_and_refresh_cadence](discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md) | Refresh on a schedule by re-measuring figures, not re-dating them; the build flags stale figures | website build, after launch |
 | [measuring_ai_search_citations](discoverability_seo_and_aeo/measuring_ai_search_citations.md) | Referral analytics and a prompt log from day one; a fixed prompt set, each prompt run several times, share of answer, crawler check | website build, after launch |
 | [deep_pages_get_cited_not_the_homepage](discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md) | Launch with one deep page per real question, not only a landing page; adding a page must be cheap | website build |
-| [be_described_on_the_sites_ai_engines_read](discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md) | Engines trust what others say about us: reviews, comparisons, Reddit, YouTube, press | at launch, after launch |
+| [be_described_on_the_sites_ai_engines_read](discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md) | Engines trust what others say about us: reviews, comparisons, Reddit, YouTube, press; being cited is not being recommended | at launch, after launch |
+| [use_indian_placement_context_not_an_india_suffix](discoverability_seo_and_aeo/use_indian_placement_context_not_an_india_suffix.md) | Placement-drive vocabulary and specific situations pull us into Indian answers; a bare "India" doesn't | website build |
+| [one_citable_asset_per_quarter](discoverability_seo_and_aeo/one_citable_asset_per_quarter.md) | A specific, dated, quotable checklist, pattern report or benchmark each quarter, on data that is ours to publish | after launch |
 
 ### landing_and_marketing_pages/
 
 | Note | In one line | Matters at |
 |---|---|---|
 | [honest_comparison_that_says_where_we_dont_fit](landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md) | A comparison table with a "what it skips" column, WePrepare as one row, a "not for" section, and questions that pick for the reader | website build |
+| [pages_made_to_be_forwarded_and_asked_how_they_heard](landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md) | Link previews and a one-page brief a placement officer can forward on WhatsApp; the form asks how they heard | website build |
 | [one_canonical_description_everywhere](discoverability_seo_and_aeo/one_canonical_description_everywhere.md) | One description of WePrepare, word for word on every public surface | website build |

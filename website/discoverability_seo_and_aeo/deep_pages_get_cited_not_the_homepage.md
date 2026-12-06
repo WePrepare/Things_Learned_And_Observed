@@ -1,12 +1,13 @@
 # Deep pages get cited, not the homepage: one page per question
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S003](../../SOURCES.md#s003) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S003](../../SOURCES.md#s003), [S006](../../SOURCES.md#s006) · **Updated:** 2026-12-06
 
 ## What to learn
 
 - **AI answers cite deep content pages far more than homepages.** The easier a page is to parse section by section, the likelier it is to be cited. (S003)
 - **A small site can be cited beside big ones.** Ranking in classic search gets a page into the pool engines draw from. Within that pool, a clean, dated, quotable answer beats a bigger page that buries it. "Authority matters; formatting correctness matters first." (S003)
 - **A page has to be reachable and ranking first.** Engines cite pages they can reach, that already rank, and whose answer matches the question. (S003)
+- **Answer the long, constrained question.** Buyers ask long questions full of size, budget and compliance constraints, and a page written for that specific situation is the one that answers them. (S006) See [use_indian_placement_context_not_an_india_suffix](use_indian_placement_context_not_an_india_suffix.md).
 
 ## How it applies to WePrepare
 

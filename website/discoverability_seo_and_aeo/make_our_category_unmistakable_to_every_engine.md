@@ -28,6 +28,7 @@ Our own analysis; check it with the audit below.
 - **"Campus placements" is clear in India but not everywhere.** Elsewhere "placement" can mean an internship or work placement. If we sell only in India, say "campus placement drives" plainly. If we go wider, add "campus recruitment".
 - **We combine many things:** mock interviews, group discussion, aptitude, coding, counselling, and reports for placement officers. Described as all of them at once, we risk matching no category. Lead with one category, interview practice for campus placements, and present the rest as parts of it.
 - **The current line already names the category.** The GitHub org line says "AI interview practice for campus placements". The word "practice" does the disambiguating, so it must never be dropped.
+- **It is already dropped in one place.** Platform_Shell's page title is "AI Interviewer" (checked 2026-12-06). That is the ambiguous phrase, without "practice".
 
 ## Build in from day one
 

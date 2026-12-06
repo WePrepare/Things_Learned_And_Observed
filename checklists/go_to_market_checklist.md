@@ -15,6 +15,7 @@ Actions the notes call for in reaching colleges and growing. Each item links to 
 - [ ] After the pilots, replace the ideal-customer hypothesis with what the pilot colleges showed. → [ideal_customer_profile_narrow_and_specific](../product_and_growth/positioning_and_messaging/ideal_customer_profile_narrow_and_specific.md)
 
 - [ ] Decide whether to open with a pilot cohort, how many colleges, and what each one gives back. → [founding_cohort_free_for_honest_feedback](../product_and_growth/go_to_market_and_distribution/founding_cohort_free_for_honest_feedback.md)
+- [ ] Choose pilot colleges whose peers follow their lead (same university, region or placement-officer network). → [founding_cohort_free_for_honest_feedback](../product_and_growth/go_to_market_and_distribution/founding_cohort_free_for_honest_feedback.md)
 - [ ] With each pilot college, agree before starting what will be measured and when we review it together. → [founding_cohort_free_for_honest_feedback](../product_and_growth/go_to_market_and_distribution/founding_cohort_free_for_honest_feedback.md)
 - [ ] List the outside sites where students and placement officers read about prep tools, and check how WePrepare is described on each. → [be_described_on_the_sites_ai_engines_read](../website/discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md)
 
