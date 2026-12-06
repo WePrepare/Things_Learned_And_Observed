@@ -2,22 +2,22 @@
 
 > **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001) · **Updated:** 2026-12-06
 
-## What the sources say
+## What to learn
 
-**S001:** "There is no Search Console for Perplexity." The article measures in three layers:
+There is no Search Console for Perplexity, so measure in three layers. (S001)
 
-1. **Ask the engines.** Every month, run 10 buying prompts in 3 engines: ChatGPT (with search), Perplexity and Google AI Overviews.
-   - Log which domain is cited, its position in the inline list, and whether it is cited inline or as a footnote.
-   - Perplexity is the easiest to audit because its citations are inline.
+1. **Ask the engines.** Every month, run a fixed set of the questions buyers ask (S001 uses 10) in ChatGPT with search, Perplexity and Google AI Overviews.
+   - Log which sites are cited and where we appear in the list.
+   - Log whether we are cited inline or only as a footnote.
 2. **Track referrals.**
-   - Perplexity sends measurable referral traffic from perplexity.ai; ChatGPT "largely does not".
-   - In GA4, segment those referrals and watch growth in branded search: people who see a brand cited by an AI often search for it later.
-   - For Google AI Overviews, watch AI Overview impressions in Google Search Console.
-3. **Watch decay.** A drop in citation share about 2 months after shipping almost always means freshness. See [content_freshness_and_refresh_cadence.md](content_freshness_and_refresh_cadence.md).
+   - Perplexity sends visits you can see in analytics; ChatGPT mostly does not.
+   - Watch growth in searches for our name: people who see a brand cited by an AI often search for it later.
+   - For Google, watch AI Overview impressions in Search Console.
+3. **Watch for decay.** A drop a couple of months after launch usually means the pages have gone stale. See [content_freshness_and_refresh_cadence.md](content_freshness_and_refresh_cadence.md).
 
-Report each engine as its own line. One blended AI-visibility score hides the split (see [how_perplexity_and_chatgpt_choose_what_to_cite.md](how_perplexity_and_chatgpt_choose_what_to_cite.md)).
+Report each engine as its own line, never one blended score (see [how_perplexity_and_chatgpt_choose_what_to_cite.md](how_perplexity_and_chatgpt_choose_what_to_cite.md)).
 
-## What it means for WePrepare
+## How it applies to WePrepare
 
 - The prompt set should be the questions our buyers (placement officers, placement cells) and users (students) actually ask an AI assistant. Draft ideas, to finalize at launch:
   - "AI mock interview platform for campus placements"
@@ -25,11 +25,19 @@ Report each engine as its own line. One blended AI-visibility score hides the sp
   - "Practice a technical interview with AI"
 - We have not chosen analytics for the public site. S001 assumes GA4. Choose it with student-data rules in mind: analytics on the public pages are not the same decision as tracking inside the app.
 
-## Do this
+## Build in from day one
 
-- [ ] At launch, take a baseline: 10 prompts × 3 engines, logged.
-- [ ] Every month after that, repeat the same prompts and log one line per engine.
-- [ ] Track perplexity.ai referrals and branded search in whatever analytics we pick.
+- [ ] **Public-page analytics that record the referring site of each visit,** so perplexity.ai, ChatGPT and Google each show up as their own line. Choose the tool with student-data rules in mind.
+- [ ] **A prompt log ready to fill.** Columns: date, engine, prompt, sites cited, our position, inline or footnote.
+
+## At launch
+
+- [ ] Take a baseline: the fixed prompt set in all three engines, logged.
+
+## Keep doing after launch
+
+- [ ] Every month, repeat the same prompts and log one line per engine.
+- [ ] Watch referrals and searches for our name.
 
 ## Open questions
 

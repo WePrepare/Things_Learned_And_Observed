@@ -21,9 +21,9 @@ How people find WePrepare and what they see: the public pages, the app's UX, and
 | Note | In one line | Matters at |
 |---|---|---|
 | [how_perplexity_and_chatgpt_choose_what_to_cite](discoverability_seo_and_aeo/how_perplexity_and_chatgpt_choose_what_to_cite.md) | ChatGPT rewards authority and depth, Perplexity rewards fresh, short, sourced answers; measure them apart | website build, after launch |
-| [page_structure_that_ai_engines_quote](discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md) | A 40–60 word answer after each H2, tables for comparisons, a source and date for every number | website build |
+| [page_structure_that_ai_engines_quote](discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md) | A short answer after each heading, tables for comparisons, one figures file with a source and date for every figure | website build |
 | [serve_html_not_javascript_to_ai_crawlers](discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md) | AI crawlers don't run JS; our shell is client-rendered, so public pages must be static HTML | website build, before deployment |
 | [structured_data_faqpage_and_article_schema](discoverability_seo_and_aeo/structured_data_faqpage_and_article_schema.md) | FAQPage + Article JSON-LD that matches the visible page, with visible dates | website build |
-| [content_freshness_and_refresh_cadence](discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md) | Refresh every quarter by re-measuring numbers, not just changing the date | after launch |
-| [measuring_ai_search_citations](discoverability_seo_and_aeo/measuring_ai_search_citations.md) | 10 prompts × 3 engines monthly, referrals, and decay, one line per engine | after launch |
+| [content_freshness_and_refresh_cadence](discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md) | Refresh on a schedule by re-measuring figures, not re-dating them; the build flags stale figures | website build, after launch |
+| [measuring_ai_search_citations](discoverability_seo_and_aeo/measuring_ai_search_citations.md) | Referral analytics and a prompt log from day one; a fixed prompt set in each engine monthly | website build, after launch |
 | [one_canonical_description_everywhere](discoverability_seo_and_aeo/one_canonical_description_everywhere.md) | One description of WePrepare, word for word on every public surface | website build |

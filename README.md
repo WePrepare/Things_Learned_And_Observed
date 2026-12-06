@@ -1,6 +1,9 @@
 # Things Learned and Observed
 
-What we read, what it says, and what it means for WePrepare. Everything is sorted by topic, so when we finalize the deployment and build the website, every relevant lesson sits in one obvious place.
+What we learn from the articles we read, sorted by topic, for deploying WePrepare and building its website. It answers two questions:
+
+- **What do we need to learn before we deploy?**
+- **What must the website and the deployment have from their first version,** so nothing has to be added later?
 
 ## Where to look
 
@@ -31,9 +34,17 @@ Each category's README lists its subtopic folders and every note in them.
 
 - **One file per topic, not per article.** When a second article covers the same topic, it goes into the existing note under its own source ID.
 - **An article that covers several topics is split.** Each part goes to the note it belongs to.
-- **What the source says and what it means for us stay apart.** Every note has both sections. Numbers we have not checked are marked *unverified*.
-- **Observations, not copies.** Notes hold the points and short quotes. The article stays at its link in [SOURCES.md](SOURCES.md).
-- **Every action is in a checklist.** A "Do this" item in a note is also in the matching checklist, linked back to the note.
+- **Lessons, not the author's numbers.** A note says what to learn and what to do. The author's own statistics are left out. A number stays only when it is part of the practice ("refresh every quarter"), and then it is a starting point, not a rule.
+- **Build it in from day one.** Every note says what the website or the deployment must have in its first version. Wherever possible, the build generates it or checks it, so the upkeep later is cheap and cannot be forgotten.
+- **The lesson and what it means for us stay apart.** A note has these sections:
+  - What to learn
+  - How it applies to WePrepare
+  - Build in from day one
+  - At launch
+  - Keep doing after launch
+  - Open questions
+- **Lessons and observations, not copies.** Notes hold the points and short quotes. The article stays at its link in [SOURCES.md](SOURCES.md).
+- **Every action is in a checklist.** Each item in a note's last three action sections is also in the matching checklist, linked back to the note.
 
 Each note opens with one line: its category, **Matters at** (`before deployment`, `website build`, `after launch` or `reference`), its sources and the date it was last updated.
 

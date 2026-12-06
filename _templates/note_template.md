@@ -2,23 +2,32 @@
 
 > **Category:** <category> › <subtopic> · **Matters at:** <before deployment | website build | after launch | reference> · **Sources:** [S00X](../../SOURCES.md#s00x) · **Updated:** YYYY-MM-DD
 
-## What the sources say
+## What to learn
 
-**S00X:**
-- Point, in the source's terms. Short quotes in quotation marks.
-- A number the source quotes from elsewhere: "<number>" (<original source, year>, quoted by S00X; unverified).
+- **The lesson, in our words.** What to do and why it works. (S00X)
+- The author's own statistics are left out. A number stays only when it is part of the practice ("refresh every quarter"), and then it is a starting point, not a rule.
 
-<!-- When a second source covers this topic, add its own **S00Y:** block here. Where sources disagree, say so. -->
+<!-- A later source on the same topic adds its lessons here, tagged with its own ID. Where sources disagree, say so. -->
 
-## What it means for WePrepare
+## How it applies to WePrepare
 
-- How this applies to our modules, our deployment or our website. Mark facts we checked ourselves with the date we checked them.
+- How this lands on our modules, our deployment or our website. Facts we checked ourselves carry the date we checked them.
 - Name any conflict with a decision we have already made.
 
-## Do this
+## Build in from day one
 
-- [ ] Action. Also add it to the matching checklist in `checklists/`, linked back here.
+- [ ] What the website or the deployment must have in its first version, so it never has to be added later. Prefer what the build generates or checks automatically over what someone must remember.
+
+## At launch
+
+- [ ] One-time steps on launch day.
+
+## Keep doing after launch
+
+- [ ] Recurring work: what, how often, who.
+
+<!-- Each checklist item above is also copied into the matching file in checklists/, linked back here. Leave out a section with nothing in it. -->
 
 ## Open questions
 
-- What still needs checking or deciding.
+- What still needs deciding.

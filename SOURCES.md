@@ -2,9 +2,9 @@
 
 Every article we read, in reading order. Notes cite these IDs.
 
-**Reliability** says how far to trust a source's numbers:
+We keep each source's lessons, not its statistics. **Kind** says what angle a source writes from:
 - **independent**: research, official documentation, neutral reporting.
-- **vendor**: written to sell a product or service. Its numbers are claims until checked.
+- **vendor**: written to sell a product or service.
 - **opinion**: one person's experience or view.
 
 ---
@@ -18,7 +18,7 @@ Every article we read, in reading order. Notes cite these IDs.
 | Published | 29 August 2026 |
 | Read | 6 December 2026 |
 | Link | not in the pasted copy; add it when found |
-| Reliability | **vendor.** The firm sells Cailyx, an AI-visibility tracker, and the article ends with a pitch for it. Its numbers are quoted from BrightEdge, Cloudflare, SparkToro, Surfer SEO, AirOps, SEO-True and Similarweb, with no links in the pasted copy. We have checked none of them. |
+| Kind | **vendor.** The firm sells Cailyx, an AI-visibility tracker, and the article ends with a pitch for it. |
 | Topic | Answer engine optimization (AEO): getting cited by AI search engines |
 
 Notes from this source:

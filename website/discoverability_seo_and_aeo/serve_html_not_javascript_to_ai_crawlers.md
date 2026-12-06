@@ -2,16 +2,17 @@
 
 > **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build, before deployment · **Sources:** [S001](../../SOURCES.md#s001) · **Updated:** 2026-12-06
 
-## What the sources say
+## What to learn
 
-**S001:**
-- "Perplexity does not run JS." If content appears only after a script runs, "Perplexity sees a blank page."
-- Serve the content as HTML, rendered on the server.
-- Keep the pages in `sitemap.xml`. Verify the site in Bing Webmaster Tools (the article calls Bing "ChatGPT's search partner") and in Perplexity's index.
-- Keep numbers in the HTML, not in charts drawn by JavaScript.
-- Cloudflare 2025 (quoted by S001; unverified): GPTBot crawling rose 305% year on year. "You are being crawled more — but cited only if the page is extractable."
+- **AI crawlers may not run JavaScript.** A page whose text appears only after a script runs can look blank to them. S001 says this of Perplexity: "If content appears after script, Perplexity sees a blank page."
+- **Render public pages to HTML** on the server or at build time. (S001)
+- **Keep numbers and tables in the HTML,** not in charts drawn by JavaScript. (S001)
+- **Help the engines find the pages.** (S001)
+  - List the pages in `sitemap.xml`.
+  - Register the site with Bing Webmaster Tools. S001 calls Bing ChatGPT's search partner.
+  - Make sure the site appears in Perplexity's index.
 
-## What it means for WePrepare
+## How it applies to WePrepare
 
 Checked 2026-12-06:
 - **The product shell is client-rendered.** Platform_Shell is a Vite + React app. Its `index.html` holds an empty `<div id="root"></div>` and one module script. A crawler that does not run JavaScript gets an empty page.
@@ -20,16 +21,23 @@ Checked 2026-12-06:
 - **The WePrepare GitHub org has no website URL set.**
 - **Deployment link.** A static marketing site needs no app server. Per Deployment_Analysis (FINDINGS, blocker B1), the shell's sign-in door currently exists only in the Vite dev server, so the app needs its own production server whatever we decide for the public pages.
 
-## Do this
+## Build in from day one
 
-- [ ] Build the public pages as static HTML, pre-rendered or server-rendered. No text or number may appear only after JavaScript runs.
-- [ ] Before launch, fetch every public page without JavaScript (for example with `curl`) and check that the answer text is in the response.
-- [ ] Ship `robots.txt` and `sitemap.xml`. Public pages go in the sitemap; app routes stay out of the index.
-- [ ] Allow the AI search crawlers on the public pages. Blocking them makes the rest of this folder moot.
+- [ ] **Public pages are static HTML,** pre-rendered or server-rendered. No text or number may appear only after JavaScript runs.
+- [ ] **A build check for JavaScript-free pages.** It fetches every public page without JavaScript and fails if the page's answer text is missing.
+- [ ] **The build generates `robots.txt` and `sitemap.xml`** from the list of public pages, so a new page is never left out.
+  - App routes stay out of the index.
+  - AI search crawlers are allowed on the public pages. Blocking them makes the rest of this folder moot.
+
+## At launch
+
 - [ ] Register the site in Bing Webmaster Tools and Google Search Console, and submit the sitemap.
-- [ ] Set the website URL on the WePrepare GitHub org once the site is live.
+- [ ] Set the website URL on the WePrepare GitHub org.
+
+## Keep doing after launch
+
+- [ ] Check the server logs: which crawlers fetch the pages, and do they get the content?
 
 ## Open questions
 
-- Verify S001's "does not run JS" claim for each crawler we care about, from an independent source or our own server logs.
 - Decide whether the public site lives inside Platform_Shell (pre-rendered routes) or as a separate static site.

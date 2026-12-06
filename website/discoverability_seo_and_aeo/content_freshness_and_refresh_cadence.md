@@ -1,36 +1,44 @@
-# Content freshness: refresh quarterly, with new numbers, not just new dates
+# Content freshness: refresh on a schedule, with new figures, not just new dates
 
 > **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001) · **Updated:** 2026-12-06
 
-## What the sources say
+## What to learn
 
-**S001:**
-- AirOps 2026 (quoted by S001; unverified): pages not refreshed every quarter are 3× more likely to lose AI citations.
-- **Perplexity is the strictest on freshness.**
-  - Its answers often open with "As of <month year>…".
-  - For hot topics it prefers sources updated in the last 30–60 days.
-  - A page dated 2026 that carries a 2024 statistic is "filtered at judgment". Update the statistic or remove it.
-- **The cadence the article proposes:**
-  - Months 1–2: ship the structure (answer blocks, tables, schema).
-  - Month 3: refresh the numbers and add one new external source.
-  - Monthly: probe 10 prompts in each engine (see [measuring_ai_search_citations.md](measuring_ai_search_citations.md)).
-- **When citation share drops about 2 months after shipping**, the cause "is almost always freshness — not structure". Re-publish with an updated table and date.
-- **How long until a page is cited:**
-  - Days for hot topics.
-  - 2–4 weeks for structural fixes to be reindexed.
-  - High-authority domains are picked up faster.
-  - Publishing a second page in a cluster lifts the first.
-- **The vendor's fix across many companies:** one centrally owned refresh cadence, one shared table template and one quarterly refresh runbook.
+- **AI engines prefer recently updated sources, Perplexity most of all.** Pages left alone lose citations over time. (S001)
+- **A new date on old figures gets caught.** Update the figure or remove it. (S001)
+- **Refresh on a schedule.** S001 suggests every quarter, sooner for fast-moving topics. Each refresh: (S001)
+  - Update the figures and the tables.
+  - Bump the modified date.
+  - Add one new external source.
+- **Work in this order:** (S001)
+  - First, ship the structure: answer blocks, tables, schema.
+  - Then refresh on the schedule.
+  - Probe the engines every month (see [measuring_ai_search_citations.md](measuring_ai_search_citations.md)).
+- **If citations drop a couple of months after launch, suspect staleness before structure.** Re-publish with updated tables and a new date. (S001)
+- **Pickup takes time.** (S001)
+  - Days for a topic that is in the news.
+  - Weeks for structural fixes to be re-read.
+  - A second page on a related topic helps the first.
+- **Treat refreshes as maintenance with one owner,** one shared table template and one written runbook, not as one-off edits. (S001)
 
-## What it means for WePrepare
+## How it applies to WePrepare
 
 - Freshness is an ongoing job, not a launch task. It needs an owner and a date on the calendar from the day the site ships.
-- **Re-measure, don't just re-date.** Our product numbers (latency, coverage, counts) change as modules change. Changing the date without re-measuring the number is the "2024 stat on a 2026 page" failure S001 warns about. The method in `performance_evaluation.md` reproduces our numbers.
+- **Re-measure, don't just re-date.** Our product figures (latency, coverage, counts) change as modules change. Changing the date without re-measuring is exactly the stale-figure failure above. The method in `performance_evaluation.md` reproduces our numbers.
 
-## Do this
+## Build in from day one
 
-- [ ] Write a quarterly refresh runbook: re-measure every number, update the tables, bump `dateModified`, add one new external source.
-- [ ] Name an owner for the refresh when the site ships.
+- [ ] **Make a refresh cheap.** Every figure comes from the one figures file (see [page_structure_that_ai_engines_quote.md](page_structure_that_ai_engines_quote.md)), so a refresh is one file and a rebuild.
+- [ ] **The build flags stale figures.** It warns when a figure's date is older than the refresh period, so we find stale figures before an engine does.
+- [ ] **`dateModified` updates by itself** whenever a page's content changes.
+
+## At launch
+
+- [ ] Name an owner and a schedule for the refresh, and write the refresh runbook.
+
+## Keep doing after launch
+
+- [ ] Each refresh: re-measure every figure, update the tables, add one new external source.
 
 ## Open questions
 

@@ -2,25 +2,25 @@
 
 > **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S001](../../SOURCES.md#s001) · **Updated:** 2026-12-06
 
-## What the sources say
+## What to learn
 
-**S001:**
-- Add FAQPage and Article schema that reflect only what is visible on the page: "Not decorative."
-- Perplexity weights a page more when its schema matches the question shape of the H2s.
-- For Google AI Overviews, the content shape that wins is FAQPage + HowTo.
-- BrightEdge 2025 (quoted by S001; unverified): 93% of AI-cited pages carry structured data.
-- Show `datePublished` and `dateModified` on the page. "A stale date is a silent block, not a ranking drop."
+- **Add Article and FAQPage structured data (JSON-LD) that says exactly what the page shows, never more.** S001: "Not decorative." (S001)
+- **Match the schema to the page's question headings.** Perplexity weights a page more when they match. (S001)
+- **For Google AI Overviews, use FAQPage and HowTo markup.** (S001)
+- **Show the published and last-updated dates on the page.** A stale date quietly keeps a page from being cited. S001: "a silent block, not a ranking drop." (S001)
 
-## What it means for WePrepare
+## How it applies to WePrepare
 
 - The schema must say exactly what the page says. If the two drift apart, the schema becomes a liability, not a signal.
 - Generate the schema from the same content as the visible page, so it can never drift. A second, hand-copied version will fall behind, the same failure as our drifting TODO copies.
-- **Our caution (to verify):** in 2023 Google limited FAQ rich results to well-known government and health sites. FAQPage markup is still valid, but it will probably not earn us Google rich results. Per S001, the reason to add it is the AI engines.
+- **Our caution (to check at build):** in 2023 Google limited FAQ rich results to well-known government and health sites. FAQPage markup is still valid, but it will probably not earn us Google rich results. The reason to add it is the AI engines.
 
-## Do this
+## Build in from day one
 
-- [ ] Generate Article + FAQPage JSON-LD from the page's own content, never by hand.
-- [ ] Show the published and modified dates on every content page, matching the schema.
+- [ ] **The build generates Article + FAQPage JSON-LD** from the page's own content, never by hand.
+- [ ] **Every content page shows its published and last-updated dates.**
+  - The dates are filled in automatically from the content's history, never typed.
+  - The schema carries the same values.
 
 ## Open questions
 
