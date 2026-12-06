@@ -21,6 +21,8 @@ What the website must have from its first version, so none of it has to be added
 - [ ] The build checks every public page: one H1 and ordered headings, title and meta description within length, a self-referencing canonical, in the sitemap, no orphan pages, within three clicks of home. → [technical_seo_basics_the_build_checks](../website/discoverability_seo_and_aeo/technical_seo_basics_the_build_checks.md)
 - [ ] A Core Web Vitals budget for public pages (LCP < 2.5 s, INP < 200 ms, CLS < 0.1), measured on every build. → [technical_seo_basics_the_build_checks](../website/discoverability_seo_and_aeo/technical_seo_basics_the_build_checks.md)
 - [ ] One version of each page, written for people; no AI-only variants. → [technical_seo_basics_the_build_checks](../website/discoverability_seo_and_aeo/technical_seo_basics_the_build_checks.md)
+- [ ] Before any family of pages is generated: a URL map (reader task, nearest sibling, useful difference, dated inputs, owner, decision), templates tested on a well-supported, a sparse and an awkward case, and review covering the sibling-swap test and metadata. → [release_gate_for_pages_made_at_scale](../website/discoverability_seo_and_aeo/release_gate_for_pages_made_at_scale.md)
+- [ ] Templates withhold a page when an essential field is empty; the build enforces it. → [release_gate_for_pages_made_at_scale](../website/discoverability_seo_and_aeo/release_gate_for_pages_made_at_scale.md)
 - [ ] The build generates `/llms.txt` from the canonical description and the page list. No `/pricing.md` while the no-prices rule stands. → [llms_txt_and_machine_readable_files](../website/discoverability_seo_and_aeo/llms_txt_and_machine_readable_files.md)
 - [ ] robots.txt allows OAI-SearchBot and the other companies' search crawlers (from their current published lists). The decision on training crawlers (GPTBot and others) is written down with its reason. → [allow_ai_search_crawlers_decide_training_separately](../website/discoverability_seo_and_aeo/allow_ai_search_crawlers_decide_training_separately.md)
 
@@ -89,6 +91,7 @@ What the website must have from its first version, so none of it has to be added
 
 ## Keep doing after launch
 
+- [ ] When an input behind a family of pages changes (a role definition, a round's format), its owner updates or withdraws the affected pages. → [release_gate_for_pages_made_at_scale](../website/discoverability_seo_and_aeo/release_gate_for_pages_made_at_scale.md)
 - [ ] When a screen or feature shown in the demo changes: its chapter rechecked, and the text or clip updated. → [turn_a_demo_or_webinar_into_question_led_chapters](../website/landing_and_marketing_pages/turn_a_demo_or_webinar_into_question_led_chapters.md)
 - [ ] Monthly: the branded view recorded (impressions, clicks, position, number of different branded queries) next to the citation log; judged on the two-to-three-month trend. → [ai_search_roi_from_citations_to_revenue](../website/discoverability_seo_and_aeo/ai_search_roi_from_citations_to_revenue.md)
 

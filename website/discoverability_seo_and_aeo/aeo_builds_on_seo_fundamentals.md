@@ -47,6 +47,7 @@ Start here: this note is the map of the folder.
 | From citations to branded search to revenue | [ai_search_roi_from_citations_to_revenue](ai_search_roi_from_citations_to_revenue.md) |
 | Keeping it fresh | [content_freshness_and_refresh_cadence](content_freshness_and_refresh_cadence.md) |
 | How the engines differ | [how_perplexity_and_chatgpt_choose_what_to_cite](how_perplexity_and_chatgpt_choose_what_to_cite.md) |
+| Pages made at scale: the release gate | [release_gate_for_pages_made_at_scale](release_gate_for_pages_made_at_scale.md) |
 | Deep pages, one per question | [deep_pages_get_cited_not_the_homepage](deep_pages_get_cited_not_the_homepage.md) |
 | Being described on other sites | [be_described_on_the_sites_ai_engines_read](be_described_on_the_sites_ai_engines_read.md) |
 | Indian placement context in the pages | [use_indian_placement_context_not_an_india_suffix](use_indian_placement_context_not_an_india_suffix.md) |

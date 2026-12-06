@@ -502,3 +502,21 @@ Notes from this source:
   - [Pilot charter](product_and_growth/go_to_market_and_distribution/pilot_charter_before_the_pilot_starts.md) and its template: where answers are processed, and the faculty score check the profile already promises.
   - [Positioning sprint](product_and_growth/positioning_and_messaging/positioning_sprint_from_interviews_to_a_tested_one_liner.md): ask about the last time.
   - [llms.txt](website/discoverability_seo_and_aeo/llms_txt_and_machine_readable_files.md): a fourth source pushing public pricing.
+
+---
+
+<a id="s024"></a>
+### S024 · Before You Publish 500 AI Pages, Prove They Serve 500 Distinct Needs
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the pasted copy links to Rothenhall's other guides, like S001–S018 |
+| Published | 23 October 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor**, but close to neutral: a release gate built on Google's own policies (scaled content abuse, doorway abuse, generative-AI guidance, people-first questions), with clear limits on what they say. No statistics. |
+| Topic | Publishing many templated or AI-written pages: one reason per URL; task, evidence and action; sibling swap; missing-data behaviour |
+
+Notes from this source:
+- [A release gate for pages made at scale](website/discoverability_seo_and_aeo/release_gate_for_pages_made_at_scale.md) (new). Run on our own page families: rounds publish; role pages possible; question pages on hold; company and city pages dropped.
+- Linked from: [technical SEO basics](website/discoverability_seo_and_aeo/technical_seo_basics_the_build_checks.md), [one citable asset](website/discoverability_seo_and_aeo/one_citable_asset_per_quarter.md) and [the AEO map](website/discoverability_seo_and_aeo/aeo_builds_on_seo_fundamentals.md).

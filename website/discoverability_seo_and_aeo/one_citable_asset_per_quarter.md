@@ -37,4 +37,4 @@
 
 ## Open questions
 
-- Is the question bank's origin clear enough to publish patterns from it? Check before using it.
+- Is the question bank's origin clear enough to publish patterns from it? Check before using it. Publishing questions themselves is on hold for the same reason (see [release_gate_for_pages_made_at_scale](release_gate_for_pages_made_at_scale.md)).

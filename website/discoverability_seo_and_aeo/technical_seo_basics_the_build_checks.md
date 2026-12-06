@@ -35,7 +35,7 @@
   - the page is in the sitemap and linked from at least one other page (no orphans);
   - within three clicks of home.
 - [ ] **A Core Web Vitals budget for public pages** (LCP < 2.5 s, INP < 200 ms, CLS < 0.1), measured on every build. The build fails if a page goes over.
-- [ ] **One version of each page, for people.** No AI-only variants.
+- [ ] **One version of each page, for people.** No AI-only variants. Families of pages pass the release gate in [release_gate_for_pages_made_at_scale](release_gate_for_pages_made_at_scale.md).
 
 ## Open questions
 
