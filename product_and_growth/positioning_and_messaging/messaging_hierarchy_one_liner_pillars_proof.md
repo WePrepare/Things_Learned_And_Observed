@@ -42,4 +42,4 @@
 
 ## Open questions
 
-- Who is the "who" in the one-liner: the placement officer or the student? See [ideal_customer_profile_narrow_and_specific](ideal_customer_profile_narrow_and_specific.md).
+- None on the audience: since 2026-12-06 each entry page has its own one-liner, students on the student page and placement officers on the college page ([decision_students_directly_and_through_colleges](../go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)).

@@ -5,6 +5,8 @@ What the website must have from its first version, so none of it has to be added
 ## Build in from day one
 
 **Message (decided before any copy is written)**
+- [ ] Separate entry pages for students and for colleges, each opening with its own audience's situation. → [decision_students_directly_and_through_colleges](../product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)
+- [ ] Sign-up asks, optionally and with the reason given, for the student's college and graduation year. → [decision_students_directly_and_through_colleges](../product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)
 - [ ] The positioning sentence ("We are the ___ for ___ who struggle with ___, unlike ___") is written and agreed. It lives in one config place with the canonical description. → [positioning_is_a_decision_not_a_tagline](../product_and_growth/positioning_and_messaging/positioning_is_a_decision_not_a_tagline.md)
 - [ ] The homepage follows the hierarchy: a hero (who + outcome, no feature list), three pillars, then links to the proof pages. → [messaging_hierarchy_one_liner_pillars_proof](../product_and_growth/positioning_and_messaging/messaging_hierarchy_one_liner_pillars_proof.md)
 - [ ] A pillar cannot ship without proof: the build refuses a pillar whose quote or figure is empty. No placement-outcome promises until pilots prove them. → [messaging_hierarchy_one_liner_pillars_proof](../product_and_growth/positioning_and_messaging/messaging_hierarchy_one_liner_pillars_proof.md)

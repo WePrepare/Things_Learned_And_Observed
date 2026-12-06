@@ -55,16 +55,17 @@ Start here: this note is the map of the go-to-market folder.
 
 | Decision | Status | Where |
 |---|---|---|
-| Ideal customer | Hypothesis; buyer (placement officer) or user (student) still open | [ideal_customer_profile_narrow_and_specific](../positioning_and_messaging/ideal_customer_profile_narrow_and_specific.md) |
+| Ideal customer | Two customers, decided 2026-12-06: students directly and colleges. Each profile is still a hypothesis ([decision_students_directly_and_through_colleges](decision_students_directly_and_through_colleges.md)) | [ideal_customer_profile_narrow_and_specific](../positioning_and_messaging/ideal_customer_profile_narrow_and_specific.md) |
 | Positioning and messaging | Tagline and category line exist; positioning sentence not written | [positioning_is_a_decision_not_a_tagline](../positioning_and_messaging/positioning_is_a_decision_not_a_tagline.md) |
-| Pricing and packaging | Not decided; never shown publicly (no-prices rule) | Internal only, in business_and_legal/pricing_and_packaging (empty) |
-| Channel and motion | Not decided (see below) | This note |
+| Pricing and packaging | Not decided. Students signing up alone must see what they get; the no-prices rule was written for colleges | Internal only, in business_and_legal/pricing_and_packaging (empty) |
+| Channel and motion | Decided 2026-12-06: product-led for students, sales-led for colleges | [decision_students_directly_and_through_colleges](decision_students_directly_and_through_colleges.md) |
 | Launch sequencing | Pilot cohort first | [founding_cohort_free_for_honest_feedback](founding_cohort_free_for_honest_feedback.md) |
 | Metrics and feedback loops | One number proposed; early signals not defined | [one_owner_one_number_not_split_vendors](one_owner_one_number_not_split_vendors.md) |
 
-- **The motion must follow how colleges buy.** Today a student can't try WePrepare unless their college deploys it (competitor review). So we can't be product-led yet. A college decision involves the placement officer and management: a committee, which is sales-led territory. Peer colleges following each other suggests a community element among placement officers (see [founding_cohort_free_for_honest_feedback](founding_cohort_free_for_honest_feedback.md)). This is our reading, to confirm in pilot interviews.
+- **The motion follows how each customer buys.** Students can sign up on their own (decided 2026-12-06), so the student side is product-led: the first session has to show the value. A college decision involves the placement officer and management: a committee, which is sales-led territory. Peer colleges following each other suggests a community element among placement officers (see [founding_cohort_free_for_honest_feedback](founding_cohort_free_for_honest_feedback.md)). This is our reading, to confirm in pilot interviews.
 - **Pricing decides who can say yes.** Is the price something a placement officer can approve alone, or does it go to management and procurement? That shapes the ideal customer, the sales cycle, and the one-page brief for management.
 - **One job per channel**, as a draft:
+  - the student page and the in-app invite earn sign-ups;
   - website deep pages earn a conversation with a placement officer;
   - the one-page brief earns the forward to management;
   - pilot colleges shorten the trust gap with peer colleges.

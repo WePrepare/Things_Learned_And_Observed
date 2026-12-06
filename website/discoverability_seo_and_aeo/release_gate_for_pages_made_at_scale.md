@@ -35,7 +35,7 @@
 | Companies and drive formats | What does [company] ask? | Our counts came from one college's data | — | **Drop.** It isn't ours to publish (branding rule of 2026-12-02) |
 | Cities or colleges ("placement prep in [city]") | — | Nothing differs by location | — | **Drop.** This is the doorway pattern |
 
-- **Students can't sign up without their college.** So "start practising" isn't an action a public reader can take. Each page has to be useful on its own, for example sample questions with what a strong answer covers.
+- **Students can sign up directly (decided 2026-12-06; [decision_students_directly_and_through_colleges](../../product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)).** So a role page can end with "start a practice interview for this role". It must still answer the reader's question on the page first, for example with sample questions and what a strong answer covers. Sign-up is the next step, not the answer.
 - **Withholding a page when data is missing** is the same rule as the figures file: the build refuses rather than invents (see [page_structure_that_ai_engines_quote](page_structure_that_ai_engines_quote.md)).
 - **This is the scale version of rules we already have:** one version per page, for people ([technical_seo_basics_the_build_checks](technical_seo_basics_the_build_checks.md)); hubs and spokes, one job per page ([deep_pages_get_cited_not_the_homepage](deep_pages_get_cited_not_the_homepage.md)); only data that is ours to publish ([one_citable_asset_per_quarter](one_citable_asset_per_quarter.md)).
 

@@ -35,3 +35,9 @@ This list holds only what we learned from reading. The blockers our own tests fo
 ## Keep doing after launch
 
 - [ ] Weekly: review the agent traces. Loosen a guardrail only after several clean weeks. → [agent_guardrails_from_day_one](../ai_and_llm/safety_and_guardrails/agent_guardrails_from_day_one.md)
+
+## Open sign-up (students without a college)
+
+- [ ] B1 closed: `AUTH_MODE=email` runs in production, with an email-sending service and its sending limits. → [decision_students_directly_and_through_colleges](../product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)
+- [ ] Usage limits per account and per network on model calls. → [decision_students_directly_and_through_colleges](../product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)
+- [ ] Students can delete their own account, and the deletion reaches every module. → [decision_students_directly_and_through_colleges](../product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)

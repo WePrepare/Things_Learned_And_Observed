@@ -22,6 +22,7 @@ Checked 2026-12-06 by searching each backend for DELETE routes. Deletion done an
 
 - **M04's full delete does not tell other modules.** Its `delete_memory` removes M04's own rows; we found no event or call to other modules. So one request to M04 leaves transcripts, scores and counselor conversations behind.
 - **India's data protection law (the DPDP Act) gives people a right to have their data erased.** Confirm the exact obligations when the privacy policy is written.
+- **Direct students need to delete their own account.** Since 2026-12-06 students can sign up without a college ([decision_students_directly_and_through_colleges](../../product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)), so there is no college to ask on their behalf.
 - **The privacy policy must not promise what the code can't do.** If it promises deletion, every module must actually delete.
 - **This table covers six modules.** The others that store student data need the same check.
 

@@ -20,9 +20,8 @@
 
 ## How it applies to WePrepare
 
-- **We have two sides: the buyer and the user.** The college buys (placement cell, placement officer, management); the student uses it. S005 says the messaging leads with one.
-  - **Today the product is sold through colleges.** Our competitor review notes that "a student can't try us without the college deploying it". That points to the placement officer as the primary customer for now.
-  - This is a decision for the team, not settled.
+- **We have two customers (decided 2026-12-06).** Students sign up directly; colleges buy for a batch ([decision_students_directly_and_through_colleges](../go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)). Each needs its own profile. S005's rule still applies page by page: each page leads with one of them.
+- **Hypotheses about direct students** (ours, not facts): final-year students in the months before placement season; students at colleges with few mock rounds; students who prepare alone.
 - **We cannot run the exercise yet, because we have no customers.** The ideal customer profile is a hypothesis until the pilot cohort gives us real colleges to describe (see [founding_cohort_free_for_honest_feedback](../go_to_market_and_distribution/founding_cohort_free_for_honest_feedback.md)).
 - **Hypotheses to test in pilot interviews** (ours, not facts):
   - which colleges hurt most: size, type, how many students sit placement drives;
@@ -37,4 +36,4 @@
 
 ## Open questions
 
-- Is the primary customer for messaging the placement officer (who buys) or the student (who uses)? Decide before the website copy is written.
+- Which students does the student page lead with (year, stream, kind of college)? Decide from the first direct sign-ups.

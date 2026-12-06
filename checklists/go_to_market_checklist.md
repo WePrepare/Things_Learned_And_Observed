@@ -5,9 +5,15 @@ Actions the notes call for in reaching colleges and growing. Each item links to 
 ## Before the website copy
 
 - [ ] Every co-founder finishes the positioning sentence; the answers are compared and settled into one. → [positioning_is_a_decision_not_a_tagline](../product_and_growth/positioning_and_messaging/positioning_is_a_decision_not_a_tagline.md)
-- [ ] Decide whether the placement officer or the student is the primary customer for messaging. → [ideal_customer_profile_narrow_and_specific](../product_and_growth/positioning_and_messaging/ideal_customer_profile_narrow_and_specific.md)
+- [ ] Write the two entry pages' one-liners: one for students, one for placement officers (both customers, decided 2026-12-06). → [ideal_customer_profile_narrow_and_specific](../product_and_growth/positioning_and_messaging/ideal_customer_profile_narrow_and_specific.md)
 - [ ] Write the ideal-customer hypothesis in painful detail, every line marked unproven. → [ideal_customer_profile_narrow_and_specific](../product_and_growth/positioning_and_messaging/ideal_customer_profile_narrow_and_specific.md)
 - [ ] Update the competitor review (e.g. the question bank is now fully approved) before reusing it for the teardown. → [competitive_framing_name_the_old_way](../product_and_growth/positioning_and_messaging/competitive_framing_name_the_old_way.md)
+
+## Before students can sign up on their own
+
+- [ ] Student pricing decided (free, limited or paid), and how it is shown alongside the no-prices rule. → [decision_students_directly_and_through_colleges](../product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)
+- [ ] Who pays for each direct student's model calls is decided, and the model plan covers open sign-up. → [decision_students_directly_and_through_colleges](../product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)
+- [ ] Terms, privacy notice and consent at sign-up, naming the model providers, with an age confirmation. → [decision_students_directly_and_through_colleges](../product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)
 
 ## Before the first pilot
 
@@ -30,7 +36,7 @@ Actions the notes call for in reaching colleges and growing. Each item links to 
 - [ ] Keep the pilot motion manual: the enquiry log is a simple sheet or table; no outreach automation or custom CRM until one of the four signs appears. → [go_to_market_engineer_not_before_product_market_fit](../product_and_growth/go_to_market_and_distribution/go_to_market_engineer_not_before_product_market_fit.md)
 - [ ] Give AI visibility its own line in the go-to-market plan, with an owner. → [go_to_market_is_six_decisions_not_a_launch_deck](../product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md)
 - [ ] Ask each pilot college, with consent, whether they would mention WePrepare on their own placement page or in their news. → [go_to_market_is_six_decisions_not_a_launch_deck](../product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md)
-- [ ] Name one owner for growth and one number they are accountable for (candidate: pilot colleges whose students practise every week). → [one_owner_one_number_not_split_vendors](../product_and_growth/go_to_market_and_distribution/one_owner_one_number_not_split_vendors.md)
+- [ ] Name one owner for growth and one number they are accountable for (candidate: students practising every week, reported for direct students and college batches separately). → [one_owner_one_number_not_split_vendors](../product_and_growth/go_to_market_and_distribution/one_owner_one_number_not_split_vendors.md)
 - [ ] Run the positioning sprint with the pilot colleges: interviews with their exact words recorded, category, hierarchy, teardown, then a two-week hero test. → [positioning_sprint_from_interviews_to_a_tested_one_liner](../product_and_growth/positioning_and_messaging/positioning_sprint_from_interviews_to_a_tested_one_liner.md)
 - [ ] After the pilots, replace the ideal-customer hypothesis with what the pilot colleges showed. → [ideal_customer_profile_narrow_and_specific](../product_and_growth/positioning_and_messaging/ideal_customer_profile_narrow_and_specific.md)
 

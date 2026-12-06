@@ -46,6 +46,7 @@ What students and colleges need, how they start using WePrepare and keep using i
 
 | Note | In one line | Matters at |
 |---|---|---|
+| [decision_students_directly_and_through_colleges](go_to_market_and_distribution/decision_students_directly_and_through_colleges.md) | **Decided 2026-12-06:** students sign up directly and colleges buy for a batch; what it changes, and what must be true first | website build, before deployment |
 | [go_to_market_is_six_decisions_not_a_launch_deck](go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md) | **Start here.** Ideal customer, positioning, pricing, motion, launch order, early signals; where each stands for us; colleges buy sales-led | at launch |
 | [which_growth_help_to_hire_and_what_each_skips](go_to_market_and_distribution/which_growth_help_to_hire_and_what_each_skips.md) | CMO (fractional and full-time), CRO, consultant, agencies, operating partner: what each owns and skips; the cost of the gap; three failure patterns; five questions to pick | reference |
 | [one_owner_one_number_not_split_vendors](go_to_market_and_distribution/one_owner_one_number_not_split_vendors.md) | Split ownership means green dashboards and a flat number; name one owner and one growth number; consolidate at renewal | reference, at launch |

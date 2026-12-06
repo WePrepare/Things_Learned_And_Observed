@@ -23,9 +23,9 @@
 - **One part belongs in the website's first version:** saving how each enquiry arrived. It costs almost nothing now and can't be recovered later. It is useful without ads too, because it shows which page, forwarded link or AI assistant brought a college.
 - **If we ever advertise, two kinds of wrong click are likely.** This is our guess, from the category risk in [make_our_category_unmistakable_to_every_engine](../../website/discoverability_seo_and_aeo/make_our_category_unmistakable_to_every_engine.md):
   - employers searching "AI interview" for a screening tool;
-  - students searching for free mock interviews, who can't sign up without their college.
+  - students searching for free mock interviews.
   
-  Both would fill in forms and neither would buy, which is exactly the trap above.
+  The first would fill in forms and never buy. Since 2026-12-06 the second can sign up directly ([decision_students_directly_and_through_colleges](decision_students_directly_and_through_colleges.md)), so whether they are a customer or a cost depends on what students pay.
 - **Only business enquiries may ever be sent to an ad platform.** Never student data, hashed or not.
 
 ## Build in from day one

@@ -36,7 +36,7 @@ We run no webinars. The closest thing we have is the demo video. Checked 2026-12
 | What do we do next? | No; it ends on the tagline |
 
 - **The "no" rows are written sections, not new footage.** They can go live beside the video from day one.
-- **If placement officers are our primary customer, the video alone is the wrong first thing to show them.** That decision is still open (see [ideal_customer_profile_narrow_and_specific](../../product_and_growth/positioning_and_messaging/ideal_customer_profile_narrow_and_specific.md)).
+- **The video speaks to students, which suits the student page.** Students can sign up directly since 2026-12-06 ([decision_students_directly_and_through_colleges](../../product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)). On the college page, placement officers need the written sections first.
 - **The closing promise, "you walk in ready", is an outcome we can't prove yet.** Our rule is no outcome promises until the pilots prove them (see [messaging_hierarchy_one_liner_pillars_proof](../../product_and_growth/positioning_and_messaging/messaging_hierarchy_one_liner_pillars_proof.md)).
 - **Captions and chapters can be generated.** `vo6.ts` holds every narrated word with its time. The video file has no chapter markers, and the project folder has no caption file. The interview and group-discussion footage has speech that isn't in `vo6.ts`, so those lines must be transcribed separately.
 
@@ -66,4 +66,4 @@ We run no webinars. The closest thing we have is the demo video. Checked 2026-12
 
 ## Open questions
 
-- Do we need a second, short video for placement officers? Decide after settling who the messaging leads with.
+- Do we need a second, short video for placement officers, for the college page?

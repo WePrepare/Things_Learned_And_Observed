@@ -26,7 +26,7 @@
 ## How it applies to WePrepare
 
 - **We have no vendors, but the same split can happen inside a team of three co-founders.** Each owns a slice (product, engineering, outreach) and nobody owns the growth number. The open question in [which_growth_help_to_hire_and_what_each_skips](which_growth_help_to_hire_and_what_each_skips.md), "who owns growth end to end?", is the same question.
-- **We need one number to choose.** A candidate, to decide on: pilot colleges whose students are practising every week. Every growth activity should be able to say how it moves that number.
+- **We need one number to choose.** A candidate, to decide on: students practising every week, reported separately for direct students and college batches (both channels since 2026-12-06). Every growth activity should be able to say how it moves that number.
 - **The pattern shows up in our engineering too:** green module suites with a broken student journey. See [green_module_suites_are_not_a_working_journey](../../testing_and_quality/release_gates/green_module_suites_are_not_a_working_journey.md).
 
 ## At launch

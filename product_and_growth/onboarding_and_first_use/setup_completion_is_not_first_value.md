@@ -35,7 +35,7 @@
 - **"Finished an interview" alone is a setup-like event.** The feedback that names what to fix is what a student would call value. Our earlier early-warning signal ("the share of pilot students who finish a first mock interview in their first week", in [go_to_market_is_six_decisions_not_a_launch_deck](../go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md)) should use this first-value event instead.
 - **The college's first value may wait on a report schedule.** M24's default schedule is the 2nd and 4th Monday of each month (`config.py`, checked 2026-12-06). It can be configured, but by default a college that starts just after a report can wait up to three weeks for its first one. Before the pilots, check whether placement officers have another place to see their batch sooner, or send a first report at the end of the first week.
 - **Derive the timestamps from data the modules already keep.** Use M06's sessions, M13's evaluations and M04's consent records, not a separate tracking layer that can drift from them (the "no hardcoding" rule).
-- **The segments that matter:** college type and size, and the student's target track. There is no self-serve path yet, so every college is assisted.
+- **The segments that matter:** how the student came (signed up directly, or through a college), college type and size, and the student's target track. A direct student's clock starts at sign-up; a college's at pilot kickoff ([decision_students_directly_and_through_colleges](../go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)).
 
 ## Build in from day one
 

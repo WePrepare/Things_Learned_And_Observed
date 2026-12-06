@@ -13,6 +13,7 @@ What we learn from the articles we read, sorted by topic, for deploying WePrepar
 | Building the website | [product_and_growth/positioning_and_messaging/](product_and_growth/positioning_and_messaging/) (what to say), [website/](website/) (how to build it), then [checklists/website_launch_checklist.md](checklists/website_launch_checklist.md) |
 | Planning how we reach colleges | [product_and_growth/](product_and_growth/), then [checklists/go_to_market_checklist.md](checklists/go_to_market_checklist.md) |
 | Looking for an article we read | [SOURCES.md](SOURCES.md) |
+| Checking what is decided and what is still open | [DECISIONS.md](DECISIONS.md) |
 
 ## Categories
 

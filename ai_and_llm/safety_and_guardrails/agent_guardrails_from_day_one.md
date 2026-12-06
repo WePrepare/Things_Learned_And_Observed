@@ -42,6 +42,7 @@
   - Rovix (M21);
   - goal follow-up (M22).
 - **Spend caps protect other students.** Our model provider's token quotas are shared across all sessions. One runaway loop can use up the quota other students' interviews need, so a cap per session is a fairness rule, not only a cost rule.
+- **Open sign-up raises the stakes.** Since 2026-12-06 anyone with an email address can become a student ([decision_students_directly_and_through_colleges](../../product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)). Caps per account and per network keep fake or runaway accounts from using up everyone's quota.
 - **Traces need logs, and we have none.** No backend writes a log file yet (Deployment_Analysis H5). See [access_logs_that_show_ai_crawlers](../../deployment/observability_logs_and_metrics/access_logs_that_show_ai_crawlers.md).
 - **Memory with deletion wired is not true across modules yet.** See [erasure_must_reach_every_module](../../security_and_privacy/student_data_protection_and_compliance/erasure_must_reach_every_module.md).
 - **Label what is AI.** Our interviewers' faces and voices are generated, and the candidate in our demo videos is a generated face. Marketing material that shows them should say so.
