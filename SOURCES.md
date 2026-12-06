@@ -170,3 +170,26 @@ Notes from this source:
   - [Measuring citations](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md): freeze the panel, three prompt shapes, trends not snapshots, share of voice.
   - [Pages made to be forwarded, and asked how they heard](website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md): how to design the field, and its biases.
   - [The AEO map](website/discoverability_seo_and_aeo/aeo_builds_on_seo_fundamentals.md).
+
+---
+
+<a id="s008"></a>
+### S008 · Agentic Marketing Explained: Be the Brand AI Recommends
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy, Rothenhall Partners (company journal); same author and firm as S001–S007 |
+| Published | 14 September 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor.** About agentic marketing; the AI-search half repeats S001–S007. It ends with a pitch and a link to the firm's pricing. |
+| Topic | AI agents in marketing; guardrails; risks (prompt injection, spec gaming); a 90-day starter |
+
+Its guardrail and risk lessons apply to WePrepare's own product agents, not only to marketing. Checking our code against them found two gaps before deployment: injection defence and erasure.
+
+Notes from this source:
+- [Agent guardrails from day one](ai_and_llm/safety_and_guardrails/agent_guardrails_from_day_one.md) (new)
+- [Indirect prompt injection from student documents](ai_and_llm/safety_and_guardrails/indirect_prompt_injection_from_student_documents.md) (new)
+- [Erasure must reach every module](security_and_privacy/student_data_protection_and_compliance/erasure_must_reach_every_module.md) (new)
+- [Agentic marketing: one use case at a time](product_and_growth/go_to_market_and_distribution/agentic_marketing_one_use_case_at_a_time.md) (new)
+- Added to: [Measuring citations](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md): log the tone.

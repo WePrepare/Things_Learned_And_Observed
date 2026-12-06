@@ -9,7 +9,7 @@ What we learn from the articles we read, sorted by topic, for deploying WePrepar
 
 | When you are… | Open |
 |---|---|
-| Finalizing the deployment | [deployment/](deployment/), [security_and_privacy/](security_and_privacy/), then [checklists/deployment_readiness_checklist.md](checklists/deployment_readiness_checklist.md) |
+| Finalizing the deployment | [deployment/](deployment/), [security_and_privacy/](security_and_privacy/), [ai_and_llm/](ai_and_llm/), then [checklists/deployment_readiness_checklist.md](checklists/deployment_readiness_checklist.md) |
 | Building the website | [product_and_growth/positioning_and_messaging/](product_and_growth/positioning_and_messaging/) (what to say), [website/](website/) (how to build it), then [checklists/website_launch_checklist.md](checklists/website_launch_checklist.md) |
 | Planning how we reach colleges | [product_and_growth/](product_and_growth/), then [checklists/go_to_market_checklist.md](checklists/go_to_market_checklist.md) |
 | Looking for an article we read | [SOURCES.md](SOURCES.md) |

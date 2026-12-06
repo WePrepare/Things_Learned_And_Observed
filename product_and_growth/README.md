@@ -34,4 +34,5 @@ What students and colleges need, how they start using WePrepare and keep using i
 | Note | In one line | Matters at |
 |---|---|---|
 | [which_growth_help_to_hire_and_what_each_skips](go_to_market_and_distribution/which_growth_help_to_hire_and_what_each_skips.md) | CMO, CRO, consultant, agencies, operating partner: what each owns and skips; five questions to pick | reference |
-| [founding_cohort_free_for_honest_feedback](go_to_market_and_distribution/founding_cohort_free_for_honest_feedback.md) | Open with a few pilot colleges; agree before starting what is measured | at launch |
+| [founding_cohort_free_for_honest_feedback](go_to_market_and_distribution/founding_cohort_free_for_honest_feedback.md) | Open with a few pilot colleges whose peers follow them; agree before starting what is measured | at launch |
+| [agentic_marketing_one_use_case_at_a_time](go_to_market_and_distribution/agentic_marketing_one_use_case_at_a_time.md) | Agents run the motion, humans own the number; one use case, baseline first; for us only "content built to be cited" applies yet | reference |

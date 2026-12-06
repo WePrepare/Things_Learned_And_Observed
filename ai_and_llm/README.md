@@ -17,4 +17,9 @@ The language models behind WePrepare's interviewers, scoring and notes: how to c
 
 ## Notes
 
-None yet.
+### safety_and_guardrails/
+
+| Note | In one line | Matters at |
+|---|---|---|
+| [agent_guardrails_from_day_one](safety_and_guardrails/agent_guardrails_from_day_one.md) | Allowlists, caps per session, human approval before anything leaves the app, kept traces, AI labels; fixed workflows before agents | before deployment |
+| [indirect_prompt_injection_from_student_documents](safety_and_guardrails/indirect_prompt_injection_from_student_documents.md) | Resumes, JDs, slides and spoken answers are untrusted; M01/M02 defend, the scorer (M13) shows no defence in code; one shared helper in Platform_Core | before deployment |

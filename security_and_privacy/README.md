@@ -17,4 +17,10 @@ Keeping accounts, systems and student data safe, and staying within the law.
 
 ## Notes
 
-None yet.
+### student_data_protection_and_compliance/
+
+| Note | In one line | Matters at |
+|---|---|---|
+| [erasure_must_reach_every_module](student_data_protection_and_compliance/erasure_must_reach_every_module.md) | M04 and M01 can delete a student; M06, M13 and M16 show no deletion route, and M04's delete tells no one; one request must reach every module | before deployment |
+
+Related: injection through student documents is in [ai_and_llm/safety_and_guardrails](../ai_and_llm/safety_and_guardrails/indirect_prompt_injection_from_student_documents.md).

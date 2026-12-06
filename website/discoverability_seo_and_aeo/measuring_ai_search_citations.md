@@ -1,6 +1,6 @@
 # Measuring AI search citations: prompts, referrals, decay
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S007](../../SOURCES.md#s007) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S007](../../SOURCES.md#s007), [S008](../../SOURCES.md#s008) · **Updated:** 2026-12-06
 
 ## What to learn
 
@@ -13,6 +13,7 @@ There is no Search Console for Perplexity, so measure in five layers. (S001, S00
    - **Judge the trend over two to three months, never a single run.** Answers vary from run to run. (S007)
    - **Share of voice** is our citations divided by all citations in the same prompts. It matters once we appear at all. (S007)
    - **Log how accurately the answer describes us,** not only whether it names us. (S006)
+   - **Log the tone too:** positive, neutral or negative. Track visibility, share of voice and sentiment per engine. (S008)
    - Log which sites are cited and where we appear in the list.
    - Log whether we are cited inline or only as a footnote.
    - **Run each prompt several times.** AI answers change every couple of days, so one run is a sample, not a result. (S002)
@@ -52,7 +53,7 @@ Report each engine as its own line, never one blended score (see [how_perplexity
 ## Build in from day one
 
 - [ ] **Public-page analytics that record the referring site of each visit,** so perplexity.ai, ChatGPT and Google each show up as their own line. Choose the tool with student-data rules in mind.
-- [ ] **A prompt log ready to fill.** Columns: date, engine, prompt, run number, category the engine assumed, description accurate (and what was wrong), sites cited, competitors cited, our position, inline or footnote.
+- [ ] **A prompt log ready to fill.** Columns: date, engine, prompt, run number, category the engine assumed, description accurate (and what was wrong), tone, sites cited, competitors cited, our position, inline or footnote.
 
 ## At launch
 

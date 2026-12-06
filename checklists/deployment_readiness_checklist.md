@@ -8,7 +8,24 @@ This list holds only what we learned from reading. The blockers our own tests fo
 
 - [ ] The public website is served as static files, separate from the app's servers. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 
+## AI safety
+
+- [ ] One shared untrusted-input helper in Platform_Core (from M01/M02's `safety.py`). Every module that sends student text to a model uses it. → [indirect_prompt_injection_from_student_documents](../ai_and_llm/safety_and_guardrails/indirect_prompt_injection_from_student_documents.md)
+- [ ] Injection tests per module: a planted instruction in a resume, a JD, a slide and a spoken answer leaves the score and advice unchanged. M13's prompt building is read and confirmed first. → [indirect_prompt_injection_from_student_documents](../ai_and_llm/safety_and_guardrails/indirect_prompt_injection_from_student_documents.md)
+- [ ] Every module that calls a model has a cap per session on steps and tokens. → [agent_guardrails_from_day_one](../ai_and_llm/safety_and_guardrails/agent_guardrails_from_day_one.md)
+- [ ] Every agent action leaves a kept trace (prompt version, tool calls, outcome). → [agent_guardrails_from_day_one](../ai_and_llm/safety_and_guardrails/agent_guardrails_from_day_one.md)
+- [ ] Nothing leaves the app (emails, reports to admins, posts, promises to a college) without a human approving it. → [agent_guardrails_from_day_one](../ai_and_llm/safety_and_guardrails/agent_guardrails_from_day_one.md)
+
+## Student data
+
+- [ ] One erasure request reaches every module that holds the student's data, and each confirms. A cross-module test proves nothing is left. → [erasure_must_reach_every_module](../security_and_privacy/student_data_protection_and_compliance/erasure_must_reach_every_module.md)
+- [ ] A retention period for each kind of student data, enforced by a scheduled job. → [erasure_must_reach_every_module](../security_and_privacy/student_data_protection_and_compliance/erasure_must_reach_every_module.md)
+
 ## Logs and monitoring
 
 - [ ] The public website's host writes access logs (time, path, status, size, user agent), kept for a set period. → [access_logs_that_show_ai_crawlers](../deployment/observability_logs_and_metrics/access_logs_that_show_ai_crawlers.md)
 - [ ] A report shows which AI crawlers fetched which public pages, and with what status. → [access_logs_that_show_ai_crawlers](../deployment/observability_logs_and_metrics/access_logs_that_show_ai_crawlers.md)
+
+## Keep doing after launch
+
+- [ ] Weekly: review the agent traces. Loosen a guardrail only after several clean weeks. → [agent_guardrails_from_day_one](../ai_and_llm/safety_and_guardrails/agent_guardrails_from_day_one.md)
