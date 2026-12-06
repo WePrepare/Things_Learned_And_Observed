@@ -10,7 +10,7 @@ What we learn from the articles we read, sorted by topic, for deploying WePrepar
 | When you are… | Open |
 |---|---|
 | Finalizing the deployment | [deployment/](deployment/), [security_and_privacy/](security_and_privacy/), then [checklists/deployment_readiness_checklist.md](checklists/deployment_readiness_checklist.md) |
-| Building the website | [website/](website/), then [checklists/website_launch_checklist.md](checklists/website_launch_checklist.md) |
+| Building the website | [product_and_growth/positioning_and_messaging/](product_and_growth/positioning_and_messaging/) (what to say), [website/](website/) (how to build it), then [checklists/website_launch_checklist.md](checklists/website_launch_checklist.md) |
 | Planning how we reach colleges | [product_and_growth/](product_and_growth/), then [checklists/go_to_market_checklist.md](checklists/go_to_market_checklist.md) |
 | Looking for an article we read | [SOURCES.md](SOURCES.md) |
 
@@ -24,7 +24,7 @@ What we learn from the articles we read, sorted by topic, for deploying WePrepar
 | [ai_and_llm/](ai_and_llm/) | Models and providers, prompting, evaluation, token cost and rate limits, guardrails, retrieval and agents |
 | [voice_video_and_realtime/](voice_video_and_realtime/) | Text-to-speech, speech-to-text, turn-taking and latency, faces and avatars, streaming |
 | [testing_and_quality/](testing_and_quality/) | End-to-end tests, API and contract tests, load tests, release gates |
-| [product_and_growth/](product_and_growth/) | Onboarding, retention, user research, the interview-prep domain, competitors, go-to-market |
+| [product_and_growth/](product_and_growth/) | Positioning and messaging, onboarding, retention, user research, the interview-prep domain, competitors, go-to-market |
 | [business_and_legal/](business_and_legal/) | Model and asset licences, terms and privacy policy, pricing (internal only), incubation |
 | [engineering_practice/](engineering_practice/) | Architecture, code organization, team workflow, open-source practice |
 | [checklists/](checklists/) | Every action the notes call for, in the order we would do them |

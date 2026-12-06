@@ -13,9 +13,21 @@ What students and colleges need, how they start using WePrepare and keep using i
 | `user_research/` | Interviews, feedback, what students and placement officers say |
 | `interview_prep_domain/` | How real interviews and placement drives work |
 | `competitors_and_market/` | Other interview-practice products and the market |
-| `go_to_market_and_distribution/` | Reaching colleges, partnerships, positioning |
+| `positioning_and_messaging/` | Category, ideal customer, the old way we replace, the message at each depth |
+| `go_to_market_and_distribution/` | Reaching colleges, pilots, partnerships, outside help |
 
 ## Notes
+
+### positioning_and_messaging/
+
+| Note | In one line | Matters at |
+|---|---|---|
+| [positioning_is_a_decision_not_a_tagline](positioning_and_messaging/positioning_is_a_decision_not_a_tagline.md) | **Start here.** The sentence test, the four pillars, three traps; our risk is the feature list | website build |
+| [category_choice_join_subsegment_or_name](positioning_and_messaging/category_choice_join_subsegment_or_name.md) | Sub-segment first (interview practice for campus placements); name a category only after proof | website build |
+| [ideal_customer_profile_narrow_and_specific](positioning_and_messaging/ideal_customer_profile_narrow_and_specific.md) | One narrow customer in painful detail; ours is a hypothesis until the pilots; buyer or student leads? | at launch |
+| [competitive_framing_name_the_old_way](positioning_and_messaging/competitive_framing_name_the_old_way.md) | Old way → why it breaks now → new way → proof; our tagline already names the old way | website build |
+| [messaging_hierarchy_one_liner_pillars_proof](positioning_and_messaging/messaging_hierarchy_one_liner_pillars_proof.md) | Hero one-liner, three pillars that can't ship without proof, a proof room; no placement promises until pilots prove them | website build |
+| [positioning_sprint_from_interviews_to_a_tested_one_liner](positioning_and_messaging/positioning_sprint_from_interviews_to_a_tested_one_liner.md) | Interviews in customers' words, then category, hierarchy, teardown, and a two-week hero test | at launch |
 
 ### go_to_market_and_distribution/
 

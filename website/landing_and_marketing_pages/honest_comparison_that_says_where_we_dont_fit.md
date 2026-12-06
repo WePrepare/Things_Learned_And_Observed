@@ -1,6 +1,6 @@
 # An honest comparison: say what each option skips, and where we don't fit
 
-> **Category:** website › landing_and_marketing_pages · **Matters at:** website build · **Sources:** [S002](../../SOURCES.md#s002) · **Updated:** 2026-12-06
+> **Category:** website › landing_and_marketing_pages · **Matters at:** website build · **Sources:** [S002](../../SOURCES.md#s002), [S005](../../SOURCES.md#s005) · **Updated:** 2026-12-06
 
 ## What to learn
 
@@ -8,6 +8,7 @@
 - **Put yourself in the comparison, and say when you are the wrong choice.** S002 puts its own firm in the last row and tells readers who need one narrow thing to hire a specialist instead: "we'd rather tell you that now than take the engagement anyway." That candour is what makes the rest of the page believable. (S002)
 - **Give buyers an ordered set of questions that picks for them.** S002 asks five yes/no questions in order; the first "yes" names the right option. A confusing choice becomes a short path. (S002)
 - **Explain why the choice is confusing before solving it.** A short section on why the options sound alike sets up the comparison. (S002)
+- **Make the comparison obvious without naming rivals rudely.** Include manual work and doing nothing as options. Show, for each, where it wins and where it loses for our customer. (S005) The positioning behind the table is in [competitive_framing_name_the_old_way](../../product_and_growth/positioning_and_messaging/competitive_framing_name_the_old_way.md).
 - **Say where your definitions and numbers come from.** S002 closes with "our own working definitions, not a formal industry taxonomy". (S002)
 
 ## How it applies to WePrepare

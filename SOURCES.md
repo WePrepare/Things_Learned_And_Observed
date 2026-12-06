@@ -96,3 +96,27 @@ Notes from this source:
   - [Measuring citations](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md): check the category, across several engines.
   - [Be described on the sites AI engines read](website/discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md): the provider's own pages are not independent evidence.
   - [One canonical description](website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md): it must name the category unmistakably.
+
+---
+
+<a id="s005"></a>
+### S005 · Startup Positioning India: The Founder's Playbook
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy, Rothenhall Partners (company journal); same author and firm as S001–S004 |
+| Published | 7 September 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor.** A playbook illustrated with Indian B2B companies (Zerodha, Zoho, Postman, Freshworks, Razorpay, BrowserStack, Darwinbox); it ends with a pitch for the firm's positioning sprint. |
+| Topic | Positioning: category, ideal customer profile, competitive framing, messaging hierarchy, a two-week sprint |
+
+Notes from this source:
+- New, in [product_and_growth/positioning_and_messaging/](product_and_growth/positioning_and_messaging/):
+  - [Positioning is a decision, not a tagline](product_and_growth/positioning_and_messaging/positioning_is_a_decision_not_a_tagline.md)
+  - [Category choice](product_and_growth/positioning_and_messaging/category_choice_join_subsegment_or_name.md)
+  - [Ideal customer profile](product_and_growth/positioning_and_messaging/ideal_customer_profile_narrow_and_specific.md)
+  - [Competitive framing](product_and_growth/positioning_and_messaging/competitive_framing_name_the_old_way.md)
+  - [Messaging hierarchy](product_and_growth/positioning_and_messaging/messaging_hierarchy_one_liner_pillars_proof.md)
+  - [Positioning sprint](product_and_growth/positioning_and_messaging/positioning_sprint_from_interviews_to_a_tested_one_liner.md)
+- Added to: [Honest comparison](website/landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md): make the comparison obvious without naming rivals rudely; include manual work.

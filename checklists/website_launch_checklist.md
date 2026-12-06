@@ -4,6 +4,13 @@ What the website must have from its first version, so none of it has to be added
 
 ## Build in from day one
 
+**Message (decided before any copy is written)**
+- [ ] The positioning sentence ("We are the ___ for ___ who struggle with ___, unlike ___") is written and agreed. It lives in one config place with the canonical description. → [positioning_is_a_decision_not_a_tagline](../product_and_growth/positioning_and_messaging/positioning_is_a_decision_not_a_tagline.md)
+- [ ] The homepage follows the hierarchy: a hero (who + outcome, no feature list), three pillars, then links to the proof pages. → [messaging_hierarchy_one_liner_pillars_proof](../product_and_growth/positioning_and_messaging/messaging_hierarchy_one_liner_pillars_proof.md)
+- [ ] A pillar cannot ship without proof: the build refuses a pillar whose quote or figure is empty. No placement-outcome promises until pilots prove them. → [messaging_hierarchy_one_liner_pillars_proof](../product_and_growth/positioning_and_messaging/messaging_hierarchy_one_liner_pillars_proof.md)
+- [ ] The homepage states the old way in one line, then why it breaks now, our new way, and the proof. → [competitive_framing_name_the_old_way](../product_and_growth/positioning_and_messaging/competitive_framing_name_the_old_way.md)
+- [ ] The hero one-liner can be swapped in one place, and business enquiries and demo requests are counted as conversions. → [positioning_sprint_from_interviews_to_a_tested_one_liner](../product_and_growth/positioning_and_messaging/positioning_sprint_from_interviews_to_a_tested_one_liner.md)
+
 **Rendering and crawling**
 - [ ] Public pages are static HTML. No text or number appears only after JavaScript runs. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 - [ ] A build check fetches every public page without JavaScript and fails if the answer text is missing. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
