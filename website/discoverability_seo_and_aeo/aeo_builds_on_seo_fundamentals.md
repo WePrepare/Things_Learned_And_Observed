@@ -34,7 +34,7 @@ Start here: this note is the map of the folder.
 | Layer | Where it is covered |
 |---|---|
 | 0. Being classified in the right category | [make_our_category_unmistakable_to_every_engine](make_our_category_unmistakable_to_every_engine.md) |
-| SEO fundamentals: crawlable, server-rendered, clean | [serve_html_not_javascript_to_ai_crawlers](serve_html_not_javascript_to_ai_crawlers.md), [structured_data_faqpage_and_article_schema](structured_data_faqpage_and_article_schema.md) |
+| SEO fundamentals: crawlable, server-rendered, clean | [serve_html_not_javascript_to_ai_crawlers](serve_html_not_javascript_to_ai_crawlers.md), [allow_ai_search_crawlers_decide_training_separately](allow_ai_search_crawlers_decide_training_separately.md), [structured_data_faqpage_and_article_schema](structured_data_faqpage_and_article_schema.md) |
 | 1. Chunk-by-chunk structure | [page_structure_that_ai_engines_quote](page_structure_that_ai_engines_quote.md) |
 | 2. One entity across the web | [one_canonical_description_everywhere](one_canonical_description_everywhere.md) |
 | 3. Measuring against a prompt set | [measuring_ai_search_citations](measuring_ai_search_citations.md) |

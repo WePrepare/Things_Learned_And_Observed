@@ -1,6 +1,6 @@
 # Page structure that AI engines quote: answer first, tables, sourced claims
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S011](../../SOURCES.md#s011) · **Updated:** 2026-12-06
 
 ## What to learn
 
@@ -9,6 +9,8 @@
   - Right after each heading, put a short block that answers the question on its own, with no warm-up. S001 suggests 40–60 words; treat that as a starting point.
   - The test: if someone screenshots only that block, it should answer the question.
   - The detail and the proof go below it.
+  - **The sources differ on length.** S001 wants a 40–60 word answer block. S011 wants a 1–2 sentence answer up front, inside a citable unit of roughly 130–170 words: claim, evidence, data, implication. Read them together: the short answer opens the unit, and the unit supports it. (S011)
+  - **The opening third of a page matters most.** Most citations come from it, so the page shouldn't open with background. Keep paragraphs to two or three sentences. (S011)
   - Write the answer in short, plain sentences, without a pile of qualifiers. Put it in text, never only inside an image. The most common failure is an answer buried in paragraph six. (S003)
 - **Put comparisons in real HTML tables.** (S001)
   - Use a `<table>`, not bullet lists or `Name: value` lines. A model can lift a table row cleanly; a list reads as loose text.

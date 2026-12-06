@@ -229,3 +229,30 @@ Notes from this source:
 Notes from this source:
 - [One owner, one number](product_and_growth/go_to_market_and_distribution/one_owner_one_number_not_split_vendors.md) (new)
 - [Green module suites are not a working journey](testing_and_quality/release_gates/green_module_suites_are_not_a_working_journey.md) (new). The article's failure pattern applied to our engineering: the first note in testing_and_quality/.
+
+---
+
+<a id="s011"></a>
+### S011 · How to Appear in ChatGPT: The Technical Playbook for B2B Brands
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy, Rothenhall Partners (company journal); same author and firm as S001–S010 |
+| Published | 21 September 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor.** Its crawler guidance cites OpenAI's own published guidance (OAI-SearchBot vs GPTBot). Its statistics come from named industry reports and are left out. |
+| Topic | Getting named by ChatGPT: crawler access, ChatGPT's three layers, mentions vs citations vs recommendations, entity audit, schema |
+
+**It corrects S001:** Bing is not the only route into ChatGPT answers.
+
+Notes from this source:
+- [Allow AI search crawlers; decide training separately](website/discoverability_seo_and_aeo/allow_ai_search_crawlers_decide_training_separately.md) (new)
+- Added to:
+  - [How the engines choose](website/discoverability_seo_and_aeo/how_perplexity_and_chatgpt_choose_what_to_cite.md): ChatGPT's three layers; mention vs citation vs recommendation.
+  - [Measuring citations](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md): log the visibility type and the qualifier.
+  - [One canonical description](website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md): the entity audit.
+  - [Structured data](website/discoverability_seo_and_aeo/structured_data_faqpage_and_article_schema.md): Organization `sameAs`, HowTo.
+  - [Be described elsewhere](website/discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md): trusted outside mentions; a Wikipedia caution.
+  - [Freshness](website/discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md) and [page structure](website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md): where S011 differs from S001.
+  - [Serve HTML](website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md): the Bing correction.

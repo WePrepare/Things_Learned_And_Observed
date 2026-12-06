@@ -1,6 +1,6 @@
 # One canonical description of WePrepare, used everywhere
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S011](../../SOURCES.md#s011) · **Updated:** 2026-12-06
 
 ## What to learn
 
@@ -10,6 +10,8 @@
 - **Name the people the same way too.** Answer engines resolve entities, not strings. Name the company, the authors and their credentials identically on our site, LinkedIn and every directory. Then the model attaches every mention to one confident entity. (S003)
 - **Five versions of us means no citation.** "If an LLM reads five versions of you, it cites none." If there is only a week, fix the one-line description everywhere before publishing anything new. (S006)
 - **Where it goes:** the homepage, the About page, LinkedIn, Crunchbase and directory listings. On the site, Organization and Person schema back it up. (S006)
+- **When sources conflict, the engine hedges or leaves us out.** Identical name, description and core facts across the site, LinkedIn, review sites, Crunchbase and press give the model one clear signal. "It's about the profile being identical everywhere." (S011)
+- **The audit takes a day.** Search the brand name, the product names and the founders' names on every platform. Make every description, title and category tag identical. (S011)
 - **Name the organization clearly, early on each page.** Say plainly who stands behind the page: an About section or a clear byline. (S001)
 
 ## How it applies to WePrepare
@@ -38,6 +40,7 @@
 ## At launch
 
 - [ ] Use the same sentence on the GitHub org, LinkedIn, Crunchbase, directory listings and the pitch deck.
+- [ ] Run the entity audit: search "WePrepare", the founders' names and any product names on each platform, and make every description, title and category identical.
 
 ## Open questions
 

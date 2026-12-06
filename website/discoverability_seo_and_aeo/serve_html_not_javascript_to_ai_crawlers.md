@@ -11,7 +11,7 @@
 - **Keep numbers and tables in the HTML,** not in charts drawn by JavaScript. (S001)
 - **Help the engines find the pages.** (S001)
   - List the pages in `sitemap.xml`.
-  - Register the site with Bing Webmaster Tools. S001 calls Bing ChatGPT's search partner.
+  - Register the site with Bing Webmaster Tools. S001 calls Bing ChatGPT's search partner. S011 corrects this: Bing is one discovery route, not the ChatGPT check. ChatGPT Search needs OAI-SearchBot allowed (see [allow_ai_search_crawlers_decide_training_separately](allow_ai_search_crawlers_decide_training_separately.md)).
   - Make sure the site appears in Perplexity's index.
 
 ## How it applies to WePrepare
@@ -29,7 +29,7 @@ Checked 2026-12-06:
 - [ ] **A build check for JavaScript-free pages.** It fetches every public page without JavaScript and fails if the page's answer text is missing.
 - [ ] **The build generates `robots.txt` and `sitemap.xml`** from the list of public pages, so a new page is never left out.
   - App routes stay out of the index.
-  - AI search crawlers are allowed on the public pages. Blocking them makes the rest of this folder moot.
+  - AI search crawlers are allowed on the public pages. Blocking them makes the rest of this folder moot. Which crawlers, and the separate decision on training crawlers: [allow_ai_search_crawlers_decide_training_separately](allow_ai_search_crawlers_decide_training_separately.md).
 
 ## At launch
 

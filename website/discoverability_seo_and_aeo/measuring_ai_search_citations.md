@@ -1,13 +1,15 @@
 # Measuring AI search citations: prompts, referrals, decay
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S007](../../SOURCES.md#s007), [S008](../../SOURCES.md#s008) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S007](../../SOURCES.md#s007), [S008](../../SOURCES.md#s008), [S011](../../SOURCES.md#s011) · **Updated:** 2026-12-06
 
 ## What to learn
 
 There is no Search Console for Perplexity, so measure in five layers. (S001, S003, S004)
 
 1. **Ask the engines.** Run a fixed set of the questions buyers ask in ChatGPT with search, Perplexity and Google AI Overviews.
-   - **The sources differ on scale.** S001 runs 10 prompts monthly; S003 runs 20–50 priority prompts weekly; S006 says both in different places; S007 runs 20–30 monthly. Start with what we can sustain.
+   - **The sources differ on scale.** S001 runs 10 prompts monthly; S003 runs 20–50 priority prompts weekly; S006 says both in different places; S007 runs 20–30 monthly; S011 runs 15–25 monthly, each 3–5 times. Start with what we can sustain.
+   - **Log mentions, citations and recommendations separately.** Most AI visibility is a mention without a link, which analytics never see. For a recommendation, record the qualifier the engine used ("best for…"): it shows what the engine thinks we are for. (S011)
+   - **Tools exist to automate this** (S011 names Peec.ai, Otterly AI and Nightwatch). The manual baseline is free and takes an afternoon. (S011)
    - **Freeze the prompt panel, at least for a quarter.** A panel that changes makes every trend meaningless. (S007)
    - **Mix three shapes of prompt:** definitional ("what is…"), comparison ("X vs Y") and buying intent ("which should we use for…"). Engines cite different sources for each. Take them from sales calls, support questions and Search Console queries, phrased as buyers phrase them. (S007)
    - **Judge the trend over two to three months, never a single run.** Answers vary from run to run. (S007)
@@ -53,7 +55,7 @@ Report each engine as its own line, never one blended score (see [how_perplexity
 ## Build in from day one
 
 - [ ] **Public-page analytics that record the referring site of each visit,** so perplexity.ai, ChatGPT and Google each show up as their own line. Choose the tool with student-data rules in mind.
-- [ ] **A prompt log ready to fill.** Columns: date, engine, prompt, run number, category the engine assumed, description accurate (and what was wrong), tone, sites cited, competitors cited, our position, inline or footnote.
+- [ ] **A prompt log ready to fill.** Columns: date, engine, prompt, run number, category the engine assumed, description accurate (and what was wrong), tone, visibility type (mention, citation or recommendation, with the qualifier), sites cited, competitors cited, our position, inline or footnote.
 
 ## At launch
 

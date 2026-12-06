@@ -1,6 +1,6 @@
 # Content freshness: refresh on a schedule, with new figures, not just new dates
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S003](../../SOURCES.md#s003) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S003](../../SOURCES.md#s003), [S011](../../SOURCES.md#s011) · **Updated:** 2026-12-06
 
 ## What to learn
 
@@ -10,6 +10,7 @@
   - Update the figures and the tables.
   - Bump the modified date.
   - Add one new external source.
+- **S011 splits freshness in two:** publish new pieces steadily (it suggests two to four a month), and refresh cornerstone pages every six to twelve months with new data and examples. That is slower than S001's quarterly refresh of figures. Read the two together: figures quarterly, cornerstone pages rewritten less often. (S011)
 - **The sources agree that quarterly is the minimum.** S003 adds that fast-moving topics need refreshing within weeks, and that the dates must be visible on the page, not only in the sitemap. (S003)
 - **Work in this order:** (S001)
   - First, ship the structure: answer blocks, tables, schema.

@@ -7,6 +7,7 @@ This list holds only what we learned from reading. The blockers our own tests fo
 ## Hosting
 
 - [ ] The public website is served as static files, separate from the app's servers. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
+- [ ] The CDN and firewall (not only robots.txt) let the allowed AI search crawlers and their published IP ranges reach the public pages. App routes stay closed to every crawler. → [allow_ai_search_crawlers_decide_training_separately](../website/discoverability_seo_and_aeo/allow_ai_search_crawlers_decide_training_separately.md)
 
 ## Release gate
 
