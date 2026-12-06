@@ -1,13 +1,17 @@
 # Measuring AI search citations: prompts, referrals, decay
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S007](../../SOURCES.md#s007) · **Updated:** 2026-12-06
 
 ## What to learn
 
 There is no Search Console for Perplexity, so measure in five layers. (S001, S003, S004)
 
 1. **Ask the engines.** Run a fixed set of the questions buyers ask in ChatGPT with search, Perplexity and Google AI Overviews.
-   - **The sources differ on scale.** S001 runs 10 prompts monthly; S003 runs 20–50 priority prompts weekly; S006 says both in different places. Start with what we can sustain, and keep the prompts the same every time.
+   - **The sources differ on scale.** S001 runs 10 prompts monthly; S003 runs 20–50 priority prompts weekly; S006 says both in different places; S007 runs 20–30 monthly. Start with what we can sustain.
+   - **Freeze the prompt panel, at least for a quarter.** A panel that changes makes every trend meaningless. (S007)
+   - **Mix three shapes of prompt:** definitional ("what is…"), comparison ("X vs Y") and buying intent ("which should we use for…"). Engines cite different sources for each. Take them from sales calls, support questions and Search Console queries, phrased as buyers phrase them. (S007)
+   - **Judge the trend over two to three months, never a single run.** Answers vary from run to run. (S007)
+   - **Share of voice** is our citations divided by all citations in the same prompts. It matters once we appear at all. (S007)
    - **Log how accurately the answer describes us,** not only whether it names us. (S006)
    - Log which sites are cited and where we appear in the list.
    - Log whether we are cited inline or only as a footnote.
@@ -30,6 +34,8 @@ There is no Search Console for Perplexity, so measure in five layers. (S001, S00
    - S004 ran each prompt once and calls its result "a snapshot". For tracking, S002's advice still holds: run each prompt several times.
 
 Report each engine as its own line, never one blended score (see [how_perplexity_and_chatgpt_choose_what_to_cite.md](how_perplexity_and_chatgpt_choose_what_to_cite.md)).
+
+**This note is Layer 1 of a three-layer chain.** Citations lead, branded search follows, and revenue comes last. See [ai_search_roi_from_citations_to_revenue](ai_search_roi_from_citations_to_revenue.md). (S007)
 
 **Don't judge by referrals alone.** Much of the value is never attributed: people see us named, then come later by searching our name. Judged on sessions alone, a good answer page looks like a failure. (S003)
 

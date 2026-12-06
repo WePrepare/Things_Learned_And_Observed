@@ -23,6 +23,7 @@
   Settle one before the website ships.
 - The website, the GitHub org, LinkedIn, the pitch deck and any directory listing should all use the same sentence, word for word.
 - **The founders' names must match everywhere too.** Use them exactly as on the GitHub org page: Ansh Bajpai, Abhinav Nair, GS Adithya Krishna (Adithya with the "h").
+- **Our name is an ordinary phrase ("we prepare"),** so writing it identically everywhere matters even more. One word, capital W and P, never "We Prepare". That way engines and search tools can tell the company from the phrase. See the branded-search view in [ai_search_roi_from_citations_to_revenue](ai_search_roi_from_citations_to_revenue.md).
 - The branding rules carry over:
   - The name is always "WePrepare".
   - No college name.

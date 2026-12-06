@@ -38,7 +38,7 @@ What the website must have from its first version, so none of it has to be added
 - [ ] A short ordered set of questions that helps a placement officer choose, ending at another option where that is the honest answer. → [honest_comparison_that_says_where_we_dont_fit](../website/landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md)
 - [ ] Every public page has link-preview tags (Open Graph title, description, image) generated from its content and the canonical description. → [pages_made_to_be_forwarded_and_asked_how_they_heard](../website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md)
 - [ ] A one-page brief for management, as a web page and a PDF from one source, that a placement officer can forward. → [pages_made_to_be_forwarded_and_asked_how_they_heard](../website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md)
-- [ ] The enquiry form asks "How did you first hear about us?" (AI assistant, search, another college, WhatsApp, other). → [pages_made_to_be_forwarded_and_asked_how_they_heard](../website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md)
+- [ ] The enquiry form asks "How did you first hear about us?" as a dropdown (shuffled order) plus free text, with an explicit AI-assistant option (AI assistant, search, another college, WhatsApp, other), saved to the enquiry log. → [pages_made_to_be_forwarded_and_asked_how_they_heard](../website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md)
 
 **Figures and dates**
 - [ ] One figures file: every figure has a value, a source link and a date. Pages read from it and show the source and date. The build fails on a figure without a source or date. → [page_structure_that_ai_engines_quote](../website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md)
@@ -52,7 +52,10 @@ What the website must have from its first version, so none of it has to be added
 
 **Measurement**
 - [ ] Public-page analytics record the referring site of each visit (chosen with student-data rules in mind). → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
-- [ ] A prompt log is ready to fill: date, engine, prompt, run number, category the engine assumed, sites cited, competitors cited, our position, inline or footnote. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
+- [ ] A prompt log is ready to fill: date, engine, prompt, run number, category the engine assumed, description accurate (and what was wrong), sites cited, competitors cited, our position, inline or footnote. The prompt panel mixes definitional, comparison and buying-intent prompts, and is frozen for at least a quarter. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
+- [ ] The analytics has an AI-assistant channel (chatgpt.com, perplexity.ai, claude.ai, gemini.google.com, copilot.microsoft.com), reported per platform. → [ai_search_roi_from_citations_to_revenue](../website/discoverability_seo_and_aeo/ai_search_roi_from_citations_to_revenue.md)
+- [ ] A saved branded-query view in Search Console: the one-word name and close variants (the name is also an ordinary phrase), and the founders' names with our category. → [ai_search_roi_from_citations_to_revenue](../website/discoverability_seo_and_aeo/ai_search_roi_from_citations_to_revenue.md)
+- [ ] An enquiry log records each enquiry's first-contact date, self-reported source and outcome. → [ai_search_roi_from_citations_to_revenue](../website/discoverability_seo_and_aeo/ai_search_roi_from_citations_to_revenue.md) → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
 
 ## At launch
 
@@ -60,11 +63,14 @@ What the website must have from its first version, so none of it has to be added
 - [ ] The website URL is set on the WePrepare GitHub org. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 - [ ] The canonical description is used on the GitHub org, LinkedIn, Crunchbase, directory listings and the pitch deck. → [one_canonical_description_everywhere](../website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md)
 - [ ] Baseline logged: the fixed prompt set in all three engines, each prompt run several times.
+- [ ] Baselines recorded for the other two layers: branded impressions, and AI referral volume per platform. → [ai_search_roi_from_citations_to_revenue](../website/discoverability_seo_and_aeo/ai_search_roi_from_citations_to_revenue.md)
 - [ ] Category audit: a buyer question that doesn't name us, plus "what is WePrepare?", asked in six engines (ChatGPT Search, Claude, Google AI, Copilot, Perplexity, Grok). The category each engine assumes is recorded. → [make_our_category_unmistakable_to_every_engine](../website/discoverability_seo_and_aeo/make_our_category_unmistakable_to_every_engine.md) → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
 - [ ] The first citable asset is picked, with an owner, on data that is ours to publish. → [one_citable_asset_per_quarter](../website/discoverability_seo_and_aeo/one_citable_asset_per_quarter.md)
 - [ ] The refresh has an owner, a schedule and a written runbook. → [content_freshness_and_refresh_cadence](../website/discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md)
 
 ## Keep doing after launch
+
+- [ ] Monthly: the branded view recorded (impressions, clicks, position, number of different branded queries) next to the citation log; judged on the two-to-three-month trend. → [ai_search_roi_from_citations_to_revenue](../website/discoverability_seo_and_aeo/ai_search_roi_from_citations_to_revenue.md)
 
 - [ ] Quarterly: one specific, dated, quotable asset published. → [one_citable_asset_per_quarter](../website/discoverability_seo_and_aeo/one_citable_asset_per_quarter.md)
 - [ ] On every discovery call: ask "How did you first hear about us?" and log it next to the form answers. → [pages_made_to_be_forwarded_and_asked_how_they_heard](../website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md)

@@ -21,6 +21,8 @@ Actions the notes call for in reaching colleges and growing. Each item links to 
 
 ## Keep doing after launch
 
+- [ ] Quarterly: report the three measurement layers separately (citations, branded demand, attributed pipeline). Call it ROI only with a credible counterfactual; report by first-contact month. → [ai_search_roi_from_citations_to_revenue](../website/discoverability_seo_and_aeo/ai_search_roi_from_citations_to_revenue.md)
+
 - [ ] Once a year, review the positioning. Change it only if the ideal customer shifts, the category shifts, or sales calls keep showing the same confusion. → [positioning_is_a_decision_not_a_tagline](../product_and_growth/positioning_and_messaging/positioning_is_a_decision_not_a_tagline.md)
 
 - [ ] Earn real descriptions on those sites (pilot colleges' accounts, demo videos, honest comparisons, forum answers), each using the canonical name and description. No paid or fake reviews. → [be_described_on_the_sites_ai_engines_read](../website/discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md)

@@ -38,6 +38,7 @@ Start here: this note is the map of the folder.
 | 1. Chunk-by-chunk structure | [page_structure_that_ai_engines_quote](page_structure_that_ai_engines_quote.md) |
 | 2. One entity across the web | [one_canonical_description_everywhere](one_canonical_description_everywhere.md) |
 | 3. Measuring against a prompt set | [measuring_ai_search_citations](measuring_ai_search_citations.md) |
+| From citations to branded search to revenue | [ai_search_roi_from_citations_to_revenue](ai_search_roi_from_citations_to_revenue.md) |
 | Keeping it fresh | [content_freshness_and_refresh_cadence](content_freshness_and_refresh_cadence.md) |
 | How the engines differ | [how_perplexity_and_chatgpt_choose_what_to_cite](how_perplexity_and_chatgpt_choose_what_to_cite.md) |
 | Deep pages, one per question | [deep_pages_get_cited_not_the_homepage](deep_pages_get_cited_not_the_homepage.md) |

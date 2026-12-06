@@ -147,3 +147,26 @@ Notes from this source:
   - [Be described on other sites](website/discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md): being cited is not being recommended.
   - [Founding cohort](product_and_growth/go_to_market_and_distribution/founding_cohort_free_for_honest_feedback.md): one college can set its peers' shortlist.
   - Also: [deep pages](website/discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md), [honest comparison](website/landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md) and [the AEO map](website/discoverability_seo_and_aeo/aeo_builds_on_seo_fundamentals.md).
+
+S006 was pasted a second time on 2026-12-06; nothing new was filed from the re-paste.
+
+---
+
+<a id="s007"></a>
+### S007 · How to Measure AI Search ROI When 93% of Sessions Never Click
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy, Rothenhall Partners (company journal); same author and firm as S001–S006 |
+| Published | 12 September 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor.** A measurement guide; it ends with a pitch for the firm's diagnostic and its tracker. Its ROI formula and its "keep evidence levels apart" rule are standard and sound. |
+| Topic | Measuring AI search: citation presence → branded demand → attributed revenue; ROI; attribution windows; holdouts |
+
+Notes from this source:
+- [AI search ROI: from citations to revenue](website/discoverability_seo_and_aeo/ai_search_roi_from_citations_to_revenue.md) (new)
+- Added to:
+  - [Measuring citations](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md): freeze the panel, three prompt shapes, trends not snapshots, share of voice.
+  - [Pages made to be forwarded, and asked how they heard](website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md): how to design the field, and its biases.
+  - [The AEO map](website/discoverability_seo_and_aeo/aeo_builds_on_seo_fundamentals.md).
