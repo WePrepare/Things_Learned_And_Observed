@@ -1,6 +1,6 @@
 # Structured data: FAQPage and Article schema, matching what is visible
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S001](../../SOURCES.md#s001), [S003](../../SOURCES.md#s003), [S006](../../SOURCES.md#s006), [S011](../../SOURCES.md#s011) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S001](../../SOURCES.md#s001), [S003](../../SOURCES.md#s003), [S006](../../SOURCES.md#s006), [S011](../../SOURCES.md#s011), [S016](../../SOURCES.md#s016) · **Updated:** 2026-12-06
 
 ## What to learn
 
@@ -13,6 +13,8 @@
   - **Article:** the author, date and headline.
   - **FAQPage:** direct answers that can be quoted word for word.
   - **HowTo:** steps.
+  - **BreadcrumbList:** where the page sits in the site. (S016)
+- **Schema helps Google parse; it must not try to trick it.** It isn't required for AI Overviews, but it's recommended for SEO and helps non-Google engines. Validate it with Google's Rich Results Test. (S016)
 - **For Google AI Overviews, use FAQPage and HowTo markup.** (S001)
 - **Show the published and last-updated dates on the page.** A stale date quietly keeps a page from being cited. S001: "a silent block, not a ranking drop." (S001)
 
@@ -29,6 +31,7 @@
   - The dates are filled in automatically from the content's history, never typed.
   - The schema carries the same values.
 - [ ] **Every content page names its author** (one of the co-founders) with a one-line credential, as Person schema. Organization schema comes from the canonical description's config (see [one_canonical_description_everywhere](one_canonical_description_everywhere.md)).
+- [ ] **BreadcrumbList schema generated from the site structure.** The build validates every page's JSON-LD: it must parse, use known types, and match the visible content. Spot-check in the Rich Results Test before launch.
 - [ ] **Organization schema lists our official profiles** (GitHub org, LinkedIn, and others as they exist) through `sameAs`, alongside the name, URL and logo. Every profile is generated from the same config.
 
 ## Open questions

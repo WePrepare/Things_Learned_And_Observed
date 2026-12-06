@@ -340,3 +340,30 @@ Notes from this source:
   - [Crawlers](website/discoverability_seo_and_aeo/allow_ai_search_crawlers_decide_training_separately.md): the crawler-list disagreement.
   - [Deep pages](website/discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md): hub-and-spoke clusters.
   - [Be described elsewhere](website/discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md): YouTube transcripts and our demo videos; Quora; LinkedIn Articles.
+
+---
+
+<a id="s016"></a>
+### S016 · How to Appear in Google AI Overviews: B2B Checklist (2026)
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy, Rothenhall Partners (company journal); same author and firm as S001–S015 |
+| Published | 2 October 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor.** Largely S015 again, applied to Google AI Overviews; it repeats S015's statistics, which are left out. |
+| Topic | Getting cited in Google AI Overviews: ranking as the entry ticket, E-E-A-T, schema, what not to do |
+
+**To verify:** its claim that blocking Google-Extended costs AI Overview citations. As we understand Google's documentation, Google-Extended governs Gemini use, not Search.
+
+Notes from this source:
+- [Show first-hand experience and named expertise](website/discoverability_seo_and_aeo/show_first_hand_experience_and_named_expertise.md) (new)
+- Added to:
+  - [Deep pages](website/discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md): one page, one job.
+  - [Structured data](website/discoverability_seo_and_aeo/structured_data_faqpage_and_article_schema.md): BreadcrumbList, validation.
+  - [Crawlers](website/discoverability_seo_and_aeo/allow_ai_search_crawlers_decide_training_separately.md): the Google-Extended claim, to verify.
+  - [How the engines choose](website/discoverability_seo_and_aeo/how_perplexity_and_chatgpt_choose_what_to_cite.md): ranking is the entry ticket for Overviews.
+  - [Freshness](website/discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md): Overview timing.
+  - [Measuring](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md): Overview shown, and our URL cited.
+  - [Forwarded pages](website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md): the brief is not gated.

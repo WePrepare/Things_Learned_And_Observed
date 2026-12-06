@@ -1,6 +1,6 @@
 # How Perplexity and ChatGPT choose what to cite
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build, after launch · **Sources:** [S001](../../SOURCES.md#s001), [S003](../../SOURCES.md#s003), [S011](../../SOURCES.md#s011) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build, after launch · **Sources:** [S001](../../SOURCES.md#s001), [S003](../../SOURCES.md#s003), [S011](../../SOURCES.md#s011), [S016](../../SOURCES.md#s016) · **Updated:** 2026-12-06
 
 ## What to learn
 
@@ -9,6 +9,7 @@
   - **Perplexity** leans on freshness and on answers it can lift: recent pages, short self-contained answers, and claims backed by named external sources. It shows its citations inline, which makes it the easiest engine to check.
   - **Google AI Overviews** leans on authority balanced with structured data (FAQPage, HowTo).
 - **ChatGPT's recommendations lean on what it has read about us on other sites:** review platforms, Reddit, comparison articles, the press. See [be_described_on_the_sites_ai_engines_read](be_described_on_the_sites_ai_engines_read.md). (S003)
+- **For Google AI Overviews, ranking is the entry ticket.** Overviews summarise pages that already rank well, while ChatGPT draws on a wider range of the web. So for Google, the SEO basics come first (see [technical_seo_basics_the_build_checks](technical_seo_basics_the_build_checks.md)). Google's AI Mode builds on the same foundation. (S016)
 - **ChatGPT draws on three layers.** (S011)
   1. **Training data:** a slow, permanent memory weighted toward authoritative sources such as encyclopaedias and major press. It reflects what was true months or years ago.
   2. **Live browsing:** fresh pages fetched when a question needs current information. This is where our website counts.

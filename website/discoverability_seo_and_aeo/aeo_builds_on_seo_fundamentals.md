@@ -42,6 +42,7 @@ Start here: this note is the map of the folder.
 | SEO fundamentals: crawlable, server-rendered, clean | [serve_html_not_javascript_to_ai_crawlers](serve_html_not_javascript_to_ai_crawlers.md), [allow_ai_search_crawlers_decide_training_separately](allow_ai_search_crawlers_decide_training_separately.md), [technical_seo_basics_the_build_checks](technical_seo_basics_the_build_checks.md), [structured_data_faqpage_and_article_schema](structured_data_faqpage_and_article_schema.md), [llms_txt_and_machine_readable_files](llms_txt_and_machine_readable_files.md) |
 | 1. Chunk-by-chunk structure | [page_structure_that_ai_engines_quote](page_structure_that_ai_engines_quote.md) |
 | 2. One entity across the web | [one_canonical_description_everywhere](one_canonical_description_everywhere.md) |
+| Proving experience and expertise (E-E-A-T) | [show_first_hand_experience_and_named_expertise](show_first_hand_experience_and_named_expertise.md) |
 | 3. Measuring against a prompt set | [measuring_ai_search_citations](measuring_ai_search_citations.md) |
 | From citations to branded search to revenue | [ai_search_roi_from_citations_to_revenue](ai_search_roi_from_citations_to_revenue.md) |
 | Keeping it fresh | [content_freshness_and_refresh_cadence](content_freshness_and_refresh_cadence.md) |

@@ -1,6 +1,6 @@
 # Pages made to be forwarded on WhatsApp, and a form that asks how they heard
 
-> **Category:** website › landing_and_marketing_pages · **Matters at:** website build · **Sources:** [S006](../../SOURCES.md#s006), [S007](../../SOURCES.md#s007) · **Updated:** 2026-12-06
+> **Category:** website › landing_and_marketing_pages · **Matters at:** website build · **Sources:** [S006](../../SOURCES.md#s006), [S007](../../SOURCES.md#s007), [S016](../../SOURCES.md#s016) · **Updated:** 2026-12-06
 
 ## What to learn
 
@@ -26,7 +26,7 @@
 ## Build in from day one
 
 - [ ] **Every public page has link-preview tags** (Open Graph title, description, image). They are generated from the page's own content and the canonical description, so a link forwarded on WhatsApp shows a clear card.
-- [ ] **A one-page brief for management,** as a web page and a PDF from the same source, that a placement officer can forward. It holds the one-liner, the three pillars with proof, and how a college starts.
+- [ ] **A one-page brief for management,** as a web page and a PDF from the same source, that a placement officer can forward. It is open to everyone, not behind a form: "AI cannot cite what it cannot read" (S016). It holds the one-liner, the three pillars with proof, and how a college starts.
 - [ ] **The enquiry form asks "How did you first hear about us?"**
   - It is a dropdown plus free text.
   - The options include an AI assistant (ChatGPT, Perplexity, other), search, a colleague at another college, WhatsApp, and other.

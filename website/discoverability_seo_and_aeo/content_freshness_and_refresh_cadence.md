@@ -1,6 +1,6 @@
 # Content freshness: refresh on a schedule, with new figures, not just new dates
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S003](../../SOURCES.md#s003), [S011](../../SOURCES.md#s011) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S003](../../SOURCES.md#s003), [S011](../../SOURCES.md#s011), [S016](../../SOURCES.md#s016) · **Updated:** 2026-12-06
 
 ## What to learn
 
@@ -21,6 +21,7 @@
   - Days for a topic that is in the news.
   - Weeks for structural fixes to be re-read.
   - A second page on a related topic helps the first.
+  - For Google AI Overviews, S016's expectation: a refreshed page already on the first two results pages can appear in a few weeks; a new cluster takes a couple of months, with reviews and internal links. (S016)
 - **Treat refreshes as maintenance with one owner,** one shared table template and one written runbook, not as one-off edits. (S001)
 
 ## How it applies to WePrepare
