@@ -1,6 +1,6 @@
 # Content freshness: refresh on a schedule, with new figures, not just new dates
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S003](../../SOURCES.md#s003) · **Updated:** 2026-12-06
 
 ## What to learn
 
@@ -10,6 +10,7 @@
   - Update the figures and the tables.
   - Bump the modified date.
   - Add one new external source.
+- **The sources agree that quarterly is the minimum.** S003 adds that fast-moving topics need refreshing within weeks, and that the dates must be visible on the page, not only in the sitemap. (S003)
 - **Work in this order:** (S001)
   - First, ship the structure: answer blocks, tables, schema.
   - Then refresh on the schedule.

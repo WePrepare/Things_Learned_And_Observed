@@ -1,6 +1,6 @@
 # Page structure that AI engines quote: answer first, tables, sourced claims
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003) · **Updated:** 2026-12-06
 
 ## What to learn
 
@@ -9,9 +9,11 @@
   - Right after each heading, put a short block that answers the question on its own, with no warm-up. S001 suggests 40–60 words; treat that as a starting point.
   - The test: if someone screenshots only that block, it should answer the question.
   - The detail and the proof go below it.
+  - Write the answer in short, plain sentences, without a pile of qualifiers. Put it in text, never only inside an image. The most common failure is an answer buried in paragraph six. (S003)
 - **Put comparisons in real HTML tables.** (S001)
   - Use a `<table>`, not bullet lists or `Name: value` lines. A model can lift a table row cleanly; a list reads as loose text.
   - Make sure the site generator outputs a real `<table>`.
+  - Use tables for comparisons and numbered lists for processes. (S003)
 - **Back every claim with a named source and a date.** (S001)
   - Put the link right next to the claim.
   - A vague claim ("usage is growing") gets skipped. A specific claim with a date and a source gets cited.
@@ -21,6 +23,7 @@
   - A page that answers only "what is it" wins the first question and loses the next ones.
   - Each answered question is one more place to be cited.
   - S002 is written this way: every heading is a question the reader already has ("So how do you actually pick?").
+  - Take the questions from real sources, not from our guesses: Google's "People also ask", Reddit, and conversations with chatbots. Write "Can AEO work without a big budget?", not "Budget considerations". (S003)
 - **Mistakes to avoid:** (S001)
   - A long guide with no short answer blocks.
   - A list where a table belongs.
@@ -36,6 +39,10 @@
   - Our measured numbers come from `performance_evaluation.md`, whose method reproduces them.
   - Counts that came from a partner college's data are not ours to claim (branding rule of 2026-12-02).
 - **Comparisons we would make belong in tables.** For example: WePrepare vs recorded mock interviews vs human mock panels. Comparison material already exists locally in `competitor_review.html` and `comparison_with_cracked.md` (Company_Guider working folder, untracked).
+- **Our questions have to be collected by hand.** No module stores the questions students ask: Rovix's (M21) only tables are Companion, FeedItem and Announcement (checked 2026-12-06). Collect them instead:
+  - from calls with placement officers;
+  - from students in pilots;
+  - from "People also ask" on our topics.
 - **Draft question headings**, our ideas to finalize at website build:
   - What is WePrepare?
   - How is it different from practicing with recorded questions?
@@ -45,7 +52,8 @@
 ## Build in from day one
 
 - [ ] **A section template that forces answer-first.** Every section has a question heading, a short answer that stands on its own, then the detail. The answer is a required field, so no page can ship without one.
-- [ ] **A comparison component that renders a real HTML `<table>`.** Every comparison on the site uses it.
+- [ ] **A comparison component that renders a real HTML `<table>`.** Every comparison on the site uses it. Processes are numbered lists.
+- [ ] **Every answer is in text.** No answer, figure or claim appears only inside an image.
 - [ ] **One figures file for the whole site.**
   - Every figure has its value, source link and date.
   - Pages read figures from this file, never type them in, and show the source and date next to each figure.

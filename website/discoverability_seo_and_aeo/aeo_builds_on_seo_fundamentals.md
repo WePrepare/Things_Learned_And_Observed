@@ -1,6 +1,6 @@
 # AEO builds on SEO fundamentals: do those first, then three additions
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S002](../../SOURCES.md#s002) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003) · **Updated:** 2026-12-06
 
 Start here: this note is the map of the folder.
 
@@ -12,6 +12,19 @@ Start here: this note is the map of the folder.
   2. **Keep the entity consistent across the whole web,** not only on our own site.
   3. **Measure citations against a defined set of prompts** in the AI engines. Run each prompt several times, because the answers change every couple of days.
 - **Vendors blur the two.** Many SEO agencies have added "AEO" to their homepage. To learn which work a vendor really does, ask what their query set looks like and how many times they run each prompt. (S002)
+- **AEO is SEO's newest payoff, not its replacement.** Pages that rank in classic search dominate what AI engines cite. "Ignore the basics and no AEO tactic rescues you." (S003)
+- **AEO and GEO are one practice.** The content work is the same. Splitting them into two projects only doubles the briefs. (S003)
+- **The terms**, so the rest of this folder reads clearly. (S003)
+
+  | Term | Stands for | Means |
+  |---|---|---|
+  | SEO | Search Engine Optimization | Ranking pages in classic search results |
+  | AEO | Answer Engine Optimization | Being chosen as the direct answer in Google AI Overviews, featured snippets and voice assistants. The engine quotes a page it found: "selection from source". |
+  | GEO | Generative Engine Optimization | Being mentioned and cited inside a generated answer in ChatGPT, Perplexity, Gemini or Copilot. The model often describes you from what it has read: "description from memory". |
+  | AIO | AI Optimization | A vendor umbrella term for AEO + GEO |
+  | LLM SEO, AI SEO | — | Informal names for GEO |
+
+  Older SEO writing also uses "GEO" for geographic (local) targeting. That is unrelated.
 
 ## How it applies to WePrepare
 
@@ -23,6 +36,9 @@ Start here: this note is the map of the folder.
 | 3. Measuring against a prompt set | [measuring_ai_search_citations](measuring_ai_search_citations.md) |
 | Keeping it fresh | [content_freshness_and_refresh_cadence](content_freshness_and_refresh_cadence.md) |
 | How the engines differ | [how_perplexity_and_chatgpt_choose_what_to_cite](how_perplexity_and_chatgpt_choose_what_to_cite.md) |
+| Deep pages, one per question | [deep_pages_get_cited_not_the_homepage](deep_pages_get_cited_not_the_homepage.md) |
+| Being described on other sites | [be_described_on_the_sites_ai_engines_read](be_described_on_the_sites_ai_engines_read.md) |
+| Seeing the crawlers in our logs | [access_logs_that_show_ai_crawlers](../../deployment/observability_logs_and_metrics/access_logs_that_show_ai_crawlers.md) |
 
 - **The fundamentals block everything else, and they are where we stand today.** The shell is client-rendered (see the serve-HTML note), so that is the first thing to settle for the website.
 - **If we build all of this in from the start, we never need an AEO or SEO agency** to retrofit it. See [which_growth_help_to_hire_and_what_each_skips](../../product_and_growth/go_to_market_and_distribution/which_growth_help_to_hire_and_what_each_skips.md).

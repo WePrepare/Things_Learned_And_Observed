@@ -1,6 +1,6 @@
 # How Perplexity and ChatGPT choose what to cite
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build, after launch · **Sources:** [S001](../../SOURCES.md#s001) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build, after launch · **Sources:** [S001](../../SOURCES.md#s001), [S003](../../SOURCES.md#s003) · **Updated:** 2026-12-06
 
 ## What to learn
 
@@ -8,6 +8,7 @@
   - **ChatGPT** leans on authority and depth: thorough, well-reasoned pages with clear expertise and original analysis. It will cite an older page if the site is trusted.
   - **Perplexity** leans on freshness and on answers it can lift: recent pages, short self-contained answers, and claims backed by named external sources. It shows its citations inline, which makes it the easiest engine to check.
   - **Google AI Overviews** leans on authority balanced with structured data (FAQPage, HowTo).
+- **ChatGPT's recommendations lean on what it has read about us on other sites:** review platforms, Reddit, comparison articles, the press. See [be_described_on_the_sites_ai_engines_read](be_described_on_the_sites_ai_engines_read.md). (S003)
 - **The goal is to be cited, not only clicked.** An AI answer can name us even when nobody clicks through to the site. (S001)
 - **Track each engine on its own.** One blended "AI visibility" score can look fine while one engine never names you. (S001)
 

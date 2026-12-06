@@ -19,4 +19,8 @@ Putting WePrepare in front of real users: where each part runs, how it is releas
 
 ## Notes
 
-None yet.
+### observability_logs_and_metrics/
+
+| Note | In one line | Matters at |
+|---|---|---|
+| [access_logs_that_show_ai_crawlers](observability_logs_and_metrics/access_logs_that_show_ai_crawlers.md) | The public site's host logs time, path, status, size and user agent, so we can see whether AI crawlers read each page; one more reason to close H5 | before deployment |

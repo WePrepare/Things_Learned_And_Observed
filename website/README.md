@@ -26,7 +26,9 @@ How people find WePrepare and what they see: the public pages, the app's UX, and
 | [serve_html_not_javascript_to_ai_crawlers](discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md) | AI crawlers don't run JS; our shell is client-rendered, so public pages must be static HTML | website build, before deployment |
 | [structured_data_faqpage_and_article_schema](discoverability_seo_and_aeo/structured_data_faqpage_and_article_schema.md) | FAQPage + Article JSON-LD that matches the visible page, with visible dates | website build |
 | [content_freshness_and_refresh_cadence](discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md) | Refresh on a schedule by re-measuring figures, not re-dating them; the build flags stale figures | website build, after launch |
-| [measuring_ai_search_citations](discoverability_seo_and_aeo/measuring_ai_search_citations.md) | Referral analytics and a prompt log from day one; a fixed prompt set, each prompt run several times, in each engine monthly | website build, after launch |
+| [measuring_ai_search_citations](discoverability_seo_and_aeo/measuring_ai_search_citations.md) | Referral analytics and a prompt log from day one; a fixed prompt set, each prompt run several times, share of answer, crawler check | website build, after launch |
+| [deep_pages_get_cited_not_the_homepage](discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md) | Launch with one deep page per real question, not only a landing page; adding a page must be cheap | website build |
+| [be_described_on_the_sites_ai_engines_read](discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md) | Engines trust what others say about us: reviews, comparisons, Reddit, YouTube, press | at launch, after launch |
 
 ### landing_and_marketing_pages/
 

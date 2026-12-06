@@ -9,9 +9,14 @@ What the website must have from its first version, so none of it has to be added
 - [ ] A build check fetches every public page without JavaScript and fails if the answer text is missing. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 - [ ] The build generates `robots.txt` and `sitemap.xml` from the list of public pages. App routes stay out of the index; AI search crawlers are allowed on public pages. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 
+**Site shape**
+- [ ] The site launches with deep pages, one per real question, not only a landing page. → [deep_pages_get_cited_not_the_homepage](../website/discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md)
+- [ ] One content file per page; sitemap, schema and links are generated from it, so adding a page is cheap. → [deep_pages_get_cited_not_the_homepage](../website/discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md)
+
 **Page structure**
 - [ ] A section template: question heading → a short answer that stands on its own (required field) → detail. → [page_structure_that_ai_engines_quote](../website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md)
-- [ ] A comparison component that renders a real HTML `<table>`. → [page_structure_that_ai_engines_quote](../website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md)
+- [ ] A comparison component that renders a real HTML `<table>`; processes are numbered lists. → [page_structure_that_ai_engines_quote](../website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md)
+- [ ] Every answer, figure and claim is in text, never only inside an image. → [page_structure_that_ai_engines_quote](../website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md)
 - [ ] Question headings, follow-ups included. The cost question is answered without a price (no-prices rule). → [page_structure_that_ai_engines_quote](../website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md)
 
 **Marketing pages**
@@ -30,7 +35,7 @@ What the website must have from its first version, so none of it has to be added
 
 **Measurement**
 - [ ] Public-page analytics record the referring site of each visit (chosen with student-data rules in mind). → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
-- [ ] A prompt log is ready to fill: date, engine, prompt, run number, sites cited, our position, inline or footnote. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
+- [ ] A prompt log is ready to fill: date, engine, prompt, run number, sites cited, competitors cited, our position, inline or footnote. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
 
 ## At launch
 
@@ -44,4 +49,4 @@ What the website must have from its first version, so none of it has to be added
 
 - [ ] Monthly: the same prompts in each engine, each run several times, one line per engine; referrals and searches for our name watched. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
 - [ ] On each refresh: every figure re-measured, tables updated, one new external source added. → [content_freshness_and_refresh_cadence](../website/discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md)
-- [ ] Server logs checked: which crawlers fetch the pages, and whether they get the content. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
+- [ ] After each new or changed page: the crawler report shows the AI crawlers fetched it and got a 200. → [access_logs_that_show_ai_crawlers](../deployment/observability_logs_and_metrics/access_logs_that_show_ai_crawlers.md)

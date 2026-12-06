@@ -1,6 +1,6 @@
 # Which growth help to hire, and what each kind skips
 
-> **Category:** product_and_growth › go_to_market_and_distribution · **Matters at:** reference · **Sources:** [S002](../../SOURCES.md#s002) · **Updated:** 2026-12-06
+> **Category:** product_and_growth › go_to_market_and_distribution · **Matters at:** reference · **Sources:** [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003) · **Updated:** 2026-12-06
 
 ## What to learn
 
@@ -23,6 +23,7 @@ These are S002's own working definitions, written by a firm that sells the last 
     - Hire a consultant when you needed hands, and you get a document and no new work done.
     - Hire an agency before a strategy exists, and you get good work aimed at the wrong target.
   - **AEO vs SEO agency.** The two now sound the same. Ask a vendor what their query set looks like and how many times they run each prompt. See [aeo_builds_on_seo_fundamentals](../../website/discoverability_seo_and_aeo/aeo_builds_on_seo_fundamentals.md).
+  - **No recognized AEO certification exists.** Vendor courses are useful primers, not credentials; don't treat one as a hiring signal. People get good at this by checking which prompts cite them and improving the pages that almost got cited. (S003)
 - **Five questions, in order. Stop at the first yes.** (S002)
   1. We have a strategy and need hands to run it → GTM agency.
   2. Marketing works, but deals stall in sales → fractional CRO.

@@ -50,3 +50,27 @@ Notes from this source:
 - [Which growth help to hire, and what each skips](product_and_growth/go_to_market_and_distribution/which_growth_help_to_hire_and_what_each_skips.md) (new)
 - [Founding cohort: free use for honest feedback](product_and_growth/go_to_market_and_distribution/founding_cohort_free_for_honest_feedback.md) (new)
 - Added to: [page structure](website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md), [serve HTML](website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md), [one canonical description](website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md), [measuring citations](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
+
+---
+
+<a id="s003"></a>
+### S003 · What Is AEO? Answer Engine Optimization Explained (2026)
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy, Rothenhall Partners (company journal); same author and firm as S001 and S002 |
+| Published | 2 September 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor.** An explainer from the same firm. Unlike S001, it warns against trusting vendor "AI visibility" scores. |
+| Topic | What AEO is; AEO vs GEO vs SEO; how engines choose what to cite; eight tactics; how to measure |
+
+It mostly confirms S001 and S002. Notes from this source:
+- [Deep pages get cited, not the homepage](website/discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md) (new)
+- [Be described on the sites AI engines read](website/discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md) (new)
+- [Access logs that show AI crawlers](deployment/observability_logs_and_metrics/access_logs_that_show_ai_crawlers.md) (new)
+- Added to:
+  - [AEO builds on SEO fundamentals](website/discoverability_seo_and_aeo/aeo_builds_on_seo_fundamentals.md): the AEO/GEO/SEO terms, and why AEO and GEO are one practice.
+  - [Page structure](website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md): plain sentences, answers in text, numbered lists for processes, questions from real sources.
+  - [Measuring citations](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md): share of answer, Direct-visit caveat, crawler check, no opaque scores.
+  - Freshness, structured data, one canonical description, serve HTML, how the engines choose, and which growth help to hire.

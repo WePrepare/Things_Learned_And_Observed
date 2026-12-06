@@ -1,0 +1,30 @@
+# Deep pages get cited, not the homepage: one page per question
+
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S003](../../SOURCES.md#s003) · **Updated:** 2026-12-06
+
+## What to learn
+
+- **AI answers cite deep content pages far more than homepages.** The easier a page is to parse section by section, the likelier it is to be cited. (S003)
+- **A small site can be cited beside big ones.** Ranking in classic search gets a page into the pool engines draw from. Within that pool, a clean, dated, quotable answer beats a bigger page that buries it. "Authority matters; formatting correctness matters first." (S003)
+- **A page has to be reachable and ranking first.** Engines cite pages they can reach, that already rank, and whose answer matches the question. (S003)
+
+## How it applies to WePrepare
+
+- **A one-page site will not be cited.** A landing page alone gives the engines nothing to quote. The website needs pages that each answer one real question in depth. Our draft list, to finalize at website build:
+  - how the AI interview panel works;
+  - how answers are scored;
+  - what a placement officer sees;
+  - which interview types and roles are covered;
+  - what happens to a student's data;
+  - how a college rolls it out.
+- **Each deep page follows the same section template:** a question heading, a short answer, then detail (see [page_structure_that_ai_engines_quote](page_structure_that_ai_engines_quote.md)).
+- **Adding a page should cost nothing extra.** The build adds a new page to the sitemap, the schema and the navigation by itself (see [serve_html_not_javascript_to_ai_crawlers](serve_html_not_javascript_to_ai_crawlers.md)).
+
+## Build in from day one
+
+- [ ] **The site launches with deep pages, one per real question,** not only a landing page.
+- [ ] **The site structure makes adding a page cheap:** one content file per page, with the sitemap, schema and links generated from it.
+
+## Open questions
+
+- Which questions get their own page at launch? Decide from what placement officers and students actually ask.

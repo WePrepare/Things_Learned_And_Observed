@@ -1,0 +1,38 @@
+# Be described on the sites AI engines read, not only on our own
+
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** at launch, after launch · **Sources:** [S003](../../SOURCES.md#s003) · **Updated:** 2026-12-06
+
+## What to learn
+
+- **Engines favour claims they can corroborate.** To avoid making things up, answer engines prefer what several sources agree on. Our own site saying something is one voice; others saying it too is consensus. (S003)
+- **Generative engines recommend from memory.** When someone asks ChatGPT which tools do X, it lists products from what it has read about them elsewhere:
+  - review platforms;
+  - comparison articles;
+  - Reddit threads;
+  - YouTube;
+  - the press.
+  
+  S003 calls this "description-from-memory", as opposed to quoting a page it just fetched. (S003)
+- **The brands named most are the ones described clearly and favourably** on the sites models read by default. (S003)
+- **Cite outside sources on our own pages too.** It gives the engine a way to check our claims against others. (S003; see [page_structure_that_ai_engines_quote](page_structure_that_ai_engines_quote.md))
+
+## How it applies to WePrepare
+
+- **Today WePrepare is described in one place outside our own repos:** the public GitHub org page. No reviews, articles, threads or videos describe it yet.
+- **Where our buyers and users read**, our draft list to check at launch:
+  - **Students:** Reddit and other student forums about placements, YouTube interview-prep channels, LinkedIn.
+  - **Placement officers:** edtech comparison articles, education press, LinkedIn.
+- **Every outside description should use the same name and the canonical description** (see [one_canonical_description_everywhere](one_canonical_description_everywhere.md)).
+- **No paid or fake reviews.** A description someone else wrote honestly is the whole point.
+
+## At launch
+
+- [ ] List the outside sites where students and placement officers read about prep tools, and check how (or whether) WePrepare is described on each.
+
+## Keep doing after launch
+
+- [ ] Earn real descriptions on those sites: pilot colleges' accounts, demo videos, honest comparison articles, answers in student forums. Each one uses the canonical name and description.
+
+## Open questions
+
+- Who owns outside presence? It overlaps with go-to-market (see [product_and_growth](../../product_and_growth/README.md)).
