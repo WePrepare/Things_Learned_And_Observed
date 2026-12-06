@@ -256,3 +256,20 @@ Notes from this source:
   - [Be described elsewhere](website/discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md): trusted outside mentions; a Wikipedia caution.
   - [Freshness](website/discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md) and [page structure](website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md): where S011 differs from S001.
   - [Serve HTML](website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md): the Bing correction.
+
+---
+
+<a id="s012"></a>
+### S012 · What Is GTM? The Go-to-Market Definition, Explained
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy, Rothenhall Partners (company journal); same author and firm as S001–S011 |
+| Published | 24 September 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor**, but a plain definitional explainer with a light pitch at the end; no statistics. |
+| Topic | What a go-to-market plan contains; go-to-market vs route-to-market vs sales vs marketing; five motions; common mistakes |
+
+Notes from this source:
+- [Go-to-market is six decisions, not a launch deck](product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md) (new). It is the map of the go-to-market folder.

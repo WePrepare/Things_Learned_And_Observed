@@ -28,7 +28,7 @@
   - which colleges hurt most: size, type, how many students sit placement drives;
   - what triggers the search: the placement season approaching, a weak season, a ranking or accreditation review;
   - what they use today;
-  - who signs.
+  - who signs, which depends on the price level (see [go_to_market_is_six_decisions_not_a_launch_deck](../go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md)).
 
 ## At launch
 
