@@ -14,6 +14,11 @@ What the website must have from its first version, so none of it has to be added
 - [ ] A comparison component that renders a real HTML `<table>`. → [page_structure_that_ai_engines_quote](../website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md)
 - [ ] Question headings, follow-ups included. The cost question is answered without a price (no-prices rule). → [page_structure_that_ai_engines_quote](../website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md)
 
+**Marketing pages**
+- [ ] A comparison page: options as rows (WePrepare included); columns for best for, what it does, what it skips. No prices. → [honest_comparison_that_says_where_we_dont_fit](../website/landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md)
+- [ ] A plain "who WePrepare is not for" section. → [honest_comparison_that_says_where_we_dont_fit](../website/landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md)
+- [ ] A short ordered set of questions that helps a placement officer choose, ending at another option where that is the honest answer. → [honest_comparison_that_says_where_we_dont_fit](../website/landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md)
+
 **Figures and dates**
 - [ ] One figures file: every figure has a value, a source link and a date. Pages read from it and show the source and date. The build fails on a figure without a source or date. → [page_structure_that_ai_engines_quote](../website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md)
 - [ ] The build warns when a figure is older than the refresh period. → [content_freshness_and_refresh_cadence](../website/discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md)
@@ -25,18 +30,18 @@ What the website must have from its first version, so none of it has to be added
 
 **Measurement**
 - [ ] Public-page analytics record the referring site of each visit (chosen with student-data rules in mind). → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
-- [ ] A prompt log is ready to fill: date, engine, prompt, sites cited, our position, inline or footnote. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
+- [ ] A prompt log is ready to fill: date, engine, prompt, run number, sites cited, our position, inline or footnote. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
 
 ## At launch
 
 - [ ] The site is registered in Bing Webmaster Tools and Google Search Console, with the sitemap submitted. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 - [ ] The website URL is set on the WePrepare GitHub org. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 - [ ] The canonical description is used on the GitHub org, LinkedIn and the pitch deck. → [one_canonical_description_everywhere](../website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md)
-- [ ] Baseline logged: the fixed prompt set in all three engines. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
+- [ ] Baseline logged: the fixed prompt set in all three engines, each prompt run several times. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
 - [ ] The refresh has an owner, a schedule and a written runbook. → [content_freshness_and_refresh_cadence](../website/discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md)
 
 ## Keep doing after launch
 
-- [ ] Monthly: the same prompts in each engine, one line per engine; referrals and searches for our name watched. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
+- [ ] Monthly: the same prompts in each engine, each run several times, one line per engine; referrals and searches for our name watched. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
 - [ ] On each refresh: every figure re-measured, tables updated, one new external source added. → [content_freshness_and_refresh_cadence](../website/discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md)
 - [ ] Server logs checked: which crawlers fetch the pages, and whether they get the content. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)

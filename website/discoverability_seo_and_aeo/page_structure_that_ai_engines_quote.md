@@ -1,9 +1,10 @@
 # Page structure that AI engines quote: answer first, tables, sourced claims
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S001](../../SOURCES.md#s001) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002) · **Updated:** 2026-12-06
 
 ## What to learn
 
+- **Write in chunks, not pages.** Engines quote a section, not a whole page, so every section must make sense on its own. (S002)
 - **Open every section with the answer.** (S001)
   - Right after each heading, put a short block that answers the question on its own, with no warm-up. S001 suggests 40–60 words; treat that as a starting point.
   - The test: if someone screenshots only that block, it should answer the question.
@@ -19,6 +20,7 @@
   - The follow-ups are the ones like "how much", "X vs Y" and "is it worth it".
   - A page that answers only "what is it" wins the first question and loses the next ones.
   - Each answered question is one more place to be cited.
+  - S002 is written this way: every heading is a question the reader already has ("So how do you actually pick?").
 - **Mistakes to avoid:** (S001)
   - A long guide with no short answer blocks.
   - A list where a table belongs.

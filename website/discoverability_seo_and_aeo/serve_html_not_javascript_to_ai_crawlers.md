@@ -1,9 +1,10 @@
 # Serve HTML, not JavaScript, to AI crawlers
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build, before deployment · **Sources:** [S001](../../SOURCES.md#s001) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build, before deployment · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002) · **Updated:** 2026-12-06
 
 ## What to learn
 
+- **This is the base of all AI-search work, and it is plain good SEO.** Crawlable, server-rendered, technically clean pages come first; the AI-specific work sits on top. (S002) See [aeo_builds_on_seo_fundamentals](aeo_builds_on_seo_fundamentals.md).
 - **AI crawlers may not run JavaScript.** A page whose text appears only after a script runs can look blank to them. S001 says this of Perplexity: "If content appears after script, Perplexity sees a blank page."
 - **Render public pages to HTML** on the server or at build time. (S001)
 - **Keep numbers and tables in the HTML,** not in charts drawn by JavaScript. (S001)

@@ -17,4 +17,9 @@ What students and colleges need, how they start using WePrepare and keep using i
 
 ## Notes
 
-None yet.
+### go_to_market_and_distribution/
+
+| Note | In one line | Matters at |
+|---|---|---|
+| [which_growth_help_to_hire_and_what_each_skips](go_to_market_and_distribution/which_growth_help_to_hire_and_what_each_skips.md) | CMO, CRO, consultant, agencies, operating partner: what each owns and skips; five questions to pick | reference |
+| [founding_cohort_free_for_honest_feedback](go_to_market_and_distribution/founding_cohort_free_for_honest_feedback.md) | Open with a few pilot colleges; agree before starting what is measured | at launch |
