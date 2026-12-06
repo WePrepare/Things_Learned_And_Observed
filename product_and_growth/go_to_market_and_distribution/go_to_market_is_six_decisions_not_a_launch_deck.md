@@ -69,7 +69,7 @@ Start here: this note is the map of the go-to-market folder.
   - the one-page brief earns the forward to management;
   - pilot colleges shorten the trust gap with peer colleges.
 - **Early-warning signals, as a draft:**
-  - the share of pilot students who finish a first mock interview in their first week;
+  - the share of pilot students who reach first value in their first week: a first mock interview with feedback naming one thing to fix (see [setup_completion_is_not_first_value](../onboarding_and_first_use/setup_completion_is_not_first_value.md));
   - the number of students practising every week;
   - the time from first contact to pilot start.
 - **Placement officers evaluating "AI interview practice" are evaluating an unfamiliar category,** exactly the buyers S013 says lean on AI answers most. The AI-visibility line item matters to us more than to a familiar category.

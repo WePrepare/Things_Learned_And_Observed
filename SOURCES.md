@@ -387,3 +387,21 @@ S016 was pasted a second time on 2026-12-06; nothing new was filed from the re-p
 Notes from this source:
 - [Diagnose where a workflow first breaks](product_and_growth/go_to_market_and_distribution/diagnose_where_a_workflow_first_breaks.md) (new)
 - Added to: [The go-to-market engineer](product_and_growth/go_to_market_and_distribution/go_to_market_engineer_not_before_product_market_fit.md): only build what the rules already settle.
+
+---
+
+<a id="s018"></a>
+### S018 · Your Onboarding Has a Setup Completion Rate. Does It Have a Time-to-Value Rate?
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy, Rothenhall Partners (company journal); same author and firm as S001–S017 |
+| Published | 9 October 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor**, but close to neutral. It cites Amplitude's activation and time-to-value guidance and Pendo's onboarding guide; no statistics, almost no pitch. |
+| Topic | Onboarding: setup completion vs first value; defining the clock; user vs account; segments; an honest dashboard |
+
+Notes from this source:
+- [Setup completion is not first value](product_and_growth/onboarding_and_first_use/setup_completion_is_not_first_value.md) (new; the first note in onboarding_and_first_use/)
+- Added to: [Go-to-market is six decisions](product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md): the early-warning signal now uses the first-value event.

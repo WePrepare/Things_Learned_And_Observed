@@ -18,6 +18,12 @@ What students and colleges need, how they start using WePrepare and keep using i
 
 ## Notes
 
+### onboarding_and_first_use/
+
+| Note | In one line | Matters at |
+|---|---|---|
+| [setup_completion_is_not_first_value](onboarding_and_first_use/setup_completion_is_not_first_value.md) | Separate setup from first value; a defined clock for students and for colleges; median, slow tail and the not-yet; a college's first report within week one | at launch |
+
 ### positioning_and_messaging/
 
 | Note | In one line | Matters at |
