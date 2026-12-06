@@ -193,3 +193,21 @@ Notes from this source:
 - [Erasure must reach every module](security_and_privacy/student_data_protection_and_compliance/erasure_must_reach_every_module.md) (new)
 - [Agentic marketing: one use case at a time](product_and_growth/go_to_market_and_distribution/agentic_marketing_one_use_case_at_a_time.md) (new)
 - Added to: [Measuring citations](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md): log the tone.
+
+---
+
+<a id="s009"></a>
+### S009 · Fractional CMO Comparison: Which Model Actually Fits Your Stage
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy, Rothenhall Partners (company journal); same author and firm as S001–S008 |
+| Published | 16 September 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor.** It largely repeats S002's comparison and ends with the same invite. Its cost ranges (B2B SaaS, mixed geographies) are left out of our notes. |
+| Topic | Choosing a fractional CMO vs the alternatives; the cost of the gap; failure patterns; the first 90 days; hiring red flags |
+
+Notes from this source:
+- [Holding growth help to a 90-day deliverable](product_and_growth/go_to_market_and_distribution/holding_growth_help_to_a_90_day_deliverable.md) (new)
+- Added to: [Which growth help to hire](product_and_growth/go_to_market_and_distribution/which_growth_help_to_hire_and_what_each_skips.md): the full-time CMO row, the cost of the gap, three failure patterns, total cost.
