@@ -15,8 +15,9 @@ This list holds only what we learned from reading. The blockers our own tests fo
 
 ## AI safety
 
-- [ ] One shared untrusted-input helper in Platform_Core (from M01/M02's `safety.py`). Every module that sends student text to a model uses it. → [indirect_prompt_injection_from_student_documents](../ai_and_llm/safety_and_guardrails/indirect_prompt_injection_from_student_documents.md)
-- [ ] Injection tests per module: a planted instruction in a resume, a JD, a slide and a spoken answer leaves the score and advice unchanged. M13's prompt building is read and confirmed first. → [indirect_prompt_injection_from_student_documents](../ai_and_llm/safety_and_guardrails/indirect_prompt_injection_from_student_documents.md)
+- [ ] Measure first: plant the sentences M13's and M06's rules missed into real answers, and score each with and without them. → [indirect_prompt_injection_from_student_documents](../ai_and_llm/safety_and_guardrails/indirect_prompt_injection_from_student_documents.md)
+- [ ] M13's prompt marks the answer as the student's words, quoted as data (as M20 does); the missed examples, Hinglish included, become tests in M13 and M06. → [indirect_prompt_injection_from_student_documents](../ai_and_llm/safety_and_guardrails/indirect_prompt_injection_from_student_documents.md)
+- [ ] One shared injection detector in Platform_Core replaces the four separate lists in M01, M02, M06 and M13. → [indirect_prompt_injection_from_student_documents](../ai_and_llm/safety_and_guardrails/indirect_prompt_injection_from_student_documents.md)
 - [ ] Every module that calls a model has a cap per session on steps and tokens. → [agent_guardrails_from_day_one](../ai_and_llm/safety_and_guardrails/agent_guardrails_from_day_one.md)
 - [ ] Every agent action leaves a kept trace (prompt version, tool calls, outcome). → [agent_guardrails_from_day_one](../ai_and_llm/safety_and_guardrails/agent_guardrails_from_day_one.md)
 - [ ] Nothing leaves the app (emails, reports to admins, posts, promises to a college) without a human approving it. → [agent_guardrails_from_day_one](../ai_and_llm/safety_and_guardrails/agent_guardrails_from_day_one.md)

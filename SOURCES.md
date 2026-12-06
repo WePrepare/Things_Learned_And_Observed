@@ -185,7 +185,7 @@ Notes from this source:
 | Kind | **vendor.** About agentic marketing; the AI-search half repeats S001–S007. It ends with a pitch and a link to the firm's pricing. |
 | Topic | AI agents in marketing; guardrails; risks (prompt injection, spec gaming); a 90-day starter |
 
-Its guardrail and risk lessons apply to WePrepare's own product agents, not only to marketing. Checking our code against them found two gaps before deployment: injection defence and erasure.
+Its guardrail and risk lessons apply to WePrepare's own product agents, not only to marketing. Checking our code against them found one gap before deployment: erasure. It first reported a second, missing injection defence; on 2026-12-06 that was found to be wrong. The defences exist, but their rules miss plain requests (see the note).
 
 Notes from this source:
 - [Agent guardrails from day one](ai_and_llm/safety_and_guardrails/agent_guardrails_from_day_one.md) (new)
@@ -463,3 +463,21 @@ S020 was pasted a second time on 2026-12-06; nothing new was filed from the re-p
 Notes from this source:
 - [Paid search: optimise for qualified enquiries](product_and_growth/go_to_market_and_distribution/paid_search_optimise_for_qualified_enquiries.md) (new)
 - Added to: [Ask the colleges that say no](product_and_growth/user_research/ask_the_colleges_that_say_no.md): the enquiry log records the date of each stage.
+
+---
+
+<a id="s022"></a>
+### S022 · The B2B Software PoC Charter: Scope, Success Criteria, and Exit Rules
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the pasted copy links to Rothenhall's other guides, like S001–S018 |
+| Published | 17 October 2026 |
+| Read | 6 December 2026 |
+| Link | not in the pasted copy; add it when found |
+| Kind | **vendor**, but close to neutral: it draws on public procurement and evaluation guidance (the US FAR Companion, the GSA AI Guide, the Australian Centre for Evaluation), saying where each applies. No statistics. |
+| Topic | A one-page charter for a software pilot: the decision, question, scope, measures, owners, limits, dates, and scale / extend / stop |
+
+Notes from this source:
+- [Agree a one-page pilot charter before the pilot starts](product_and_growth/go_to_market_and_distribution/pilot_charter_before_the_pilot_starts.md) (new), with a copyable [pilot charter for a college](_templates/pilot_charter_for_a_college.md).
+- Checking our code for this article also corrected [Indirect prompt injection from student documents](ai_and_llm/safety_and_guardrails/indirect_prompt_injection_from_student_documents.md). It had said M13, M06 and M20 had no defence; they do.

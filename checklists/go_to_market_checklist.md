@@ -9,6 +9,12 @@ Actions the notes call for in reaching colleges and growing. Each item links to 
 - [ ] Write the ideal-customer hypothesis in painful detail, every line marked unproven. → [ideal_customer_profile_narrow_and_specific](../product_and_growth/positioning_and_messaging/ideal_customer_profile_narrow_and_specific.md)
 - [ ] Update the competitor review (e.g. the question bank is now fully approved) before reusing it for the teardown. → [competitive_framing_name_the_old_way](../product_and_growth/positioning_and_messaging/competitive_framing_name_the_old_way.md)
 
+## Before the first pilot
+
+- [ ] Deployment_Analysis B1 and B2 are closed, so real students can sign in safely. → [pilot_charter_before_the_pilot_starts](../product_and_growth/go_to_market_and_distribution/pilot_charter_before_the_pilot_starts.md)
+- [ ] A student's data can be deleted from every module, and it has been tested. → [pilot_charter_before_the_pilot_starts](../product_and_growth/go_to_market_and_distribution/pilot_charter_before_the_pilot_starts.md)
+- [ ] The model plan supports the agreed number of students and interviews a week, with room to spare. → [pilot_charter_before_the_pilot_starts](../product_and_growth/go_to_market_and_distribution/pilot_charter_before_the_pilot_starts.md)
+
 ## At launch
 
 - [ ] Write the six go-to-market decisions on one page, each with its status, owner, and a closing date for any that are open. → [go_to_market_is_six_decisions_not_a_launch_deck](../product_and_growth/go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md)
@@ -28,11 +34,12 @@ Actions the notes call for in reaching colleges and growing. Each item links to 
 
 - [ ] Decide whether to open with a pilot cohort, how many colleges, and what each one gives back. → [founding_cohort_free_for_honest_feedback](../product_and_growth/go_to_market_and_distribution/founding_cohort_free_for_honest_feedback.md)
 - [ ] Choose pilot colleges whose peers follow their lead (same university, region or placement-officer network). → [founding_cohort_free_for_honest_feedback](../product_and_growth/go_to_market_and_distribution/founding_cohort_free_for_honest_feedback.md)
-- [ ] With each pilot college, agree before starting what will be measured and when we review it together. → [founding_cohort_free_for_honest_feedback](../product_and_growth/go_to_market_and_distribution/founding_cohort_free_for_honest_feedback.md)
+- [ ] With each pilot college, agree the pilot charter before any account is created: the question, measures, must-pass conditions, owners, limits, review date, and what happens to data. → [founding_cohort_free_for_honest_feedback](../product_and_growth/go_to_market_and_distribution/founding_cohort_free_for_honest_feedback.md)
 - [ ] List the outside sites where students and placement officers read about prep tools, and check how WePrepare is described on each. → [be_described_on_the_sites_ai_engines_read](../website/discoverability_seo_and_aeo/be_described_on_the_sites_ai_engines_read.md)
 
 ## Keep doing after launch
 
+- [ ] Each pilot is reviewed on its agreed date; scale, extend or stop is recorded with the evidence, and an extension names one question and a final date. → [pilot_charter_before_the_pilot_starts](../product_and_growth/go_to_market_and_distribution/pilot_charter_before_the_pilot_starts.md)
 - [ ] Monthly: check whether students who reach first value go on to practise weekly (a signal, not proof). → [setup_completion_is_not_first_value](../product_and_growth/onboarding_and_first_use/setup_completion_is_not_first_value.md)
 - [ ] Monthly: one repeated finding from buyer interviews becomes one test (owner, change, measure); the last one is marked supported, contradicted or unclear. → [ask_the_colleges_that_say_no](../product_and_growth/user_research/ask_the_colleges_that_say_no.md)
 - [ ] Deferred colleges are followed up on the date they gave. → [ask_the_colleges_that_say_no](../product_and_growth/user_research/ask_the_colleges_that_say_no.md)

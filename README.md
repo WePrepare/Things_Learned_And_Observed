@@ -49,7 +49,7 @@ Each category's README lists its subtopic folders and every note in them.
 
 Each note opens with one line: its category, **Matters at** (`before deployment`, `website build`, `after launch` or `reference`), its sources and the date it was last updated.
 
-Template: [_templates/note_template.md](_templates/note_template.md).
+Template: [_templates/note_template.md](_templates/note_template.md). A pilot charter to copy for each college: [_templates/pilot_charter_for_a_college.md](_templates/pilot_charter_for_a_college.md).
 
 ## Naming
 

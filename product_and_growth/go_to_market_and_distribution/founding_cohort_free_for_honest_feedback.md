@@ -23,7 +23,7 @@
 
 - [ ] Decide whether to open with a pilot cohort, how many colleges, and what each one gives back.
 - [ ] When choosing pilot colleges, prefer ones whose peers follow their lead (same university, region or placement-officer network).
-- [ ] With each pilot college, agree before starting what will be measured and when we review it together.
+- [ ] With each pilot college, agree before starting what will be measured and when we review it together, using the pilot charter ([pilot_charter_before_the_pilot_starts](pilot_charter_before_the_pilot_starts.md)).
 
 ## Open questions
 
