@@ -28,6 +28,7 @@ This list holds only what we learned from reading. The blockers our own tests fo
 - [ ] A retention period for each kind of student data, enforced by a scheduled job. → [erasure_must_reach_every_module](../security_and_privacy/student_data_protection_and_compliance/erasure_must_reach_every_module.md)
 - [ ] Contact data (students' and placement officers') keeps its provenance: source, collected and last-verified dates, purpose, permission evidence, owner, review rule. → [five_checks_before_data_is_used_for_a_new_purpose](../security_and_privacy/student_data_protection_and_compliance/five_checks_before_data_is_used_for_a_new_purpose.md)
 - [ ] Marketing email is its own opt-in purpose, separate from sign-in and practice; one opt-out reaches every tool, and it is tested. → [five_checks_before_data_is_used_for_a_new_purpose](../security_and_privacy/student_data_protection_and_compliance/five_checks_before_data_is_used_for_a_new_purpose.md)
+- [ ] Direct students and each college's students are separated (own installations, or a college on every identity and filter). → [the_platform_does_not_know_about_colleges](../engineering_practice/architecture_and_modularity/the_platform_does_not_know_about_colleges.md)
 - [ ] No direct student enters a college's aggregates without opting into institutional reporting; colleges never learn which individual students signed up. → [five_checks_before_data_is_used_for_a_new_purpose](../security_and_privacy/student_data_protection_and_compliance/five_checks_before_data_is_used_for_a_new_purpose.md)
 
 ## Logs and monitoring

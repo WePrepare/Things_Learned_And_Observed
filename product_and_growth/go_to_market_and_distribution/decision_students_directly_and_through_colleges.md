@@ -1,12 +1,12 @@
 # Decision: students sign up directly, and colleges buy for their students
 
-> **Category:** product_and_growth › go_to_market_and_distribution · **Matters at:** website build, before deployment · **Sources:** a founders' decision, 2026-12-06 (not an article) · **Updated:** 2026-12-06
+> **Category:** product_and_growth › go_to_market_and_distribution · **Matters at:** website build, before deployment · **Sources:** a founders' decision, 2026-12-06 (not an article) · **Updated:** 2026-12-07
 
 ## The decision
 
 WePrepare serves two customers.
 - **Students (B2C):** a student signs up alone and starts practising, without waiting for their college.
-- **Colleges (B2B):** a placement cell rolls WePrepare out to a batch of students, with reports for the placement officer.
+- **Colleges (B2B):** a placement cell rolls WePrepare out to a batch of students. Today the placement officer sees only two totals and the reports students share; a batch view has to be built ([the_platform_does_not_know_about_colleges](../../engineering_practice/architecture_and_modularity/the_platform_does_not_know_about_colleges.md)).
 
 Until this decision, the notes assumed students could only come through their college.
 

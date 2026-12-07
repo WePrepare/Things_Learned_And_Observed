@@ -1,6 +1,6 @@
 # Setup completion is not first value: measure time to value too
 
-> **Category:** product_and_growth › onboarding_and_first_use · **Matters at:** at launch · **Sources:** [S018](../../SOURCES.md#s018) · **Updated:** 2026-12-06
+> **Category:** product_and_growth › onboarding_and_first_use · **Matters at:** at launch · **Sources:** [S018](../../SOURCES.md#s018) · **Updated:** 2026-12-07
 
 ## What to learn
 
@@ -29,11 +29,11 @@
 |---|---|---|
 | Start | First sign-in | Pilot kickoff |
 | Setup events | Consent (M04), resume uploaded (M01), target role or JD chosen | Students invited, placement officer account live |
-| First value (draft) | Finishes a first mock interview and gets feedback naming one specific thing to fix | The placement officer first sees, for their batch, which students are not ready and why |
+| First value (draft) | Finishes a first mock interview and gets feedback naming one specific thing to fix | The placement officer first sees something about their batch they can act on. **Not built yet:** today they see two totals |
 | Later milestones | A second attempt on the same topic scores higher; weekly practice | Students practising weekly; the college renews |
 
 - **"Finished an interview" alone is a setup-like event.** The feedback that names what to fix is what a student would call value. Our earlier early-warning signal ("the share of pilot students who finish a first mock interview in their first week", in [go_to_market_is_six_decisions_not_a_launch_deck](../go_to_market_and_distribution/go_to_market_is_six_decisions_not_a_launch_deck.md)) should use this first-value event instead.
-- **The college's first value may wait on a report schedule.** M24's default schedule is the 2nd and 4th Monday of each month (`config.py`, checked 2026-12-06). It can be configured, but by default a college that starts just after a report can wait up to three weeks for its first one. Before the pilots, check whether placement officers have another place to see their batch sooner, or send a first report at the end of the first week.
+- **A college has almost nothing to reach first value with today.** A placement officer sees how many students and interviews there were this week, plus any M24 report a student shares. There is no batch report ([the_platform_does_not_know_about_colleges](../../engineering_practice/architecture_and_modularity/the_platform_does_not_know_about_colleges.md)). M24's reports are about one student each. Its default schedule (2nd and 4th Monday, `config.py`) therefore affects the student's wait, up to three weeks for a first report, not a college's. (Corrected 2026-12-07: this note first said M24 reports go to the college.)
 - **Derive the timestamps from data the modules already keep.** Use M06's sessions, M13's evaluations and M04's consent records, not a separate tracking layer that can drift from them (the "no hardcoding" rule).
 - **The segments that matter:** how the student came (signed up directly, or through a college), college type and size, and the student's target track. A direct student's clock starts at sign-up; a college's at pilot kickoff ([decision_students_directly_and_through_colleges](../go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)).
 
@@ -46,7 +46,7 @@
   - median and slow-tail time to first value;
   - students and colleges not yet at value, by cohort age;
   - the count behind every number.
-- [ ] **A college's first report arrives within its first week,** not on the next scheduled Monday.
+- [ ] **A college sees something it can act on within its first week.** What that is must be decided and built first.
 
 ## Keep doing after launch
 
@@ -55,4 +55,4 @@
 ## Open questions
 
 - Is the draft student first-value event right? Ask pilot students what moment first felt useful.
-- Do placement officers already have a live batch view before the first M24 report? Check the shell's placement-officer screens.
+- What would a placement officer act on, without students' names? See [the_platform_does_not_know_about_colleges](../../engineering_practice/architecture_and_modularity/the_platform_does_not_know_about_colleges.md).

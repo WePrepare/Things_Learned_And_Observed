@@ -11,7 +11,7 @@ On [review date], [name and role of the decision-maker] will decide whether to:
 
 ## 2. The question
 
-Can WePrepare give [which students, e.g. final-year students of one department] regular interview practice before [placement season or drive], and show [placement officer] who needs help and with what, without adding more than [hours] a week to the placement cell's work?
+Can WePrepare give [which students, e.g. final-year students of one department] regular interview practice before [placement season or drive], and give [placement officer] [the agreed view of the batch, e.g. totals, and reports students choose to share], without adding more than [hours] a week to the placement cell's work?
 
 ## 3. Scope
 
@@ -19,7 +19,7 @@ Can WePrepare give [which students, e.g. final-year students of one department] 
 |---|---|
 | Students: [number and group] | [other departments or years] |
 | Practice: [e.g. mock interviews, group discussions] | [anything not being tested] |
-| Reports for: [names or roles] | [other uses of the results, e.g. selection for drives] |
+| What the placement officer sees: [batch totals; a student's own report only if that student shares it] | [other uses of the results, e.g. selection for drives] |
 | Place and devices: [lab, own laptops] | [integrations with college systems] |
 
 Any change to the scope is agreed in writing by [college owner] and [WePrepare owner].
@@ -30,7 +30,7 @@ Any change to the scope is agreed in writing by [college owner] and [WePrepare o
 |---|---|---|---|---|
 | **Main outcome:** students who practise at least [number] times | [e.g. mock interviews per student last season] | [share of invited students] | [WePrepare records] | [name] |
 | Students who get feedback naming something specific to improve, in their first week | [not measured today] | [share] | [WePrepare records] | [name] |
-| The placement officer finds the reports accurate and useful for deciding whom to help | [how it is decided today] | [agreed test, e.g. a check of 10 students] | [placement officer's own judgement] | [name] |
+| The placement officer finds [the agreed view] accurate and useful | [how it is decided today] | [agreed test, e.g. a check of 10 students] | [placement officer's own judgement] | [name] |
 
 This pilot does not measure placement results. It is too short to show them.
 
@@ -72,7 +72,7 @@ The pilot cannot be called a success unless all of these are true:
 | | Date |
 |---|---|
 | Start | |
-| First report to the placement officer | [within the first week] |
+| Placement officer's first view of the batch | [within the first week] |
 | Review and decision | |
 
 **We stop early if** there is a serious security or privacy incident, a must-pass condition cannot be met, or something the test depends on is missing.

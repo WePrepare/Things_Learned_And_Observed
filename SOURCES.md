@@ -538,3 +538,4 @@ Notes from this source:
 Notes from this source:
 - [Five checks before data is used for a new purpose](security_and_privacy/student_data_protection_and_compliance/five_checks_before_data_is_used_for_a_new_purpose.md) (new). M04's consent purposes and M24's sharing rule already cover the product's core; the gaps are the direct student's college field, marketing email, and stale contacts.
 - Added to: [Decision: students directly and through colleges](product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md). The college field is a new purpose, with conditions.
+- Answering its open question led to [The platform does not know about colleges yet](engineering_practice/architecture_and_modularity/the_platform_does_not_know_about_colleges.md) (new, 2026-12-07). It also corrected the pilot charter and the first-value note, which had promised placement officers a view that doesn't exist.

@@ -1,6 +1,6 @@
 # Five checks before data is used for outreach or any new purpose
 
-> **Category:** security_and_privacy › student_data_protection_and_compliance · **Matters at:** before deployment · **Sources:** [S025](../../SOURCES.md#s025) · **Updated:** 2026-12-06
+> **Category:** security_and_privacy › student_data_protection_and_compliance · **Matters at:** before deployment · **Sources:** [S025](../../SOURCES.md#s025) · **Updated:** 2026-12-07
 
 ## What to learn
 
@@ -36,7 +36,7 @@
 1. **The direct student's optional college is a new purpose.** The decision note suggests asking for it at sign-up, so that several sign-ups from one college can prompt a talk with its placement officer. That use must be stated at sign-up. Our suggestions:
    - never tell a college which individual students signed up;
    - give at most a count, and only above a minimum size, so no one can be identified.
-2. **Direct students must not land in a college's reports by default.** A student who signed up alone hasn't agreed to institutional reporting. They should appear in their college's aggregates only after opting into that purpose. To check: how is a placement officer's batch defined, and could a direct student's optional college field put them in it?
+2. **Direct students must not land in a college's reports by default.** A student who signed up alone hasn't agreed to institutional reporting. They should appear in their college's aggregates only after opting into that purpose. Checked 2026-12-07: no batch is defined at all. Every total counts everyone on the installation, so on a shared one direct students are already in every college's numbers ([the_platform_does_not_know_about_colleges](../../engineering_practice/architecture_and_modularity/the_platform_does_not_know_about_colleges.md)).
 3. **Marketing email is a purpose of its own.** It is different from the sign-in code and from practice. It needs its own opt-in, and one opt-out that reaches every tool. M04's skill graph is the wrong place to store marketing permission; decide where contact permissions live.
 4. **Placement officers' contact details go stale.** They change roles and colleges. Each record in the enquiry log needs a "last verified" date, and an enquiry is not consent to a newsletter.
 5. **Student lists from pilot colleges are imported data.** Each student still consents for themselves at their first sign-in. M04's consent gate already enforces that for the skill graph.
@@ -60,5 +60,5 @@
 ## Open questions
 
 - Where do contact permissions live, given they don't belong in M04?
-- How is a placement officer's batch defined, and can a direct student enter it without opting in?
+- One installation per college, or one platform that knows about colleges? See [the_platform_does_not_know_about_colleges](../../engineering_practice/architecture_and_modularity/the_platform_does_not_know_about_colleges.md).
 - What does India's DPDP Act require of the notice and consent for each purpose? Settle it in the privacy policy work.

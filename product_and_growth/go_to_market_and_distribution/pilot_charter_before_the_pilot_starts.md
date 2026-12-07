@@ -1,6 +1,6 @@
 # Agree a one-page pilot charter before the pilot starts
 
-> **Category:** product_and_growth › go_to_market_and_distribution · **Matters at:** at launch · **Sources:** [S022](../../SOURCES.md#s022) · **Updated:** 2026-12-06
+> **Category:** product_and_growth › go_to_market_and_distribution · **Matters at:** at launch · **Sources:** [S022](../../SOURCES.md#s022) · **Updated:** 2026-12-07
 
 The copyable charter is [_templates/pilot_charter_for_a_college.md](../../_templates/pilot_charter_for_a_college.md).
 
@@ -33,7 +33,7 @@ The copyable charter is [_templates/pilot_charter_for_a_college.md](../../_templ
 | Students sign in securely | **Not ready.** Deployment_Analysis B1 is open (sign-in exists only in the development server) and B2 is partial |
 | Data is deleted at the end | **Not ready.** M06, M13 and M16 have no way to delete a student that we could find (see [erasure_must_reach_every_module](../../security_and_privacy/student_data_protection_and_compliance/erasure_must_reach_every_module.md)) |
 | A batch of N students practises every week | **Depends on the model plan.** One free Groq account covers about 3–4 fifteen-minute interviews a day, shared with group discussions and vivas (`deployment_&_expected_cost.md`). That is roughly 25 a week |
-| The placement officer sees results early | **Needs a change.** M24's default schedule can leave a new college waiting up to three weeks (see [setup_completion_is_not_first_value](../onboarding_and_first_use/setup_completion_is_not_first_value.md)) |
+| The placement officer sees how the batch is doing | **Not built.** They see two totals and any report a student shares; there is no batch report ([the_platform_does_not_know_about_colleges](../../engineering_practice/architecture_and_modularity/the_platform_does_not_know_about_colleges.md)) |
 
 - **Our public profile already promises how the pilot runs.** "A six-week pilot … Faculty review the questions and check the scores against human raters before students see a single number." The charter must include that step, or the profile must change.
 - **The charter must say where student answers are processed,** not only where they are stored. The interviewer and the scorer send answers to hosted model APIs (Groq and NVIDIA; see [lead_with_the_buyers_situation_then_the_mechanism](../positioning_and_messaging/lead_with_the_buyers_situation_then_the_mechanism.md)).
