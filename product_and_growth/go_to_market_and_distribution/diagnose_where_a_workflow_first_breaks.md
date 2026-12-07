@@ -1,6 +1,6 @@
 # Diagnose where a workflow first breaks: rules, build or direction
 
-> **Category:** product_and_growth › go_to_market_and_distribution · **Matters at:** at launch, after launch · **Sources:** [S017](../../SOURCES.md#s017) · **Updated:** 2026-12-06
+> **Category:** product_and_growth › go_to_market_and_distribution · **Matters at:** at launch, after launch · **Sources:** [S017](../../SOURCES.md#s017), [S030](../../SOURCES.md#s030) · **Updated:** 2026-12-07
 
 ## What to learn
 
@@ -20,6 +20,14 @@
   | The workflow runs, but the result is weak | "If this workflow ran perfectly tomorrow, would it be more likely to create the outcome we want?" If no… | A go-to-market decision about segment, offer or channel, from an accountable leader. No hire substitutes for it |
 
 - **When both rules and building are needed, do them in order.** Settle what the workflow should do, then automate only the stable parts. Otherwise "the builder is forced to make business-policy decisions through code." (S017)
+- **When growth as a whole stalls, check in this order,** and stop at the first place the evidence breaks. (S030)
+  1. Are the customers we have getting lasting value?
+  2. Do new ones reach first value after signing up?
+  3. Are enough of the right people hearing of us, and do they recognise the problem?
+  4. Where do interested people stop?
+  5. Do serious conversations move on what the buyer does, not on what we do?
+  
+  More leads don't repair a product people leave. Say which number is flat first, and compare groups of the same age. Then test one change on one group, with a date to review it. (S030)
 - **Let the work define the role.** Before hiring, write three examples of work the person would own and what should improve, then pick a measure of progress before they start. (S017)
   - Examples about definitions and ownership point to RevOps.
   - Repeated building tasks point to a go-to-market engineer.

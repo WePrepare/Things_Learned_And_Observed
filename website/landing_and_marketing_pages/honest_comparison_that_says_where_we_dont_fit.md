@@ -1,6 +1,6 @@
 # An honest comparison: say what each option skips, and where we don't fit
 
-> **Category:** website › landing_and_marketing_pages · **Matters at:** website build · **Sources:** [S002](../../SOURCES.md#s002), [S005](../../SOURCES.md#s005), [S006](../../SOURCES.md#s006) · **Updated:** 2026-12-06
+> **Category:** website › landing_and_marketing_pages · **Matters at:** website build · **Sources:** [S002](../../SOURCES.md#s002), [S005](../../SOURCES.md#s005), [S006](../../SOURCES.md#s006) · **Updated:** 2026-12-07
 
 ## What to learn
 
@@ -14,6 +14,7 @@
 
 ## How it applies to WePrepare
 
+- **We already publish a comparison on the GitHub profile,** and it fails several checks: no product is named, and we score "yes" in every row ([comparison_claims_need_dated_evidence_and_an_owner](comparison_claims_need_dated_evidence_and_an_owner.md)).
 - **Placement officers already choose between ways to prepare students.** Our draft list, to finalize: WePrepare, practice with recorded questions, human mock panels (alumni, seniors, trainers), and changing nothing.
   - A table of what each does and what each skips, with WePrepare as one row, fits the page-structure lessons.
   - Comparison material already exists locally: `competitor_review.html` and `comparison_with_cracked.md`.

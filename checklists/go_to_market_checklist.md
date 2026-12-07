@@ -12,11 +12,14 @@ Actions the notes call for in reaching colleges and growing. Each item links to 
 ## Before students can sign up on their own
 
 - [ ] Student pricing decided (free, limited or paid), and how it is shown alongside the no-prices rule. → [decision_students_directly_and_through_colleges](../product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)
+- [ ] The free limit is costed with a cautious, a middle and a hopeful case, its break-even, and the number that would make us tighten it. → [show_the_assumptions_behind_any_cost_or_return](../business_and_legal/pricing_and_packaging/show_the_assumptions_behind_any_cost_or_return.md)
 - [ ] Who pays for each direct student's model calls is decided, and the model plan covers open sign-up. → [decision_students_directly_and_through_colleges](../product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)
 - [ ] Terms, privacy notice and consent at sign-up, naming the model providers, with an age confirmation. → [decision_students_directly_and_through_colleges](../product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)
 
 ## Before the first pilot
 
+- [ ] A one-page "what connects and what doesn't" sheet, a short IT requirements page, and a named person for problems. → [integration_questions_a_college_will_ask](../product_and_growth/go_to_market_and_distribution/integration_questions_a_college_will_ask.md)
+- [ ] The comparison table on the GitHub profile is corrected, or removed until it can be. → [comparison_claims_need_dated_evidence_and_an_owner](../website/landing_and_marketing_pages/comparison_claims_need_dated_evidence_and_an_owner.md)
 - [ ] One installation per college, or one shared platform that knows about colleges: chosen. → [the_platform_does_not_know_about_colleges](../engineering_practice/architecture_and_modularity/the_platform_does_not_know_about_colleges.md)
 - [ ] Colleges are promised only what exists: two totals, and the reports students share, until a batch view is built. → [the_platform_does_not_know_about_colleges](../engineering_practice/architecture_and_modularity/the_platform_does_not_know_about_colleges.md)
 - [ ] "Your data stays with you" is narrowed on the GitHub profile to what is true (storage on college servers, processing by named model providers), and the two outcome claims wait for pilot evidence. → [lead_with_the_buyers_situation_then_the_mechanism](../product_and_growth/positioning_and_messaging/lead_with_the_buyers_situation_then_the_mechanism.md)
@@ -49,6 +52,8 @@ Actions the notes call for in reaching colleges and growing. Each item links to 
 
 ## Keep doing after launch
 
+- [ ] Report two numbers together: students practising every week, and gaps tried again that then held. → [weekly_practice_is_not_the_job_done](../product_and_growth/retention_and_engagement/weekly_practice_is_not_the_job_done.md)
+- [ ] If growth stalls: check lasting value, first value, demand, where people stop, then sales, in that order; test one change on one group. → [diagnose_where_a_workflow_first_breaks](../product_and_growth/go_to_market_and_distribution/diagnose_where_a_workflow_first_breaks.md)
 - [ ] Each pilot is reviewed on its agreed date; scale, extend or stop is recorded with the evidence, and an extension names one question and a final date. → [pilot_charter_before_the_pilot_starts](../product_and_growth/go_to_market_and_distribution/pilot_charter_before_the_pilot_starts.md)
 - [ ] Monthly: check whether students who reach first value go on to practise weekly (a signal, not proof). → [setup_completion_is_not_first_value](../product_and_growth/onboarding_and_first_use/setup_completion_is_not_first_value.md)
 - [ ] Monthly: one repeated finding from buyer interviews becomes one test (owner, change, measure); the last one is marked supported, contradicted or unclear. → [ask_the_colleges_that_say_no](../product_and_growth/user_research/ask_the_colleges_that_say_no.md)

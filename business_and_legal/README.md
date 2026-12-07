@@ -17,4 +17,8 @@ Licences, policies, pricing and company matters.
 
 ## Notes
 
-None yet.
+### pricing_and_packaging/ (internal only)
+
+| Note | In one line | Matters at |
+|---|---|---|
+| [show_the_assumptions_behind_any_cost_or_return](pricing_and_packaging/show_the_assumptions_behind_any_cost_or_return.md) | Label every input and show the break-even; what free student access costs, and what share would have to pay | before deployment |

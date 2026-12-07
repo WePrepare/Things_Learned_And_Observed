@@ -47,6 +47,7 @@ What the website must have from its first version, so none of it has to be added
 
 **Marketing pages**
 - [ ] A comparison page: options as rows (WePrepare included); columns for best for, what it does, what it skips. No prices. → [honest_comparison_that_says_where_we_dont_fit](../website/landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md)
+- [ ] The comparison table is generated from a claim register; the build fails on a cell with no evidence, date or owner. The page shows when it was checked and how to report a mistake. → [comparison_claims_need_dated_evidence_and_an_owner](../website/landing_and_marketing_pages/comparison_claims_need_dated_evidence_and_an_owner.md)
 - [ ] A plain "who WePrepare is not for" section. → [honest_comparison_that_says_where_we_dont_fit](../website/landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md)
 - [ ] A short ordered set of questions that helps a placement officer choose, ending at another option where that is the honest answer. → [honest_comparison_that_says_where_we_dont_fit](../website/landing_and_marketing_pages/honest_comparison_that_says_where_we_dont_fit.md)
 - [ ] Every public page has link-preview tags (Open Graph title, description, image) generated from its content and the canonical description. → [pages_made_to_be_forwarded_and_asked_how_they_heard](../website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md)
@@ -56,6 +57,7 @@ What the website must have from its first version, so none of it has to be added
 - [ ] Captions, transcript and chapter times are generated from the narration timings, plus a transcript of the speech in the footage. → [turn_a_demo_or_webinar_into_question_led_chapters](../website/landing_and_marketing_pages/turn_a_demo_or_webinar_into_question_led_chapters.md)
 - [ ] A one-page brief for management, as a web page and a PDF from one source, that a placement officer can forward. → [pages_made_to_be_forwarded_and_asked_how_they_heard](../website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md)
 - [ ] The enquiry form asks "How did you first hear about us?" as a dropdown (shuffled order) plus free text, with an explicit AI-assistant option (AI assistant, search, another college, WhatsApp, other), saved to the enquiry log. → [pages_made_to_be_forwarded_and_asked_how_they_heard](../website/landing_and_marketing_pages/pages_made_to_be_forwarded_and_asked_how_they_heard.md)
+- [ ] Forms accept real people: one name field, any script, "+" emails, optional phone with a country code, "other" for the college; tested through the whole route. → [forms_must_not_reject_real_people](../website/landing_and_marketing_pages/forms_must_not_reject_real_people.md)
 
 **Figures and dates**
 - [ ] One figures file: every figure has a value, a source link and a date. Pages read from it and show the source and date. The build fails on a figure without a source or date. → [page_structure_that_ai_engines_quote](../website/discoverability_seo_and_aeo/page_structure_that_ai_engines_quote.md)
@@ -73,7 +75,7 @@ What the website must have from its first version, so none of it has to be added
 
 **Measurement**
 - [ ] Public-page analytics record the referring site of each visit (chosen with student-data rules in mind). → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
-- [ ] A prompt log is ready to fill: date, engine, prompt, run number, category the engine assumed, description accurate (and what was wrong), tone, visibility type (mention, citation or recommendation, with the qualifier), Overview shown (Google only), our URL cited, sites cited, competitors cited, our position, inline or footnote. The prompt panel mixes definitional, comparison and buying-intent prompts, and is frozen for at least a quarter. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
+- [ ] A prompt log is ready to fill: date, engine, prompt, run number, category the engine assumed, description accurate (and what was wrong), tone, visibility type (mention, citation or recommendation, with the qualifier), Overview shown (Google only), our URL cited, paid or organic (label as shown), place, language and sign-in state, sites cited, competitors cited, our position, inline or footnote. The prompt panel mixes definitional, comparison and buying-intent prompts, and is frozen for at least a quarter. → [measuring_ai_search_citations](../website/discoverability_seo_and_aeo/measuring_ai_search_citations.md)
 - [ ] The analytics has an AI-assistant channel (chatgpt.com, perplexity.ai, claude.ai, gemini.google.com, copilot.microsoft.com), reported per platform. → [ai_search_roi_from_citations_to_revenue](../website/discoverability_seo_and_aeo/ai_search_roi_from_citations_to_revenue.md)
 - [ ] A saved branded-query view in Search Console: the one-word name and close variants (the name is also an ordinary phrase), and the founders' names with our category. → [ai_search_roi_from_citations_to_revenue](../website/discoverability_seo_and_aeo/ai_search_roi_from_citations_to_revenue.md)
 - [ ] The enquiry form saves how the visitor arrived (landing page, referring site, campaign tags, ad click ID if present), and the privacy notice says so. → [paid_search_optimise_for_qualified_enquiries](../product_and_growth/go_to_market_and_distribution/paid_search_optimise_for_qualified_enquiries.md)
@@ -81,6 +83,8 @@ What the website must have from its first version, so none of it has to be added
 
 ## At launch
 
+- [ ] Search Console and Bing Webmaster Tools are set up, and the business is claimed in ChatGPT if eligible; each metric's definition is written in the report with its date. → [report_each_ai_console_by_what_it_counts](../website/discoverability_seo_and_aeo/report_each_ai_console_by_what_it_counts.md)
+- [ ] One fact sheet that every page and profile copies from, with the date each fact was checked. → [when_an_ai_gets_us_wrong](../website/discoverability_seo_and_aeo/when_an_ai_gets_us_wrong.md)
 - [ ] The site is registered in Bing Webmaster Tools and Google Search Console, with the sitemap submitted. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 - [ ] The website URL is set on the WePrepare GitHub org. → [serve_html_not_javascript_to_ai_crawlers](../website/discoverability_seo_and_aeo/serve_html_not_javascript_to_ai_crawlers.md)
 - [ ] The canonical description is used on the GitHub org, LinkedIn, Crunchbase, directory listings and the pitch deck. The entity audit is done: the brand, the founders and the product names were searched on each platform and made identical. → [one_canonical_description_everywhere](../website/discoverability_seo_and_aeo/one_canonical_description_everywhere.md)
@@ -93,6 +97,8 @@ What the website must have from its first version, so none of it has to be added
 
 ## Keep doing after launch
 
+- [ ] Monthly: the five-line Google report, plus one line each for ChatGPT and Bing; never one combined total; paid kept apart. → [report_each_ai_console_by_what_it_counts](../website/discoverability_seo_and_aeo/report_each_ai_console_by_what_it_counts.md)
+- [ ] Every wrong AI answer about us gets a line in the correction log. → [when_an_ai_gets_us_wrong](../website/discoverability_seo_and_aeo/when_an_ai_gets_us_wrong.md)
 - [ ] When an input behind a family of pages changes (a role definition, a round's format), its owner updates or withdraws the affected pages. → [release_gate_for_pages_made_at_scale](../website/discoverability_seo_and_aeo/release_gate_for_pages_made_at_scale.md)
 - [ ] When a screen or feature shown in the demo changes: its chapter rechecked, and the text or clip updated. → [turn_a_demo_or_webinar_into_question_led_chapters](../website/landing_and_marketing_pages/turn_a_demo_or_webinar_into_question_led_chapters.md)
 - [ ] Monthly: the branded view recorded (impressions, clicks, position, number of different branded queries) next to the citation log; judged on the two-to-three-month trend. → [ai_search_roi_from_citations_to_revenue](../website/discoverability_seo_and_aeo/ai_search_roi_from_citations_to_revenue.md)

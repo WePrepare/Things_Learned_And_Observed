@@ -21,6 +21,8 @@ Keeping accounts, systems and student data safe, and staying within the law.
 
 | Note | In one line | Matters at |
 |---|---|---|
+| [what_the_app_tells_students_must_be_true](student_data_protection_and_compliance/what_the_app_tells_students_must_be_true.md) | "Delete everything" leaves answers and marks behind; consent doesn't mention voice or AI providers; three Help answers don't match the code | before deployment |
+| [where_student_data_goes_outside_our_servers](student_data_protection_and_compliance/where_student_data_goes_outside_our_servers.md) | Recorded voice goes to Groq, live speech to the browser's recogniser, text to Groq and NVIDIA; terms not checked yet | before deployment |
 | [five_checks_before_data_is_used_for_a_new_purpose](student_data_protection_and_compliance/five_checks_before_data_is_used_for_a_new_purpose.md) | Origin, freshness, permission, validation, expiry. M04 already keeps consent per purpose and M24 shows colleges only what students share; the gaps are direct students' college field, marketing email, and stale contacts | before deployment |
 | [erasure_must_reach_every_module](student_data_protection_and_compliance/erasure_must_reach_every_module.md) | M04 and M01 can delete a student; M06, M13 and M16 show no deletion route, and M04's delete tells no one; one request must reach every module | before deployment |
 

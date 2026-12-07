@@ -355,14 +355,14 @@ Notes from this source:
 | Kind | **vendor.** Largely S015 again, applied to Google AI Overviews; it repeats S015's statistics, which are left out. |
 | Topic | Getting cited in Google AI Overviews: ranking as the entry ticket, E-E-A-T, schema, what not to do |
 
-**To verify:** its claim that blocking Google-Extended costs AI Overview citations. As we understand Google's documentation, Google-Extended governs Gemini use, not Search.
+**Corrected by [S035](#s035):** its claim that blocking Google-Extended costs AI Overview citations. Google's documentation says it doesn't affect inclusion in Search.
 
 Notes from this source:
 - [Show first-hand experience and named expertise](website/discoverability_seo_and_aeo/show_first_hand_experience_and_named_expertise.md) (new)
 - Added to:
   - [Deep pages](website/discoverability_seo_and_aeo/deep_pages_get_cited_not_the_homepage.md): one page, one job.
   - [Structured data](website/discoverability_seo_and_aeo/structured_data_faqpage_and_article_schema.md): BreadcrumbList, validation.
-  - [Crawlers](website/discoverability_seo_and_aeo/allow_ai_search_crawlers_decide_training_separately.md): the Google-Extended claim, to verify.
+  - [Crawlers](website/discoverability_seo_and_aeo/allow_ai_search_crawlers_decide_training_separately.md): the Google-Extended claim, since corrected by S035.
   - [How the engines choose](website/discoverability_seo_and_aeo/how_perplexity_and_chatgpt_choose_what_to_cite.md): ranking is the entry ticket for Overviews.
   - [Freshness](website/discoverability_seo_and_aeo/content_freshness_and_refresh_cadence.md): Overview timing.
   - [Measuring](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md): Overview shown, and our URL cited.
@@ -539,3 +539,194 @@ Notes from this source:
 - [Five checks before data is used for a new purpose](security_and_privacy/student_data_protection_and_compliance/five_checks_before_data_is_used_for_a_new_purpose.md) (new). M04's consent purposes and M24's sharing rule already cover the product's core; the gaps are the direct student's college field, marketing email, and stale contacts.
 - Added to: [Decision: students directly and through colleges](product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md). The college field is a new purpose, with conditions.
 - Answering its open question led to [The platform does not know about colleges yet](engineering_practice/architecture_and_modularity/the_platform_does_not_know_about_colleges.md) (new, 2026-12-07). It also corrected the pilot charter and the first-value note, which had promised placement officers a view that doesn't exist.
+
+---
+
+<a id="s026"></a>
+### S026 · How to Write a Competitor Comparison Page Buyers Can Verify
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the text links to Rothenhall's other guides, like S001–S018 |
+| Published | 28 October 2026 |
+| Read | 7 December 2026 |
+| Link | not in the supplied text; add it when found |
+| Kind | **vendor**, but close to neutral: an evidence process, citing US advertising policy as background, not as a rule for us. |
+| Topic | Claim registers, like-for-like scope, owners and corrections for comparison pages |
+
+Notes from this source:
+- [Every comparison claim needs dated evidence and an owner](website/landing_and_marketing_pages/comparison_claims_need_dated_evidence_and_an_owner.md) (new). Run on the table we already publish.
+
+---
+
+<a id="s027"></a>
+### S027 · A Software Integration Checklist for Buyers: 8 Questions to Ask Before You Sign
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the text links to Rothenhall's other guides, like S001–S018 |
+| Published | 29 October 2026 |
+| Read | 7 December 2026 |
+| Link | not in the supplied text; add it when found |
+| Kind | **vendor**, but close to neutral. Its survey figures (G2) are left out. |
+| Topic | Questions buyers ask about integrations, limits, permissions and ownership |
+
+Notes from this source:
+- [The integration questions a college will ask](product_and_growth/go_to_market_and_distribution/integration_questions_a_college_will_ask.md) (new)
+- [Where student data goes outside our servers](security_and_privacy/student_data_protection_and_compliance/where_student_data_goes_outside_our_servers.md) (new). Recorded voice goes to Groq, which an earlier note had missed.
+- [What the app tells students must be true](security_and_privacy/student_data_protection_and_compliance/what_the_app_tells_students_must_be_true.md) (new). "Delete everything" does not.
+
+---
+
+<a id="s028"></a>
+### S028 · Your Revenue Automation Timed Out. Did It Fail—or Already Complete?
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the text links to Rothenhall's other guides, like S001–S018 |
+| Published | 2 November 2026 |
+| Read | 7 December 2026 |
+| Link | not in the supplied text; add it when found |
+| Kind | **vendor**, but close to neutral: it cites the HTTP standard, Stripe and AWS documentation. |
+| Topic | Timeouts, safe retries and idempotency keys |
+
+Notes from this source:
+- [A timeout is not a failure](engineering_practice/architecture_and_modularity/a_timeout_is_not_a_failure.md) (new). Our test found that the scorer scores a repeated answer twice.
+
+---
+
+<a id="s029"></a>
+### S029 · Customers Log In Every Week—and Still Run the Real Process in Spreadsheets
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the text links to Rothenhall's other guides, like S001–S018 |
+| Published | 9 November 2026 |
+| Read | 7 December 2026 |
+| Link | not in the supplied text; add it when found |
+| Kind | **vendor**, but close to neutral; no statistics. |
+| Topic | Usage versus the job completed; tracing workarounds |
+
+Notes from this source:
+- [Weekly practice is not the job done](product_and_growth/retention_and_engagement/weekly_practice_is_not_the_job_done.md) (new)
+
+---
+
+<a id="s030"></a>
+### S030 · Growth Has Stalled: A Founder's Map for Finding the Bottleneck
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the text links to Rothenhall's other guides, like S001–S018 |
+| Published | 12 November 2026 |
+| Read | 7 December 2026 |
+| Link | not in the supplied text; add it when found |
+| Kind | **vendor**, but close to neutral; it draws S017–S023 together. Its survey figures (Gartner) are left out. |
+| Topic | The order in which to check a growth stall |
+
+Notes from this source:
+- No new note. Added to: [Diagnose where a workflow first breaks](product_and_growth/go_to_market_and_distribution/diagnose_where_a_workflow_first_breaks.md), the five checks in order.
+
+---
+
+<a id="s031"></a>
+### S031 · Your Lead Form May Be Rejecting Legitimate Buyers
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the text links to Rothenhall's other guides, like S001–S018 |
+| Published | 14 November 2026 |
+| Read | 7 December 2026 |
+| Link | not in the supplied text; add it when found |
+| Kind | **vendor**, but close to neutral: it cites W3C, the HTML standard and accessibility guidelines. |
+| Topic | Form validation that doesn't reject real people |
+
+Notes from this source:
+- [Forms must not turn away real people](website/landing_and_marketing_pages/forms_must_not_reject_real_people.md) (new). Our sign-in's rule is fine; its wording and fixed email are not.
+
+---
+
+<a id="s032"></a>
+### S032 · Your ROI Calculator Produces a Number. Can the Buyer Challenge Its Assumptions?
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the text links to Rothenhall's other guides, like S001–S018 |
+| Published | 16 November 2026 |
+| Read | 7 December 2026 |
+| Link | not in the supplied text; add it when found |
+| Kind | **vendor**, but close to neutral; its worked figures are invented examples and are left out. |
+| Topic | Open assumptions, scenarios that can fail, and break-even |
+
+Notes from this source:
+- [Show the assumptions behind any cost or return](business_and_legal/pricing_and_packaging/show_the_assumptions_behind_any_cost_or_return.md) (new, internal). Applied to free student access.
+
+---
+
+<a id="s033"></a>
+### S033 · Your Brand Appeared in AI Search. Was It an Ad or an Organic Citation?
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the text links to Rothenhall's other guides, like S001–S018 |
+| Published | 19 November 2026 |
+| Read | 7 December 2026 |
+| Link | not in the supplied text; add it when found |
+| Kind | **vendor**, but close to neutral: it cites Google's documentation. |
+| Topic | Telling ads, citations and mentions apart, and recording the evidence |
+
+Notes from this source:
+- Filed with S035 and S036 in [Report each AI-visibility number by what it counts](website/discoverability_seo_and_aeo/report_each_ai_console_by_what_it_counts.md). Added to: [Measuring citations](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md), paid or organic, and the context of each run.
+
+---
+
+<a id="s034"></a>
+### S034 · AI Got Your Product Wrong. Should You Fix Your Site—or Another Publisher's Source?
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the text links to Rothenhall's other guides, like S001–S018 |
+| Published | 21 November 2026 |
+| Read | 7 December 2026 |
+| Link | not in the supplied text; add it when found |
+| Kind | **vendor**, but close to neutral; its survey figure (Gartner) is left out. |
+| Topic | A correction process for wrong AI answers |
+
+Notes from this source:
+- [When an AI gets us wrong](website/discoverability_seo_and_aeo/when_an_ai_gets_us_wrong.md) (new)
+
+---
+
+<a id="s035"></a>
+### S035 · Search Console Now Shows Clicks from AI Overviews. What Should You Report?
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the text links to Rothenhall's other guides, like S001–S018 |
+| Published | 4 December 2026 |
+| Read | 7 December 2026 |
+| Link | not in the supplied text; add it when found |
+| Kind | **vendor**, but close to neutral, and the most current: it cites Google announcements of 24 November and 1 December 2026. Google's own performance figures are left out. |
+| Topic | Reading Search Console's AI clicks, impressions and bands |
+
+Notes from this source:
+- [Report each AI-visibility number by what it counts](website/discoverability_seo_and_aeo/report_each_ai_console_by_what_it_counts.md) (new)
+- **Corrects S016** in [Allow AI search crawlers](website/discoverability_seo_and_aeo/allow_ai_search_crawlers_decide_training_separately.md): blocking Google-Extended doesn't affect AI Overviews.
+
+---
+
+<a id="s036"></a>
+### S036 · Google, OpenAI and Microsoft Now Report AI Visibility. Why Don't the Numbers Match?
+
+| | |
+|---|---|
+| Author / site | Kunal Achintya Reddy; the text links to Rothenhall's other guides, like S001–S018 |
+| Published | 6 December 2026 |
+| Read | 7 December 2026 |
+| Link | not in the supplied text; add it when found |
+| Kind | **vendor** on one point: it recommends the firm's own score for what the consoles miss. Otherwise it cites the platforms' documentation. |
+| Topic | What each platform's AI number counts, and why they can't be added |
+
+Notes from this source:
+- [Report each AI-visibility number by what it counts](website/discoverability_seo_and_aeo/report_each_ai_console_by_what_it_counts.md) (new, with S033 and S035)
+- Updates the opening of [Measuring citations](website/discoverability_seo_and_aeo/measuring_ai_search_citations.md): first-party reports now exist.

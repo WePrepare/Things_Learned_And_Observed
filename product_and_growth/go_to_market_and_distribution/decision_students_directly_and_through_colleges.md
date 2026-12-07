@@ -43,6 +43,8 @@ Checked 2026-12-06:
 6. **Terms and consent for individuals.** A direct student isn't covered by a college's agreement. Sign-up shows the terms, what is collected, and which model providers process answers, and asks for consent.
 7. **Age.** Our caution, to check during the privacy work: India's data protection law (the DPDP Act) treats under-18s as children, who need a parent's verifiable consent. Anyone can sign up, so the sign-up needs an age confirmation.
 8. **Students can delete their own account,** in every module. There is no college to ask on their behalf (see [erasure_must_reach_every_module](../../security_and_privacy/student_data_protection_and_compliance/erasure_must_reach_every_module.md)).
+9. **The sign-in welcomes a personal email.** It is labelled "College email" today, and a student can't change their address later ([forms_must_not_reject_real_people](../../website/landing_and_marketing_pages/forms_must_not_reject_real_people.md)).
+10. **The free limit is costed,** with its break-even ([show_the_assumptions_behind_any_cost_or_return](../../business_and_legal/pricing_and_packaging/show_the_assumptions_behind_any_cost_or_return.md)).
 
 ## What else changes
 

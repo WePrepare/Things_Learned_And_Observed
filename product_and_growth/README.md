@@ -24,6 +24,12 @@ What students and colleges need, how they start using WePrepare and keep using i
 |---|---|---|
 | [setup_completion_is_not_first_value](onboarding_and_first_use/setup_completion_is_not_first_value.md) | Separate setup from first value; a defined clock for students and for colleges; median, slow tail and the not-yet; a college needs something to act on in week one, and that view isn't built | at launch |
 
+### retention_and_engagement/
+
+| Note | In one line | Matters at |
+|---|---|---|
+| [weekly_practice_is_not_the_job_done](retention_and_engagement/weekly_practice_is_not_the_job_done.md) | Weekly practice is usage; pair it with gaps tried again that then held, which M06 already records | at launch, after launch |
+
 ### user_research/
 
 | Note | In one line | Matters at |
@@ -56,4 +62,5 @@ What students and colleges need, how they start using WePrepare and keep using i
 | [go_to_market_engineer_not_before_product_market_fit](go_to_market_and_distribution/go_to_market_engineer_not_before_product_market_fit.md) | The builder of growth systems; pre-product-market fit, stay manual; four signs it's time; one priority owner | reference, at launch |
 | [paid_search_optimise_for_qualified_enquiries](go_to_market_and_distribution/paid_search_optimise_for_qualified_enquiries.md) | No ads yet, but the form saves how each enquiry arrived from day one; later, optimise for qualified enquiries and wait out the sales cycle | website build, reference |
 | [pilot_charter_before_the_pilot_starts](go_to_market_and_distribution/pilot_charter_before_the_pilot_starts.md) | A one-page charter agreed before any account is made: the question, measures, must-pass, owners, limits, end date; scale, extend or stop. We can't sign one honestly yet | at launch |
+| [integration_questions_a_college_will_ask](go_to_market_and_distribution/integration_questions_a_college_will_ask.md) | No single sign-on, student list upload, learning-system link or staff export today; say so first | at launch |
 | [agentic_marketing_one_use_case_at_a_time](go_to_market_and_distribution/agentic_marketing_one_use_case_at_a_time.md) | Agents run the motion, humans own the number; one use case, baseline first; for us only "content built to be cited" applies yet | reference |

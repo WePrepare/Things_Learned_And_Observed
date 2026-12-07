@@ -1,6 +1,6 @@
 # A student's erasure must reach every module that holds their data
 
-> **Category:** security_and_privacy › student_data_protection_and_compliance · **Matters at:** before deployment · **Sources:** [S008](../../SOURCES.md#s008) · **Updated:** 2026-12-06
+> **Category:** security_and_privacy › student_data_protection_and_compliance · **Matters at:** before deployment · **Sources:** [S008](../../SOURCES.md#s008) · **Updated:** 2026-12-07
 
 ## What to learn
 
@@ -21,6 +21,7 @@ Checked 2026-12-06 by searching each backend for DELETE routes. Deletion done an
 | M21 Rovix | Companion state | Only feed items and announcements are deletable |
 
 - **M04's full delete does not tell other modules.** Its `delete_memory` removes M04's own rows; we found no event or call to other modules. So one request to M04 leaves transcripts, scores and counselor conversations behind.
+- **The app's "Delete everything" button calls only that delete.** The answers stay in M06 and the marks in M13, although the page says every mark and answer is removed (checked 2026-12-07; [what_the_app_tells_students_must_be_true](what_the_app_tells_students_must_be_true.md)).
 - **India's data protection law (the DPDP Act) gives people a right to have their data erased.** Confirm the exact obligations when the privacy policy is written.
 - **Direct students need to delete their own account.** Since 2026-12-06 students can sign up without a college ([decision_students_directly_and_through_colleges](../../product_and_growth/go_to_market_and_distribution/decision_students_directly_and_through_colleges.md)), so there is no college to ask on their behalf.
 - **The privacy policy must not promise what the code can't do.** If it promises deletion, every module must actually delete.

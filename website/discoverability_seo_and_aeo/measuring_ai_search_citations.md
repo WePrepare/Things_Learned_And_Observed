@@ -1,10 +1,10 @@
 # Measuring AI search citations: prompts, referrals, decay
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S007](../../SOURCES.md#s007), [S008](../../SOURCES.md#s008), [S011](../../SOURCES.md#s011), [S013](../../SOURCES.md#s013), [S016](../../SOURCES.md#s016) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** after launch · **Sources:** [S001](../../SOURCES.md#s001), [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S007](../../SOURCES.md#s007), [S008](../../SOURCES.md#s008), [S011](../../SOURCES.md#s011), [S013](../../SOURCES.md#s013), [S016](../../SOURCES.md#s016), [S033](../../SOURCES.md#s033), [S036](../../SOURCES.md#s036) · **Updated:** 2026-12-07
 
 ## What to learn
 
-There is no Search Console for Perplexity, so measure in five layers. (S001, S003, S004)
+Google, Bing and ChatGPT now publish their own AI numbers, each counting something different (see [report_each_ai_console_by_what_it_counts](report_each_ai_console_by_what_it_counts.md)). They don't show answers that only name us, or other engines such as Perplexity. For those, measure in five layers. (S001, S003, S004, S036)
 
 1. **Ask the engines.** Run a fixed set of the questions buyers ask in ChatGPT with search, Perplexity and Google AI Overviews.
    - **The sources differ on scale.** S001 runs 10 prompts monthly; S003 runs 20–50 priority prompts weekly; S006 says both in different places; S007 runs 20–30 monthly; S011 runs 15–25 monthly, each 3–5 times; S013 says five prompts are enough to start. Start with what we can sustain.
@@ -18,6 +18,7 @@ There is no Search Console for Perplexity, so measure in five layers. (S001, S00
    - **Log how accurately the answer describes us,** not only whether it names us. (S006)
    - **For Google queries, log whether an AI Overview appeared at all,** and which of our URLs it cited, if any. (S016)
    - **Log the tone too:** positive, neutral or negative. Track visibility, share of voice and sentiment per engine. (S008)
+   - **Log whether it was paid or organic,** with the label exactly as shown, plus the place, language, device and whether the person was signed in. Keep the runs where we didn't appear. (S033)
    - Log which sites are cited and where we appear in the list.
    - Log whether we are cited inline or only as a footnote.
    - **Run each prompt several times.** AI answers change every couple of days, so one run is a sample, not a result. (S002)
@@ -57,7 +58,7 @@ Report each engine as its own line, never one blended score (see [how_perplexity
 ## Build in from day one
 
 - [ ] **Public-page analytics that record the referring site of each visit,** so perplexity.ai, ChatGPT and Google each show up as their own line. Choose the tool with student-data rules in mind.
-- [ ] **A prompt log ready to fill.** Columns: date, engine, prompt, run number, category the engine assumed, description accurate (and what was wrong), tone, visibility type (mention, citation or recommendation, with the qualifier), Overview shown (Google only), our URL cited, sites cited, competitors cited, our position, inline or footnote.
+- [ ] **A prompt log ready to fill.** Columns: date, engine, prompt, run number, category the engine assumed, description accurate (and what was wrong), tone, visibility type (mention, citation or recommendation, with the qualifier), Overview shown (Google only), our URL cited, paid or organic (label as shown), place, language and sign-in state, sites cited, competitors cited, our position, inline or footnote.
 
 ## At launch
 

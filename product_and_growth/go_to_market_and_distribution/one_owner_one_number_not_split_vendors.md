@@ -1,6 +1,6 @@
 # One owner, one number: the hidden cost of splitting growth across vendors
 
-> **Category:** product_and_growth › go_to_market_and_distribution · **Matters at:** reference, at launch · **Sources:** [S010](../../SOURCES.md#s010) · **Updated:** 2026-12-06
+> **Category:** product_and_growth › go_to_market_and_distribution · **Matters at:** reference, at launch · **Sources:** [S010](../../SOURCES.md#s010) · **Updated:** 2026-12-07
 
 ## What to learn
 
@@ -27,6 +27,7 @@
 
 - **We have no vendors, but the same split can happen inside a team of three co-founders.** Each owns a slice (product, engineering, outreach) and nobody owns the growth number. The open question in [which_growth_help_to_hire_and_what_each_skips](which_growth_help_to_hire_and_what_each_skips.md), "who owns growth end to end?", is the same question.
 - **We need one number to choose.** A candidate, to decide on: students practising every week, reported separately for direct students and college batches (both channels since 2026-12-06). Every growth activity should be able to say how it moves that number.
+- **Weekly practice is a usage number.** Pair it with one that shows gaps being closed ([weekly_practice_is_not_the_job_done](../retention_and_engagement/weekly_practice_is_not_the_job_done.md)).
 - **The pattern shows up in our engineering too:** green module suites with a broken student journey. See [green_module_suites_are_not_a_working_journey](../../testing_and_quality/release_gates/green_module_suites_are_not_a_working_journey.md).
 
 ## At launch

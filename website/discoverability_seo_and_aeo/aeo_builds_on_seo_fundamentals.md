@@ -1,6 +1,6 @@
 # AEO builds on SEO fundamentals: do those first, then three additions
 
-> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S013](../../SOURCES.md#s013), [S015](../../SOURCES.md#s015) · **Updated:** 2026-12-06
+> **Category:** website › discoverability_seo_and_aeo · **Matters at:** website build · **Sources:** [S002](../../SOURCES.md#s002), [S003](../../SOURCES.md#s003), [S004](../../SOURCES.md#s004), [S006](../../SOURCES.md#s006), [S013](../../SOURCES.md#s013), [S015](../../SOURCES.md#s015) · **Updated:** 2026-12-07
 
 Start here: this note is the map of the folder.
 
@@ -44,6 +44,8 @@ Start here: this note is the map of the folder.
 | 2. One entity across the web | [one_canonical_description_everywhere](one_canonical_description_everywhere.md) |
 | Proving experience and expertise (E-E-A-T) | [show_first_hand_experience_and_named_expertise](show_first_hand_experience_and_named_expertise.md) |
 | 3. Measuring against a prompt set | [measuring_ai_search_citations](measuring_ai_search_citations.md) |
+| The numbers Google, Bing and ChatGPT give us | [report_each_ai_console_by_what_it_counts](report_each_ai_console_by_what_it_counts.md) |
+| When an engine gets us wrong | [when_an_ai_gets_us_wrong](when_an_ai_gets_us_wrong.md) |
 | From citations to branded search to revenue | [ai_search_roi_from_citations_to_revenue](ai_search_roi_from_citations_to_revenue.md) |
 | Keeping it fresh | [content_freshness_and_refresh_cadence](content_freshness_and_refresh_cadence.md) |
 | How the engines differ | [how_perplexity_and_chatgpt_choose_what_to_cite](how_perplexity_and_chatgpt_choose_what_to_cite.md) |

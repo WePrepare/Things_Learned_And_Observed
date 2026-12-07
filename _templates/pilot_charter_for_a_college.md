@@ -59,7 +59,7 @@ The pilot cannot be called a success unless all of these are true:
 
 - **Student data used:** [e.g. name, email, resume, interview recordings or transcripts].
 - **Where it is stored:** [servers and their location].
-- **Where it is processed:** student answers are sent to [model providers, e.g. Groq, NVIDIA] to run the interview and score it. [Their data terms.]
+- **Where it is processed:** student answers are sent to [model providers] to run the interview and score it, and **recorded voice** is sent to [speech provider] to be turned into text. [How long each keeps it, and whether it may be used for training.]
 - **Who can see it:** [roles].
 - **Consent:** each student is told what is collected and why, and agrees before starting.
 - **The interviewers are AI,** with generated voices and faces. Students are told this.
